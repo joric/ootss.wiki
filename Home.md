@@ -3,4 +3,4 @@ Welcome to the ootss wiki! Also see [Stalker 2](https://github.com/joric/stalker
 * Web: https://joric.github.io/ootss/
 * Source code: https://github.com/joric/ootss
 
-Very early stage, used level names from process explorer (filtered by CreateFile). All 105 levels. Made for the speedrunners.
+Very early stage, used level names from process explorer (filtered by CreateFile). All 105 levels from 19 Oct Demo.
