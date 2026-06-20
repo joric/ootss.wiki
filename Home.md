@@ -29,7 +29,7 @@ The new map size I am working on is 12288 by 6480 (will be updated). Vips adds b
 I tried to capture at 8192x8192 but apparently the game doesn't like square geometry (cuts the map) and if I go 16384 the game says it's out of video RAM (I only have 6gb). I'll try to find out the best settings. **Upd.** captured at 16384x9216.
 
 <details>
-<summary>Where the hell is 069, 104?</summary>
+<summary>Looks like cell 069, 104 is way out of the demo map if it's even coordinates.</summary>
 
 ![](https://github.com/user-attachments/assets/be3dc756-a83b-44ea-88ab-0b0228a31483)
 
