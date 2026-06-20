@@ -3,4 +3,4 @@ Welcome to the ootss wiki! Also see [Stalker 2](https://github.com/joric/stalker
 * Web: https://joric.github.io/ootss/
 * Source code: https://github.com/joric/ootss
 
-Very early stage, used level names from process explorer (filtered by CreateFile).
+Very early stage, used level names from process explorer (filtered by CreateFile). Can be useful for speedrunners.
