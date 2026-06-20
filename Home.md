@@ -24,7 +24,7 @@ The general idea for the map was to get the original naming convention for the l
 There's a grid system, working on it. I also managed to do a high-res screenshot from a virtual display but the quality is bad. The overhead map goes into minimal LOD. It's barely noticeable in low resolution but it's very obvious in high-res.
 
 * The new map size is 12288 by 6480 (will be updated)
-* Old map was 1920x1080 and the grid was almost precisely 10 pixels.
+* Old map was 1920x1080 and the grid size was almost precisely 10 pixels.
 
 <details>
 <summary>Where the hell is 069, 104?</summary>
