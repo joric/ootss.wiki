@@ -7,4 +7,4 @@ Used Sysinternals Process Monitor (filtered by CreateFile) to get true level nam
 
 Features all 105 levels from Stage 2 Demo (Jun 19 2026).
 
-I don't know any cheats or console commands to load the levels. The names are just to avoid confusion.
+I don't know any cheats or console commands to load the levels. The names are just to identify levels.
