@@ -25,7 +25,9 @@ There's a grid system, working on it.
 
 <details>
 <summary>Where the hell is 069, 104?</summary>
+
 ![](https://github.com/user-attachments/assets/be3dc756-a83b-44ea-88ab-0b0228a31483)
+
 </details>
 
 ## References
