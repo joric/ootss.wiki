@@ -6,3 +6,5 @@ Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/),
 Used Sysinternals Process Monitor (filtered by CreateFile) to get true level names on loading (after pressing V).
 
 Features all 105 levels from Stage 2 Demo (Jun 19 2026).
+
+I don't know any cheats or console commands to load the levels.
