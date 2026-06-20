@@ -9,6 +9,12 @@ Used Sysinternals Process Monitor (filtered by CreateFile) to get true level nam
 
 I don't know any cheats or console commands to load the levels. The names are just to identify levels properly.
 
+The general idea for the map was to get the original naming convention for the levels, and use original names from the game engine.
+
+I uploaded my own numbering back then and it was way off.
+
+[![https://i3.ytimg.com/vi/lOzOaELzQ_Q/maxresdefault.jpg]](https://youtu.be/lOzOaELzQ_Q)
+
 ## References
 
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1uaotqz/order_of_the_sinking_star_interactive_map_with/
