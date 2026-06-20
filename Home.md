@@ -3,4 +3,6 @@ Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/),
 * Web: https://joric.github.io/ootss/
 * Source code: https://github.com/joric/ootss
 
-Used Sysinternals Process Monitor filtered by CreateFile to get true level names on loading. All 105 levels from Stage 2 Demo.
+Used Sysinternals Process Monitor filtered by CreateFile to get true level names on loading.
+
+Features all 105 levels from Stage 2 Demo (Oct 19 2026).
