@@ -14,7 +14,7 @@ The general idea for the map was to get the original naming convention for the l
 I uploaded my own numbering back then and it was way off, I'd rather use the original map names from the game engine.
 
 [![](https://i3.ytimg.com/vi/lOzOaELzQ_Q/maxresdefault.jpg)](https://youtu.be/lOzOaELzQ_Q)
-<br>YouTube video with arbitrary numbering. Courtesy of YouTube, https://youtu.be/lOzOaELzQ_Q
+<br>_YouTube video with arbitrary numbering. Courtesy of YouTube, https://youtu.be/lOzOaELzQ_Q_
 
 ## References
 
