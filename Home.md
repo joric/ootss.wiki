@@ -1,3 +1,6 @@
-Welcome to the ootss wiki!
+Welcome to the ootss wiki! Also see [Stalker 2](https://github.com/joric/stalker/wiki/), [Supraworld](https://github.com/joric/supraworld/wiki/), [SupraTools](https://github.com/joric/SupraTools/wiki) and [CUE4Parse-Python](https://github.com/joric/CUE4Parse-Python/wiki) wikis.
 
-See https://github.com/joric/maps/wiki
+* Web: https://joric.github.io/ootss/
+* Source code: https://github.com/joric/ootss
+
+Very early stage, used level names from process explorer (filtered by CreateFile).
