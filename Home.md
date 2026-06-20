@@ -3,4 +3,4 @@ Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/),
 * Web: https://joric.github.io/ootss/
 * Source code: https://github.com/joric/ootss
 
-Very early stage, used level names from process explorer (filtered by CreateFile). All 105 levels from 19 Oct Demo.
+Very early stage, used level names from process explorer (filtered by CreateFile). All 105 levels from Stage 2 Demo.
