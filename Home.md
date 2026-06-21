@@ -20,14 +20,21 @@ The general idea for the map is to use the game naming convention. Wasn't worth 
 
 ## Development
 
+### Level Names
+
+Launch game, launch [Sysinternals Process Monitor](https://learn.microsoft.com/en-us/sysinternals/downloads/procmon). Add filters `Process Name` - `is` - `sinking_star.exe`, `Operation` - `is` - `CreateFile`, `Path` - `contains` - `levels`. Go to level and press V key, you will see all the files the game reads.
+
+### Map Capture
+
+Download [Universal Virtual Display Driver](https://github.com/timminator/Virtual-Display-Driver/releases). Unpack to `C:\IddSampleDriver`. Edit `option.txt`, add `16384, 9216, 30`. Do not install .inf from explorer, use Device Manager - Action - Add legacy hardware - Display Drivers - Have disk. Set virtual display resolution to 16384x9216, run the game, open map, press Win+Shift+Right to move the game to Virtual Display, press PrnScr, paste image into editor. I tried to capture at 8192x8192 but apparently the game doesn't like square geometry (trims the map).
+
+I know the meshes on the image are broken, that's because the map draws in lowest LOD, I can't change it in settings.
+
+### Grid System
+
 There's a grid system, working on it. I also managed to do a high-res screenshot from a virtual display but the quality is bad. The overhead map goes into minimal LOD (even in high quality settings). It's barely noticeable in low resolution but it's very obvious in high-res. I can't stitch local maps (Q) because of camera distortion.
 
 On the 1920x1080 screenshot the grid size is almost precisely 10 pixels with map center at 860, 740 (in pixels).
-
-The new map size I am working on is 12288 by 6480 (will be updated). Vips adds borders up to 16k so there's a bit of odd math involved.
-I tried to capture at 8192x8192 but apparently the game doesn't like square geometry (cuts the map) and if I go 16384 the game says it's out of video RAM (I only have 6gb). I'll try to find out the best settings. **Upd.** captured at 16384x9216.
-
-TL;DR: I know the meshes on the image are broken, that's because the map draws in lowest LOD, I can't change it in settings.
 
 <details>
 <summary>Looks like cell 069, 104 is way out of the demo map if it's even coordinates. Or my coordinate system is wrong.</summary>
