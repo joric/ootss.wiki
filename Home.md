@@ -35,6 +35,10 @@ I tried to capture at 8192x8192 but apparently the game doesn't like square geom
 
 </details>
 
+## TODO
+
+* Use single numbers for markers, use color coding.
+
 ## References
 
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1uaotqz/order_of_the_sinking_star_interactive_map_with/
