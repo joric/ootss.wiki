@@ -22,7 +22,7 @@ The general idea for the map is to use the game naming convention. Wasn't worth 
 
 There's a grid system, working on it. I also managed to do a high-res screenshot from a virtual display but the quality is bad. The overhead map goes into minimal LOD (even in high quality settings). It's barely noticeable in low resolution but it's very obvious in high-res. I can't stitch local maps (Q) because of camera distortion.
 
-Current map is 1920x1080 and the grid size is almost precisely 10 pixels with map center at 860, 740 (in pixels).
+On the 1920x1080 screenshot the grid size is almost precisely 10 pixels with map center at 860, 740 (in pixels).
 
 The new map size I am working on is 12288 by 6480 (will be updated). Vips adds borders up to 16k so there's a bit of odd math involved.
 I tried to capture at 8192x8192 but apparently the game doesn't like square geometry (cuts the map) and if I go 16384 the game says it's out of video RAM (I only have 6gb). I'll try to find out the best settings. **Upd.** captured at 16384x9216.
