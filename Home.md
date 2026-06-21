@@ -1,4 +1,4 @@
-Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/), [Stalker 2](https://github.com/joric/stalker/wiki/), [Supraworld](https://github.com/joric/supraworld/wiki/), [SupraTools](https://github.com/joric/SupraTools/wiki), and [Subnautica](https://github.com/joric/subnautica/wiki/) wikis.
+Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/), [Stalker 2](https://github.com/joric/stalker/wiki/), [Supraworld](https://github.com/joric/supraworld/wiki/), [SupraTools](https://github.com/joric/SupraTools/wiki), [Subnautica](https://github.com/joric/subnautica/wiki/), and [Sokoban](https://github.com/joric/sokoban/wiki/) wikis.
 
 The map features all 105 levels from Stage 2 Demo (Jun 19 2026).
 
