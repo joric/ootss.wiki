@@ -22,7 +22,7 @@ The general idea for the map is to use the game naming convention. Wasn't worth 
 
 * Added a few solutions in rle format, see: https://github.com/joric/ootss/tree/main/scripts/solutions
 * Run `player.ahk`. Press Alt+E to solve and advance to the next level, Ctrl+Alt+E to select level, ESC to stop.
-* To record a solution, use [AHK2-Macro-Recorder](https://github.com/ArtyMcLabin/AHK2-Macro-Recorder), paste to file, then run `encode_raw.py` to convert to rle.
+* To record a solution, use [AHK2-Macro-Recorder](https://github.com/ArtyMcLabin/AHK2-Macro-Recorder), paste to raw file, then run `encode_raw.py` to convert to rle.
 
 ## Development
 
