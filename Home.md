@@ -21,8 +21,7 @@ The general idea for the map is to use the game naming convention. Wasn't worth 
 ## Solutions
 
 I added some solutions in autohotkey format, see https://github.com/joric/ootss/tree/main/scripts/solutions
-
-A few markers have solutions too. It's kind of tedious to record and there's no solver (yet). If you wish to share, write me to the issues section.
+A few marker popups have solutions too. It's kind of tedious to record and there's no solver (yet). If you wish to share, write me to the issues section.
 
 ## Development
 
