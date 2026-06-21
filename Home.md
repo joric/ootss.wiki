@@ -20,7 +20,7 @@ The general idea for the map is to use the game naming convention. Wasn't worth 
 
 ## Solutions
 
-* Added a few solutions in autohotkey format, see: https://github.com/joric/ootss/tree/main/scripts/solutions
+* Added a few solutions in rle format, see: https://github.com/joric/ootss/tree/main/scripts/solutions
 * Run `player.ahk`. Press Alt+E to solve and advance to the next level. Press Ctrl+Alt+E to select level.
 
 ## Development
