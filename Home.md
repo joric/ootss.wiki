@@ -8,7 +8,7 @@ The map features all 105 levels from Stage 2 Demo (Jun 19 2026).
 Used Sysinternals Process Monitor (filtered by CreateFile) to get true level names on loading (after pressing V).
 
 I don't know any cheats or console commands to load the levels. The names are just to identify the levels properly.
-The general idea for the map is to use the game naming convention. Wasn't worth it, names are kind of random and don't match the order.
+The general idea for the map is to use the game naming convention. Wasn't worth it, names are kind of random.
 
 
 <details>
