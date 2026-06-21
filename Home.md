@@ -20,6 +20,8 @@ The general idea for the map is to use the game naming convention. Wasn't worth 
 
 ## Development
 
+There's no tools for that game just yet, the engine is totally custom, let alone custom compiler so it's all human driven.
+
 ### Level Names
 
 Launch game, launch [Sysinternals Process Monitor](https://learn.microsoft.com/en-us/sysinternals/downloads/procmon). Add filters `Process Name` - `is` - `sinking_star.exe`, `Operation` - `is` - `CreateFile`, `Path` - `contains` - `levels`. Load the level in the game, you will see all the file names the game reads.
