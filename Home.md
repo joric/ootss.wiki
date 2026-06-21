@@ -18,6 +18,12 @@ The general idea for the map is to use the game naming convention. Wasn't worth 
 
 </details>
 
+## Solutions
+
+I added some solutions in autohotkey format, see https://github.com/joric/ootss/tree/main/scripts/solutions
+
+A few markers have solutions too. It's kind of tedious to record and there's no solver (yet).
+
 ## Development
 
 There's no tools for that game just yet, the engine is totally custom, let alone custom compiler, so it's all human labour.
