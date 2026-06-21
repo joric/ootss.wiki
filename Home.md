@@ -10,7 +10,6 @@ Used Sysinternals Process Monitor (filtered by CreateFile) to get true level nam
 I don't know any cheats or console commands to load the levels. The names are just to identify the levels properly.
 The general idea for the map is to use the game naming convention. Wasn't worth it, names are kind of random and don match the order.
 
-
 <details>
 <summary>I used my own numbering back then and it was way off, so I thought I'd rather use map names from the game engine.</summary>
 
@@ -18,8 +17,6 @@ The general idea for the map is to use the game naming convention. Wasn't worth 
 <br>_YouTube video with arbitrary numbering. Courtesy of YouTube, https://youtu.be/lOzOaELzQ_Q_
 
 </details>
-
-## Misc
 
 There's a grid system, working on it. I also managed to do a high-res screenshot from a virtual display but the quality is bad. The overhead map goes into minimal LOD (even in high quality settings). It's barely noticeable in low resolution but it's very obvious in high-res. I can't stitch local maps (Q) because of camera distortion.
 
