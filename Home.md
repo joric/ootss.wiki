@@ -12,7 +12,7 @@ The general idea for the map is to use the original naming convention for the le
 
 
 <details>
-<summary>I used my own numbering back then and it was way off, I'd rather use the original map names from the game engine.</summary>
+<summary>I used my own numbering back then and it was way off, I'd rather use map names from the game engine.</summary>
 
 [![](https://i3.ytimg.com/vi/lOzOaELzQ_Q/maxresdefault.jpg)](https://youtu.be/lOzOaELzQ_Q)
 <br>_YouTube video with arbitrary numbering. Courtesy of YouTube, https://youtu.be/lOzOaELzQ_Q_
