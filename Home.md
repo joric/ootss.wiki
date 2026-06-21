@@ -24,7 +24,7 @@ A few marker popups have solutions too. It's kind of tedious to record and there
 
 I am still figuring out the best way to share those solutions. They become kind of long after the second map and you often makes mistakes and I am not sure how to keep the solution readable. I'd rather have a sequence of moves than a sequence of keystrokes and delays. Sequence of moves could be rle-encoded probably, but that would complicate replay a little bit. Now you can just paste a string to autohotkey. It's just strings of lowercase chars, e.g mirror_1 is `ddxaaaaxaaaaaaw`, mirror_2 is `dsdxaaadddxsssssawwwssssxdd` and they keep getting longer, there's no good repetition syntax in AHK.
 
-* I added some solutions in autohotkey format, see: https://github.com/joric/ootss/tree/main/scripts/solutions
+* Added a few solutions in autohotkey format, see: https://github.com/joric/ootss/tree/main/scripts/solutions
 
 ## Development
 
