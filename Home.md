@@ -20,7 +20,7 @@ The general idea for the map is to use the game naming convention. Wasn't worth 
 
 ## Development
 
-There's no tools for that game just yet, the engine is totally custom, let alone custom compiler so it's all human driven.
+There's no tools for that game just yet, the engine is totally custom, let alone custom compiler, so it's all human labour.
 
 ### Level Names
 
