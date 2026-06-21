@@ -21,7 +21,7 @@ The general idea for the map is to use the game naming convention. Wasn't worth 
 ## Solutions
 
 I added some solutions in autohotkey format, see https://github.com/joric/ootss/tree/main/scripts/solutions
-A few marker popups have solutions too. It's kind of tedious to record and there's no solver (yet). If you wish to share, write me to the issues section.
+A few marker popups have solutions too. It's kind of tedious to record and there's no solver (yet). They also become kind of long after the second level. If you wish to share, write me to the issues section.
 You can use https://github.com/ArtyMcLabin/AHK2-Macro-Recorder to record keystrokes. F2 - Start/Stop recording macro, F3 - Edit macro in Notepad, F6 - Play macro. You only need WASD, X, and C keys for the solution.
 
 ## Development
