@@ -34,6 +34,8 @@ I tried to capture at 8192x8192 but apparently the game doesn't like square geom
 
 </details>
 
+TL;DR: I know the image is shitty, well, that's because the map draws in lowest LOD I can't change it in settings.
+
 ## TODO
 
 * Use single numbers for the markers, add color coding.
