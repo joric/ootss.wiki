@@ -18,14 +18,6 @@ The general idea for the map is to use the game naming convention. Wasn't worth 
 
 </details>
 
-## Solutions
-
-I added some solutions in autohotkey format, see https://github.com/joric/ootss/tree/main/scripts/solutions
-A few marker popups have solutions too. It's kind of tedious to record and there's no solver (yet). They also become kind of long after the second level. If you wish to share, write me to the issues section.
-You can use https://github.com/ArtyMcLabin/AHK2-Macro-Recorder to record keystrokes. F2 - Start/Stop recording macro, F3 - Edit macro in Notepad, F6 - Play macro. You only need WASD, X, and C keys for the solution.
-
-I am still figuring out the best way to share those solutions. They become kind of long after the second map and you often makes mistakes and I am not sure how to keep the solution readable. I'd rather have a sequence of moves than a sequence of keystrokes and delays. Sequence of moves could be rle-encoded probably, but that would complicate replay a little bit. Now you can just paste a string to autohotkey. Not it's just strings of lowercase chars, e.g mirror_1 is `ddxaaaaxaaaaaaw`, mirror_2 is `dsdxaaadddxsssssawwwssssxdd`.
-
 ## Development
 
 There's no tools for that game just yet, the engine is totally custom, let alone custom compiler, so it's all human labour.
@@ -50,6 +42,14 @@ There's a grid system, working on it. On the 1920x1080 screenshot the grid size 
 ![](https://github.com/user-attachments/assets/be3dc756-a83b-44ea-88ab-0b0228a31483)
 
 </details>
+
+## Solutions
+
+I added some solutions in autohotkey format, see https://github.com/joric/ootss/tree/main/scripts/solutions
+A few marker popups have solutions too. It's kind of tedious to record and there's no solver (yet). They also become kind of long after the second level. If you wish to share, write me to the issues section.
+You can use https://github.com/ArtyMcLabin/AHK2-Macro-Recorder to record keystrokes. F2 - Start/Stop recording macro, F3 - Edit macro in Notepad, F6 - Play macro. You only need WASD, X, and C keys for the solution.
+
+I am still figuring out the best way to share those solutions. They become kind of long after the second map and you often makes mistakes and I am not sure how to keep the solution readable. I'd rather have a sequence of moves than a sequence of keystrokes and delays. Sequence of moves could be rle-encoded probably, but that would complicate replay a little bit. Now you can just paste a string to autohotkey. Not it's just strings of lowercase chars, e.g mirror_1 is `ddxaaaaxaaaaaaw`, mirror_2 is `dsdxaaadddxsssssawwwssssxdd`.
 
 ## TODO
 
