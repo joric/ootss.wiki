@@ -37,7 +37,7 @@ I tried to capture at 8192x8192 but apparently the game doesn't like square geom
 
 ## TODO
 
-* Use single numbers for markers, use color coding.
+* Use single numbers for markers, add color coding.
 
 ## References
 
