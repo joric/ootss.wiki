@@ -5,7 +5,7 @@ The map features all 105 levels from Stage 2 Demo (Jun 19 2026).
 * Web: https://joric.github.io/ootss/
 * Source code: https://github.com/joric/ootss
 
-Used Sysinternals Process Monitor (filtered by CreateFile) to get true level names on loading (after pressing V).
+Used Sysinternals Process Monitor (filtered by CreateFile) to get level names, used virtual display to capture the map.
 
 I don't know any cheats or console commands to load the levels. The names are just to identify the levels properly.
 The general idea for the map is to use the game naming convention. Wasn't worth it, names are kind of random and don match the order.
