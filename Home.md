@@ -18,6 +18,8 @@ The general idea for the map is to use the game naming convention. Wasn't worth 
 
 </details>
 
+## Development
+
 There's a grid system, working on it. I also managed to do a high-res screenshot from a virtual display but the quality is bad. The overhead map goes into minimal LOD (even in high quality settings). It's barely noticeable in low resolution but it's very obvious in high-res. I can't stitch local maps (Q) because of camera distortion.
 
 Current map is 1920x1080 and the grid size is almost precisely 10 pixels with map center at 860, 740 (in pixels).
