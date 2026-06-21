@@ -32,9 +32,7 @@ Download [Universal Virtual Display Driver](https://github.com/timminator/Virtua
 
 ### Grid System
 
-There's a grid system, working on it.
-
-On the 1920x1080 screenshot the grid size is almost precisely 10 pixels with map center at 860, 740 (in pixels).
+There's a grid system, working on it. On the 1920x1080 screenshot the grid size is almost precisely 10 pixels with map center at 860,740.
 
 <details>
 <summary>Looks like cell 069, 104 is way out of the demo map if it's even coordinates. Or my coordinate system is wrong.</summary>
