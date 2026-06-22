@@ -26,7 +26,7 @@ The general idea for the map is to use the game naming convention. Wasn't worth 
 
 ## Gallery
 
-Added image gallery (swiper lib). Now it's easier to find map location by image. You click on the image in the marker popup, select map image, click on it and it brings you to location.
+Added image gallery (swiper lib). Now it's easier to find map location by image. You click on the image in the marker popup to open gallery, select map image in the gallery, click on it and it brings you to location.
 
 ## Development
 
