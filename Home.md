@@ -24,6 +24,10 @@ The general idea for the map is to use the game naming convention. Wasn't worth 
 * Install [Autohotkey](https://www.autohotkey.com/). Run [player.ahk](https://github.com/joric/ootss/blob/main/scripts/solutions/player.ahk). Press Alt+E to solve and go to next, Ctrl+Alt+E to set level by name, ESC to stop.
 * To record a solution, use [AHK2-Macro-Recorder](https://github.com/ArtyMcLabin/AHK2-Macro-Recorder), F2 to record, F3 to open, paste to raw, run `encode_raw.py` to convert.
 
+## Gallery
+
+Added image gallery (swiper lib). Now it's easier to find map location by image. You click on the image in the marker popup, select map image, click on it and it brings you to location.
+
 ## Development
 
 There's no tools for that game just yet, the engine is totally custom, let alone custom compiler, so it's all human labour.
