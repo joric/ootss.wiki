@@ -22,7 +22,7 @@ The general idea for the map is to use the game naming convention. Wasn't worth 
 
 No autosolver just yet. Typed a few solutions in rle format, see: https://github.com/joric/ootss/tree/main/scripts/solutions
 
-* Install [Autohotkey](https://www.autohotkey.com/). Run [player.ahk](https://github.com/joric/ootss/blob/main/scripts/solutions/player.ahk). Press Alt+E to solve and go to next, Ctrl+Alt+E to set level by name, ESC to stop.
+* Install [Autohotkey](https://www.autohotkey.com/). Run [player.ahk](https://github.com/joric/ootss/blob/main/scripts/solutions/player.ahk). Press Ctrl+E to select level to solve, Alt+E to solve and advance, ESC to stop.
 * To record a solution, use [AHK2-Macro-Recorder](https://github.com/ArtyMcLabin/AHK2-Macro-Recorder), F2 to record, F3 to open, paste to raw, run `encode_raw.py` to convert.
 
 You can also try to type those keys manually, e.g. `d2xa4xa6w` means `ddxaaaaxaaaaaaw`, but it's a lot to type.
