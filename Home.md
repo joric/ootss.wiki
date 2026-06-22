@@ -25,6 +25,8 @@ Added a few solutions in rle format, see: https://github.com/joric/ootss/tree/ma
 * Install [Autohotkey](https://www.autohotkey.com/). Run [player.ahk](https://github.com/joric/ootss/blob/main/scripts/solutions/player.ahk). Press Alt+E to solve and go to next, Ctrl+Alt+E to set level by name, ESC to stop.
 * To record a solution, use [AHK2-Macro-Recorder](https://github.com/ArtyMcLabin/AHK2-Macro-Recorder), F2 to record, F3 to open, paste to raw, run `encode_raw.py` to convert.
 
+You can also try to type those keys manually, E.g. `d2xa4xa6w` means `ddxaaaaxaaaaaaw`, but it's a lot to type.
+
 ## Gallery
 
 Added image gallery (swiper lib). Now it's easier to find map location by image. You click on the image in the marker popup to open gallery, select map image in the gallery, click on it and it brings you to location.
