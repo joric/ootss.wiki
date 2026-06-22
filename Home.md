@@ -20,7 +20,7 @@ The general idea for the map is to use the game naming convention. Wasn't worth 
 
 ## Solutions
 
-No autosolver just yet. Typed a few solutions in rle format, see: https://github.com/joric/ootss/tree/main/scripts/solutions
+There are a few solutions in Autohotkey format, see: https://github.com/joric/ootss/tree/main/scripts/solutions
 
 * Install [Autohotkey](https://www.autohotkey.com/). Run [player.ahk](https://github.com/joric/ootss/blob/main/scripts/solutions/player.ahk). Press Ctrl+E to select level to solve, Alt+E to solve and select next level, ESC to stop.
 * To record a solution, use [AHK2-Macro-Recorder](https://github.com/ArtyMcLabin/AHK2-Macro-Recorder), F2 to record, F3 to open, paste to raw, run `encode_raw.py` to convert.
