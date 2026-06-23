@@ -20,9 +20,9 @@ The general idea for the map is to use the game naming convention. Wasn't worth 
 
 ## Solutions
 
-There are a few solutions in Autohotkey format, see scripts here: https://github.com/joric/ootss/tree/main/scripts/solutions
+There are a few solutions in Autohotkey rle format, see text file here: https://github.com/joric/ootss/tree/main/data/solutions.txt
 
-* Install [Autohotkey](https://www.autohotkey.com/). Run [player.ahk](https://github.com/joric/ootss/blob/main/scripts/solutions/player.ahk). Press Ctrl+E to select level to solve, Alt+E to solve and select next level, ESC to stop.
+* Install [Autohotkey](https://www.autohotkey.com/). Run [solutionsPlayer.ahk](https://github.com/joric/ootss/blob/main/scripts/solutionsPlayer.ahk). Press Ctrl+E to select level to solve, Alt+E to solve and select next level, ESC to stop.
 * To record a solution, use [AHK2-Macro-Recorder](https://github.com/ArtyMcLabin/AHK2-Macro-Recorder), F2 to record, F3 to open, paste to raw, run `encode_raw.py` to convert.
 
 You can also try to type those keys manually, e.g. `d2xa4xa6w` means `ddxaaaaxaaaaaaw`, but it's a lot to type.
