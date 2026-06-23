@@ -35,7 +35,17 @@ Added image gallery (swiper lib). Now it's easier to find map location by image.
 
 There's no tools for that game just yet, the engine is totally custom, let alone custom compiler, so it's all human labour.
 
+### Grid System
+
 On the 1920x1080 overhead screenshot the grid size is about 10 pixels with map center at 860,740.
+
+<details>
+<summary>According to cheatengine, the center is at 80,69 and y grows up.</summary>
+
+![](https://github.com/user-attachments/assets/e8f9fd34-e67a-418d-8530-88c1f87dbd87)
+
+</details>
+
 
 ### Level Names
 
@@ -59,21 +69,14 @@ Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki
 </details>
 
 <details>
-<summary>Upd. according to cheatengine, the center is at 80,69 and y grows up. Fixed the map accordingly.</summary>
-
-![](https://github.com/user-attachments/assets/e8f9fd34-e67a-418d-8530-88c1f87dbd87)
-
-</details>
-
-<details>
-<summary>Markers on the picture are 69,104 (top left) and 104,69 (bottom right) - look like walls and water</summary>
+<summary>Moved center to 80,69. Markers on the picture are 69,104 and 104,69 - look like walls and water.</summary>
 
 ![](https://github.com/user-attachments/assets/7600de2a-7939-4cbd-836d-e404a6d47cfc)
 
 </details>
 
 <details>
-<summary>On the introductory map 069,104 are a bit off but close to final credits. Pick up a map (above the exit) to zoom out.</summary>
+<summary>On the introductory map 069,104 are a bit off, but close to the final credits. Pick up a map (above the exit) to zoom out.</summary>
 
 ![](https://github.com/user-attachments/assets/f0a30616-4b8b-4777-b4f1-fd02cf1aa52b)
 
