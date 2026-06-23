@@ -63,14 +63,14 @@ On the 1920x1080 overhead screenshot the grid size is about 10 pixels with map c
 ### 069,104
 
 <details>
-<summary>Looks like cell 069,104 is way out of the demo map if it's even coordinates. Or my coordinate system is wrong.</summary>
+<summary>Shortly after start there'ss an introductory plaque that features number 067,104.</summary>
 
 ![](https://github.com/user-attachments/assets/be3dc756-a83b-44ea-88ab-0b0228a31483)
 
 </details>
 
 <details>
-<summary>Moved center to 80,69. In the overworld, markers on the picture are 69,104 and 104,69 - look like walls and water.</summary>
+<summary>Moved center from 0,0 to 80,69. In the overworld, markers on the picture are 69,104 and 104,69 - look like walls and water.</summary>
 
 ![](https://github.com/user-attachments/assets/7600de2a-7939-4cbd-836d-e404a6d47cfc)
 
