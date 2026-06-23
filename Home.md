@@ -35,6 +35,18 @@ Added image gallery (swiper lib). Now it's easier to find map location by image.
 
 There's no tools for that game just yet, the engine is totally custom, let alone custom compiler, so it's all human labour.
 
+### Level Names
+
+Launch game, launch [Sysinternals Process Monitor](https://learn.microsoft.com/en-us/sysinternals/downloads/procmon). Add filters `Process Name` - `is` - `sinking_star.exe`, `Operation` - `is` - `CreateFile`, `Path` - `contains` - `levels`. Load the level in the game, you will see all the file names the game reads.
+
+### Map Capture
+
+Download [Universal Virtual Display Driver](https://github.com/timminator/Virtual-Display-Driver/releases). Unpack to `C:\IddSampleDriver`. Edit `option.txt`, add `16384, 9216, 30`. Do not install .inf from explorer, use Device Manager - Action - Add legacy hardware - Display Drivers - Have disk. Set virtual display resolution to 16384x9216, run the game, open map, press Win+Shift+Right to move the game to Virtual Display, press PrnScr, paste image into editor. I tried to capture at 8192x8192 but apparently the game doesn't like square geometry (cuts the map). Meshes are broken, because the map draws in lowest LOD. Local maps (Q) can't be used because of perspective projection.
+
+### Regions
+
+Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki/#regions) (raster map traced with `rasterio` and cleaned up with `mapshaper`. Regions appear to be slightly off in the demo, e.g. `heroes2_10` level does not belong to any region boundaries.
+
 ### Grid System
 
 On the 1920x1080 overhead screenshot the grid size is about 10 pixels with map center at 860,740.
@@ -47,19 +59,6 @@ On the 1920x1080 overhead screenshot the grid size is about 10 pixels with map c
 * [sinking_star.CT](https://github.com/joric/ootss/blob/main/scripts/sinking_star.CT)
 
 </details>
-
-
-### Level Names
-
-Launch game, launch [Sysinternals Process Monitor](https://learn.microsoft.com/en-us/sysinternals/downloads/procmon). Add filters `Process Name` - `is` - `sinking_star.exe`, `Operation` - `is` - `CreateFile`, `Path` - `contains` - `levels`. Load the level in the game, you will see all the file names the game reads.
-
-### Map Capture
-
-Download [Universal Virtual Display Driver](https://github.com/timminator/Virtual-Display-Driver/releases). Unpack to `C:\IddSampleDriver`. Edit `option.txt`, add `16384, 9216, 30`. Do not install .inf from explorer, use Device Manager - Action - Add legacy hardware - Display Drivers - Have disk. Set virtual display resolution to 16384x9216, run the game, open map, press Win+Shift+Right to move the game to Virtual Display, press PrnScr, paste image into editor. I tried to capture at 8192x8192 but apparently the game doesn't like square geometry (cuts the map). Meshes are broken, because the map draws in lowest LOD. Local maps (Q) can't be used because of perspective projection.
-
-### Regions
-
-Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki/#regions) (raster map traced with `rasterio` and cleaned up with `mapshaper`. Regions appear to be slightly off in the demo, e.g. `heroes2_10` level does not belong to any region boundaries.
 
 ### 069,104
 
