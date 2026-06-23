@@ -78,7 +78,7 @@ Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki
 <details>
 <summary>On the introductory map 069,104 are a bit off, but close to the final credits. Pick up a map (above the exit) to zoom out.</summary>
 
-![](https://github.com/user-attachments/assets/f0a30616-4b8b-4777-b4f1-fd02cf1aa52b)
+![](https://github.com/user-attachments/assets/a28c831f-8904-45d3-88ba-1cb83ac5d203)
 
 </details>
 
