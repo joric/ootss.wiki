@@ -35,6 +35,8 @@ Added image gallery (swiper lib). Now it's easier to find map location by image.
 
 There's no tools for that game just yet, the engine is totally custom, let alone custom compiler, so it's all human labour.
 
+On the 1920x1080 overhead screenshot the grid size is about 10 pixels with map center at 860,740.
+
 ### Level Names
 
 Launch game, launch [Sysinternals Process Monitor](https://learn.microsoft.com/en-us/sysinternals/downloads/procmon). Add filters `Process Name` - `is` - `sinking_star.exe`, `Operation` - `is` - `CreateFile`, `Path` - `contains` - `levels`. Load the level in the game, you will see all the file names the game reads.
@@ -47,12 +49,10 @@ Download [Universal Virtual Display Driver](https://github.com/timminator/Virtua
 
 Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki/#regions) (raster map traced with `rasterio` and cleaned up with `mapshaper`. Regions appear to be slightly off in the demo, e.g. `heroes2_10` level does not belong to any region boundaries.
 
-### Grid System
-
-There's a grid system, working on it. On the 1920x1080 screenshot the grid size is about 10 pixels with map center at 860,740.
+### 069,104
 
 <details>
-<summary>Looks like cell 069, 104 is way out of the demo map if it's even coordinates. Or my coordinate system is wrong.</summary>
+<summary>Looks like cell 069,104 is way out of the demo map if it's even coordinates. Or my coordinate system is wrong.</summary>
 
 ![](https://github.com/user-attachments/assets/be3dc756-a83b-44ea-88ab-0b0228a31483)
 
@@ -72,6 +72,12 @@ There's a grid system, working on it. On the 1920x1080 screenshot the grid size 
 
 </details>
 
+<details>
+<summary>On the introductory map 069,104 are a bit off but close to final credits. Pick up a map (above the exit) to zoom out.</summary>
+
+![](https://github.com/user-attachments/assets/f0a30616-4b8b-4777-b4f1-fd02cf1aa52b)
+
+</details>
 
 ## References
 
