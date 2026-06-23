@@ -60,10 +60,6 @@ There's a grid system, working on it. On the 1920x1080 screenshot the grid size 
 
 </details>
 
-## TODO
-
-* Use single numbers for the markers, add color coding.
-
 ## References
 
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1uaotqz/order_of_the_sinking_star_interactive_map_with/
