@@ -63,7 +63,7 @@ On the 1920x1080 overhead screenshot the grid size is about 10 pixels with map c
 ### 069,104
 
 <details>
-<summary>Shortly after start, in the introductory world there's a plaque with number 067,104. Doesn't seem like proper coordinates.</summary>
+<summary>Shortly after start, in the introductory world there's a plaque with number 067,104. Looks like location on the map.</summary>
 
 ![](https://github.com/user-attachments/assets/be3dc756-a83b-44ea-88ab-0b0228a31483)
 
