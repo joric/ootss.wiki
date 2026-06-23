@@ -59,7 +59,7 @@ There's a grid system, working on it. On the 1920x1080 screenshot the grid size 
 </details>
 
 <details>
-<summary>**Upd.** according to Cheat Engine, the center is at 80,69 and y grows up. Fixed the map accordingly.</summary>
+<summary>Upd. according to Cheat Engine, the center is at 80,69 and y grows up. Fixed the map accordingly.</summary>
 
 ![](https://github.com/user-attachments/assets/e8f9fd34-e67a-418d-8530-88c1f87dbd87)
 
