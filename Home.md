@@ -66,7 +66,7 @@ There's a grid system, working on it. On the 1920x1080 screenshot the grid size 
 </details>
 
 <details>
-<summary>top left is 69,104 bottom right is 104,69. seems like walls and water</summary>
+<summary>Markers on the picture are 69,104 (top left) and 104,69 (bottom right) - look like walls and water</summary>
 
 ![](https://github.com/user-attachments/assets/7600de2a-7939-4cbd-836d-e404a6d47cfc)
 
