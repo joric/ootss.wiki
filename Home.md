@@ -47,7 +47,7 @@ The overhead map goes into minimal LOD (even in high quality settings). It's bar
 
 ### Regions
 
-Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki/#regions) (raster map traced with `rasterio` and cleaned up with `mapshaper`. Regions appear to be slightly off in the demo, e.g. `heroes2_10` level does not belong to heroes 2 region boundaries.
+Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki/#regions) (raster map traced with `rasterio` and cleaned up with `mapshaper`. Regions appear to be slightly off in the demo, e.g. `heroes2_10` level does not belong to any region boundaries.
 
 ### Grid System
 
