@@ -45,6 +45,10 @@ Download [Universal Virtual Display Driver](https://github.com/timminator/Virtua
 
 The overhead map goes into minimal LOD (even in high quality settings). It's barely noticeable in low resolution but it's very obvious in high-res. I can't stitch local maps (Q) because of camera distortion. I know the meshes on the image are broken, that's because the map draws in lowest LOD, I can't change it in settings and I don't have other options for now.
 
+### Regions
+
+Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki/#regions). Regions appear to be slightly off in the demo, e.g. `heroes2_10` level does not belong to heroes 2 region boundaries.
+
 ### Grid System
 
 There's a grid system, working on it. On the 1920x1080 screenshot the grid size is about 10 pixels with map center at 860,740.
