@@ -70,14 +70,14 @@ On the 1920x1080 overhead screenshot the grid size is about 10 pixels with map c
 </details>
 
 <details>
-<summary>Moved center to 80,69. Markers on the picture are 69,104 and 104,69 - look like walls and water.</summary>
+<summary>Moved center to 80,69. In the overworld, markers on the picture are 69,104 and 104,69 - look like walls and water.</summary>
 
 ![](https://github.com/user-attachments/assets/7600de2a-7939-4cbd-836d-e404a6d47cfc)
 
 </details>
 
 <details>
-<summary>On the introductory map 069,104 are a bit off, but close to the final credits. Pick up a map (above the exit) to zoom out.</summary>
+<summary>In the introductory world 069,104 are a bit off, but close to the final credits. Pick up a map (above the exit) to zoom out.</summary>
 
 ![](https://github.com/user-attachments/assets/a28c831f-8904-45d3-88ba-1cb83ac5d203)
 
