@@ -33,7 +33,7 @@ Added image gallery (swiper lib). Now it's easier to find map location by image.
 
 ## Development
 
-There's no tools for that game just yet, the engine is totally custom, let alone custom compiler, so it's all human labour.
+There are no tools for that game just yet, the engine is totally custom, let alone custom compiler, so it's all human labour.
 
 ### Level Names
 
