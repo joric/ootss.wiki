@@ -83,6 +83,8 @@ On the 1920x1080 overhead screenshot the grid size is about 10 pixels with map c
 
 </details>
 
+Also see [#1](https://github.com/joric/ootss/issues/1).
+
 ## References
 
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1uaotqz/order_of_the_sinking_star_interactive_map_with/
