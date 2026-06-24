@@ -49,7 +49,7 @@ Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki
 
 ### Grid System
 
-On the 1920x1080 overhead screenshot the grid size is about 10 pixels with map center at 860,740.
+On the 1920x1080 overhead screenshot the grid size is precisely 10 pixels with map center at 860,740.
 
 <details>
 <summary>The center of the grid is at 80,69 and y grows up.</summary>
