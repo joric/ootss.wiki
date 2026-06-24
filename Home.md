@@ -70,7 +70,7 @@ On the 1920x1080 overhead screenshot the grid size is about 10 pixels with map c
 </details>
 
 <details>
-<summary>Moved center from 0,0 to 80,69. In the overworld, markers on the picture are 69,104 and 104,69 but it's just walls and water.</summary>
+<summary>After centering the overworld map at 80,69, markers at 69,104 and 104,69 are just walls and water.</summary>
 
 ![](https://github.com/user-attachments/assets/7600de2a-7939-4cbd-836d-e404a6d47cfc)
 
