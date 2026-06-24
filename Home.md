@@ -30,7 +30,12 @@ Some levels have solutions in Autohotkey rle format, see file here: https://gith
 
 Needs short keypresses. You can also try to type it manually, e.g. `ddxaaaaxaaaaaaw` means `d2xa4xa6w`, but it's a lot to type.
 
+<details>
+<summary>Solution Player GUI</summary>
+
 ![](https://github.com/user-attachments/assets/1ad3dc71-2b8c-4030-a06e-080765bb2f07)
+
+</details>
 
 ## Development
 
