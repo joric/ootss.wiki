@@ -60,8 +60,6 @@ On the 1920x1080 overhead screenshot the grid size is precisely 10 pixels with m
 
 </details>
 
-### 069,104
-
 <details>
 <summary>Shortly after start, in the introductory world there's a plaque with number 069,104. Looks like location on the map.</summary>
 
