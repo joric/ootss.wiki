@@ -48,7 +48,7 @@ On the 1920x1080 overhead screenshot the grid size is precisely 10 pixels with m
 
 Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki/#regions) (raster map traced with `rasterio` and cleaned up with `mapshaper`. Regions appear to be slightly off in the demo, e.g. `heroes2_10` level does not belong to any region boundaries.
 
-## 069,104
+## Secrets
 
 
 The 069,104 plaque implies that you are the 069,105th person to enter (it's an old Zork-related joke, see [#1](https://github.com/joric/ootss/issues/1)). 
