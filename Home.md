@@ -56,19 +56,19 @@ Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki
 
 * [sinking_star.CT](https://github.com/joric/ootss/blob/main/scripts/sinking_star.CT)
 
+<details>
+<summary>After centering the overworld map at 80,69, the point at 69,104 is to the left of heroes region, nothing fancy there.</summary>
+
+![](https://github.com/user-attachments/assets/5d1f3470-937b-4fd2-99b6-1e0c65af6848)
+
+</details>
+
 </details>
 
 <details>
 <summary>Shortly after start, in the introductory world there's a plaque with number 069,104. Looks like location on the map.</summary>
 
 ![](https://github.com/user-attachments/assets/be3dc756-a83b-44ea-88ab-0b0228a31483)
-
-</details>
-
-<details>
-<summary>After centering the overworld map at 80,69, the point at 69,104 is to the left of heroes region, nothing fancy there.</summary>
-
-![](https://github.com/user-attachments/assets/5d1f3470-937b-4fd2-99b6-1e0c65af6848)
 
 </details>
 
