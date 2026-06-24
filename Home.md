@@ -22,8 +22,7 @@ The general idea for the map was to use the original naming. Wasn't worth it, na
 
 There are a few solutions in Autohotkey rle format, see file here: https://github.com/joric/ootss/tree/main/data/solutions.txt
 
-* Install [Autohotkey](https://www.autohotkey.com/). Run [player.ahk](https://github.com/joric/ootss/blob/main/scripts/player.ahk). Press Ctrl+E to select level to solve, Alt+E to solve and go to next level, ESC to stop.
-* To record a solution, use [AHK2-Macro-Recorder](https://github.com/ArtyMcLabin/AHK2-Macro-Recorder), F2 to record, F3 to open, paste to file, run [rle_encoder.py](https://github.com/joric/ootss/blob/main/scripts/rle_encoder.py) to convert.
+* Install [Autohotkey](https://www.autohotkey.com/). Run [player.ahk](https://github.com/joric/ootss/blob/main/scripts/player.ahk). Press Ctrl+E to select level, Ctrl+Alt+E to record, Alt+E to play, ESC to stop.
 
 You can also try to type those keys manually, e.g. `d2xa4xa6w` means `ddxaaaaxaaaaaaw`, but it's a lot to type.
 
