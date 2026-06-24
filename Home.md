@@ -4,6 +4,7 @@ The map features all 105 levels from the Order of the Sinking Star Demo 2 (Jun 1
 
 * Web: https://joric.github.io/ootss/
 * Source code: https://github.com/joric/ootss
+* Steam: https://store.steampowered.com/app/499170/Order_of_the_Sinking_Star/
 
 Uses Sysinternals Process Monitor (filtered by CreateFile) to get level names, uses 16k virtual display to capture the map.
 
