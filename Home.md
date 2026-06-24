@@ -18,6 +18,10 @@ Uses Sysinternals Process Monitor (filtered by CreateFile) to get level names, u
 I don't know any cheats or console commands to load the levels. The names are just to identify the levels properly.
 The general idea for the map was to use the original naming. Wasn't worth it, names are kind of random and don match the order.
 
+## Gallery
+
+Press Escape or click on the image in the marker popup to toggle image gallery (swiper lib). Select map image in the gallery, click on it (or press Enter) and it brings you to location.
+
 ## Solutions
 
 Some levels have solutions in Autohotkey rle format, see file here: https://github.com/joric/ootss/tree/main/data/solutions.txt
@@ -27,11 +31,6 @@ Some levels have solutions in Autohotkey rle format, see file here: https://gith
 Needs short keypresses. You can also try to type it manually, e.g. `ddxaaaaxaaaaaaw` means `d2xa4xa6w`, but it's a lot to type.
 
 ![](https://github.com/user-attachments/assets/1ad3dc71-2b8c-4030-a06e-080765bb2f07)
-
-
-## Gallery
-
-Press Escape or click on the image in the marker popup to toggle image gallery (swiper lib). Select map image in the gallery, click on it (or press Enter) and it brings you to location.
 
 ## Development
 
