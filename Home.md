@@ -75,7 +75,7 @@ On the 1920x1080 overhead screenshot the grid size is precisely 10 pixels with m
 </details>
 
 <details>
-<summary>In the introductory world (there's a map item above the exit, to zoom), 069,104 is in the credits hall.</summary>
+<summary>In the introductory world (there's a map item above the exit, to zoom out), 069,104 is in the credits hall.</summary>
 
 ![](https://github.com/user-attachments/assets/eb52a33c-0951-479c-b58b-7a899551adbd)
 
