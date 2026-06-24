@@ -22,7 +22,7 @@ The general idea for the map was to use the original naming. Wasn't worth it, na
 
 Some levels have solutions in Autohotkey rle format, see file here: https://github.com/joric/ootss/tree/main/data/solutions.txt
 
-* Install [Autohotkey](https://www.autohotkey.com/). Run [player.ahk](https://github.com/joric/ootss/blob/main/scripts/player.ahk). Press Ctrl+E to select level, Ctrl+Alt+E to record, Alt+E to play, ESC to stop.
+* Install [Autohotkey](https://www.autohotkey.com/). Run [player.ahk](https://github.com/joric/ootss/blob/main/scripts/player.ahk). Press Ctrl+Alt+E to select level, Ctrl+E to record, Alt+E to play, ESC to stop.
 
 Uses 150ms keypresses. You can also try to type it manually, e.g. `rrxllllxluuuuuu` means `r2xl4xl6u`, but it's a lot to type.
 
