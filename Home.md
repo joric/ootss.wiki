@@ -80,7 +80,7 @@ Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki
 
 
 <details>
-<summary>In the introductory world (there's a map item above the exit, to zoom out), 069,104 is in the credits hall.</summary>
+<summary>In the introductory world (pick up a map item above the level exit to zoom out), 069,104 is in the credits hall.</summary>
 
 ![](https://github.com/user-attachments/assets/eb52a33c-0951-479c-b58b-7a899551adbd)
 
