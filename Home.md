@@ -4,7 +4,6 @@ The map features all 105 levels from the Order of the Sinking Star Demo 2 (Jun 1
 
 * Web: https://joric.github.io/ootss/
 * Source code: https://github.com/joric/ootss
-* Steam: https://store.steampowered.com/app/499170/Order_of_the_Sinking_Star/
 
 Uses Sysinternals Process Monitor (filtered by CreateFile) to get level names, uses 16k virtual display to capture the map.
 
@@ -98,6 +97,7 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 
 ## References
 
+* https://store.steampowered.com/app/499170/Order_of_the_Sinking_Star/
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1uaotqz/order_of_the_sinking_star_interactive_map_with/
 * https://youtu.be/lOzOaELzQ_Q My Mirror Isles solutions from Demo Phase 1
 * https://youtu.be/H01krPef69U Demo Phase 1 speedrun in 32 minutes
