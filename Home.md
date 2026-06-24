@@ -53,9 +53,6 @@ Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki
 
 The 069,104 plaque implies that you are the 069,105th person to enter (it's an old Zork-related joke, see [#1](https://github.com/joric/ootss/issues/1)). 
 
-* https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1u9vanc/069_104/
-* https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1u8q385/what_do_numbers_069104_mean/
-
 <details>
 <summary>Shortly after start, in the introductory world there's a plaque with number 069,104. Looks like location on the map.</summary>
 
@@ -90,6 +87,10 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 ![](https://github.com/user-attachments/assets/eb52a33c-0951-479c-b58b-7a899551adbd)
 
 </details>
+
+
+* https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1u9vanc/069_104/
+* https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1u8q385/what_do_numbers_069104_mean/
 
 ## References
 
