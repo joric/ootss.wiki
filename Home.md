@@ -77,7 +77,7 @@ On the 1920x1080 overhead screenshot the grid size is about 10 pixels with map c
 </details>
 
 <details>
-<summary>In the introductory world, 069,104 is a wall under the credits gallery. You can pick up a map (above the exit) to zoom out.</summary>
+<summary>In the introductory world (you can pick up a map above the exit to zoom out), 069,104 is a wall under the credits gallery.</summary>
 
 ![](https://github.com/user-attachments/assets/eb52a33c-0951-479c-b58b-7a899551adbd)
 
