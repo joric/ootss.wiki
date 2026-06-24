@@ -77,9 +77,9 @@ On the 1920x1080 overhead screenshot the grid size is about 10 pixels with map c
 </details>
 
 <details>
-<summary>In the introductory world 069,104 are a bit off, but close to the final credits. Pick up a map (above the exit) to zoom out.</summary>
+<summary>In the introductory world, 069,104 (with z=2) is final credits. You can pick up a map (above the exit) to zoom out.</summary>
 
-![](https://github.com/user-attachments/assets/a28c831f-8904-45d3-88ba-1cb83ac5d203)
+![](https://github.com/user-attachments/assets/eb52a33c-0951-479c-b58b-7a899551adbd)
 
 </details>
 
