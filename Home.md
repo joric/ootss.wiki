@@ -24,9 +24,10 @@ There are a few solutions in Autohotkey rle format, see file here: https://githu
 
 * Install [Autohotkey](https://www.autohotkey.com/). Run [player.ahk](https://github.com/joric/ootss/blob/main/scripts/player.ahk). Press Ctrl+E to select level, Ctrl+Alt+E to record, Alt+E to play, ESC to stop.
 
-![](https://github.com/user-attachments/assets/187b6285-c4e4-40dd-853e-0c8148876ac9)
-
 Needs short keypresses. You can also try to type it manually, e.g. `d2xa4xa6w` means `ddxaaaaxaaaaaaw`, but it's a lot to type.
+
+![](https://github.com/user-attachments/assets/1ad3dc71-2b8c-4030-a06e-080765bb2f07)
+
 
 ## Gallery
 
