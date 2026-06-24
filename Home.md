@@ -47,7 +47,7 @@ Download [Universal Virtual Display Driver](https://github.com/timminator/Virtua
 
 Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki/#regions) (raster map traced with `rasterio` and cleaned up with `mapshaper`. Regions appear to be slightly off in the demo, e.g. `heroes2_10` level does not belong to any region boundaries.
 
-### Grid System
+## 069,104
 
 On the 1920x1080 overhead screenshot the grid size is precisely 10 pixels with map center at 860,740.
 
