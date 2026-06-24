@@ -26,7 +26,7 @@ There are a few solutions in Autohotkey rle format, see file here: https://githu
 
 ![](https://github.com/user-attachments/assets/187b6285-c4e4-40dd-853e-0c8148876ac9)
 
-Type in short bursts. You can also try to type those keys manually, e.g. `d2xa4xa6w` means `ddxaaaaxaaaaaaw`, but it's a lot to type.
+Needs short keypresses. You can also try to type it manually, e.g. `d2xa4xa6w` means `ddxaaaaxaaaaaaw`, but it's a lot to type.
 
 ## Gallery
 
