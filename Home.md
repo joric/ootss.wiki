@@ -50,11 +50,23 @@ Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki
 ## 069,104
 
 <details>
+<summary>Shortly after start, in the introductory world there's a plaque with number 069,104. Looks like location on the map.</summary>
+
+![](https://github.com/user-attachments/assets/be3dc756-a83b-44ea-88ab-0b0228a31483)
+
+</details>
+
+
+<details>
 <summary>The cage in the center of the map is at 80,69 and Y grows up (you can find player's coordinates in memory).</summary>
 
 ![](https://github.com/user-attachments/assets/e8f9fd34-e67a-418d-8530-88c1f87dbd87)
 
 * [sinking_star.CT](https://github.com/joric/ootss/blob/main/scripts/sinking_star.CT)
+
+</details>
+
+
 
 <details>
 <summary>After centering the overworld map at 80,69, the point at 69,104 is to the left of heroes region, nothing fancy there.</summary>
@@ -63,14 +75,7 @@ Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki
 
 </details>
 
-</details>
 
-<details>
-<summary>Shortly after start, in the introductory world there's a plaque with number 069,104. Looks like location on the map.</summary>
-
-![](https://github.com/user-attachments/assets/be3dc756-a83b-44ea-88ab-0b0228a31483)
-
-</details>
 
 <details>
 <summary>In the introductory world (there's a map item above the exit, to zoom out), 069,104 is in the credits hall.</summary>
@@ -78,6 +83,8 @@ Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki
 ![](https://github.com/user-attachments/assets/eb52a33c-0951-479c-b58b-7a899551adbd)
 
 </details>
+
+
 
 Also see [#1](https://github.com/joric/ootss/issues/1).
 
