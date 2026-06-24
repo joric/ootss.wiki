@@ -89,6 +89,9 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 
 </details>
 
+* https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1u9vanc/069_104/
+* https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1u8q385/what_do_numbers_069104_mean/
+
 ## References
 
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1uaotqz/order_of_the_sinking_star_interactive_map_with/
