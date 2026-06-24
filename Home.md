@@ -70,7 +70,7 @@ On the 1920x1080 overhead screenshot the grid size is precisely 10 pixels with m
 </details>
 
 <details>
-<summary>After centering the overworld map at 80,69, marker at 69,104,2 is to the left of heroes region, nothing fancy there.</summary>
+<summary>After centering the overworld map at 80,69, marker at 69,104,2 (z=2) is to the left of heroes region, nothing fancy there.</summary>
 
 ![](https://github.com/user-attachments/assets/5d1f3470-937b-4fd2-99b6-1e0c65af6848)
 
