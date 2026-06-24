@@ -27,7 +27,7 @@ There are a few solutions in Autohotkey rle format, see file here: https://githu
 
 You can also try to type those keys manually, e.g. `d2xa4xa6w` means `ddxaaaaxaaaaaaw`, but it's a lot to type.
 
-## Images
+## Gallery
 
 Added image gallery (swiper lib). Now it's easier to find map location by image. You click on the image in the marker popup to open gallery, select map image in the gallery, click on it and it brings you to location.
 
@@ -77,7 +77,7 @@ On the 1920x1080 overhead screenshot the grid size is precisely 10 pixels with m
 </details>
 
 <details>
-<summary>In the introductory world (you can pick up a map above the exit to zoom out), 069,104 is a wall under the credits gallery.</summary>
+<summary>In the introductory world (you can pick up a map above the exit to zoom out), 069,104 is a wall under the credits hall.</summary>
 
 ![](https://github.com/user-attachments/assets/eb52a33c-0951-479c-b58b-7a899551adbd)
 
