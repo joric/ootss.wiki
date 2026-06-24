@@ -51,6 +51,8 @@ Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki
 ## 069,104
 
 
+The 069,104 plaque implies that you are the 069,105th person to enter (it's an old Zork-related joke, see [#1](https://github.com/joric/ootss/issues/1)). 
+
 
 <details>
 <summary>Shortly after start, in the introductory world there's a plaque with number 069,104. Looks like location on the map.</summary>
@@ -86,8 +88,6 @@ Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki
 ![](https://github.com/user-attachments/assets/eb52a33c-0951-479c-b58b-7a899551adbd)
 
 </details>
-
-The 069,104 plaque implies that you are the 069,105th person to enter (it's an old Zork-related joke, see [#1](https://github.com/joric/ootss/issues/1)). 
 
 ## References
 
