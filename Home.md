@@ -87,7 +87,7 @@ Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki
 </details>
 
 
-Also see [#1](https://github.com/joric/ootss/issues/1). The plague 069,104 implies that you are the 069,105th person to enter (it's an old Zork-related joke).
+Also see [#1](https://github.com/joric/ootss/issues/1). The 069,104 plaque implies that you are the 069,105th person to enter (it's an old Zork-related joke).
 
 ## References
 
