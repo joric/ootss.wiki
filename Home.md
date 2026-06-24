@@ -88,5 +88,5 @@ Also see [#1](https://github.com/joric/ootss/issues/1).
 ## References
 
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1uaotqz/order_of_the_sinking_star_interactive_map_with/
-* https://youtu.be/lOzOaELzQ_Q Mirror Isles Solutions from Demo 1
+* https://youtu.be/lOzOaELzQ_Q My Mirror Isles Solutions from Demo Phase 1
 * https://youtu.be/H01krPef69U Demo Phase 1 speedrun in 32 minutes
