@@ -29,7 +29,7 @@ You can also try to type those keys manually, e.g. `d2xa4xa6w` means `ddxaaaaxaa
 
 ## Gallery
 
-Press Escape to toggle image gallery (swiper lib). It makes easy to find map location by image. Simply select map image in the gallery, click on it (or press Enter) and it brings you to location.
+Press Escape or click on the image in the marker popup to toggle image gallery (swiper lib). Select map image in the gallery, click on it (or press Enter) and it brings you to location.
 
 ## Development
 
