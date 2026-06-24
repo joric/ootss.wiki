@@ -49,8 +49,6 @@ Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki
 
 ## 069,104
 
-On the 1920x1080 overhead screenshot the grid size is precisely 10 pixels with map center at 860,740.
-
 <details>
 <summary>The cage in the center of the map is at 80,69 and Y grows up (you can find player's coordinates in memory).</summary>
 
