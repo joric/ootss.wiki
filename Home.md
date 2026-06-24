@@ -49,6 +49,8 @@ Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki
 
 ## 069,104
 
+
+
 <details>
 <summary>Shortly after start, in the introductory world there's a plaque with number 069,104. Looks like location on the map.</summary>
 
@@ -85,8 +87,7 @@ Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki
 </details>
 
 
-
-Also see [#1](https://github.com/joric/ootss/issues/1).
+Also see [#1](https://github.com/joric/ootss/issues/1). The plague 069,104 implies that you are the 069,105th person to enter (Zork-related joke).
 
 ## References
 
