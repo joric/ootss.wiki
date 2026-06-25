@@ -23,7 +23,7 @@ The general idea for the map was to use the original naming. Wasn't worth it, na
 
 Some levels have solutions in Autohotkey rle format, see file here: https://github.com/joric/ootss/tree/main/data/solutions.txt
 
-* Install [Autohotkey](https://www.autohotkey.com/). Run [Solution Player](https://github.com/joric/ootss/blob/main/scripts/player.ahk). Press Ctrl+E to record, Alt+E to play, Ctrl+Shift+E to play and advance, ESC to stop.
+* Install [Autohotkey](https://www.autohotkey.com/). Run [Solution Player](https://github.com/joric/ootss/blob/main/scripts/player.ahk). Press Ctrl+E to record, Alt+E to play, Ctrl+Shift+E to play/advance, ESC to stop.
 
 <details>
 <summary>Solution Player sends keystrokes with 150 ms interval, so record very carefully, use single keypresses.</summary>
