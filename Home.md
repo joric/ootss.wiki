@@ -108,4 +108,5 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1uaotqz/order_of_the_sinking_star_interactive_map_with/
 * https://youtu.be/lOzOaELzQ_Q My Mirror Isles solutions from Demo Phase 1
 * https://youtu.be/H01krPef69U Demo Phase 1 speedrun in 32 minutes
+* https://youtu.be/evjZ_kY9hOk Demo Phase 2 full playthrough, 105 levels
 * https://github.com/qiekn/ootss Wiki-like notes of Order of the Sinking Star
