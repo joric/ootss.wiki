@@ -5,19 +5,6 @@ The map features all 105 levels from the Order of the Sinking Star Demo 2 (Jun 1
 * Web: https://joric.github.io/ootss/
 * Source code: https://github.com/joric/ootss
 
-Uses Sysinternals Process Monitor (filtered by CreateFile) to get level names, uses 16k virtual display to capture the map.
-
-<details>
-<summary>I used my own numbering back then and it was way off, so I thought I'd rather use map names from the game engine.</summary>
-
-[![](https://i3.ytimg.com/vi/lOzOaELzQ_Q/maxresdefault.jpg)](https://youtu.be/lOzOaELzQ_Q)
-<br>_YouTube video with arbitrary numbering. Courtesy of YouTube, https://youtu.be/lOzOaELzQ_Q_
-
-</details>
-
-I don't know any cheats or console commands to load the levels. The names are just to identify the levels properly.
-The general idea for the map was to use the original naming. Wasn't worth it, names are kind of random and don match the order.
-
 ## Solutions
 
 Some levels have solutions in Autohotkey rle format, see file here: https://github.com/joric/ootss/tree/main/data/solutions.txt
@@ -40,6 +27,19 @@ Press Escape or click on the image in the marker popup to toggle image gallery (
 There are no tools for that game just yet, the engine is totally custom, let alone custom compiler, so it's all human labour.
 
 ### Level Names
+
+Uses Sysinternals Process Monitor (filtered by CreateFile) to get level names, uses 16k virtual display to capture the map.
+
+<details>
+<summary>I used my own numbering back then and it was way off, so I thought I'd rather use map names from the game engine.</summary>
+
+[![](https://i3.ytimg.com/vi/lOzOaELzQ_Q/maxresdefault.jpg)](https://youtu.be/lOzOaELzQ_Q)
+<br>_YouTube video with arbitrary numbering. Courtesy of YouTube, https://youtu.be/lOzOaELzQ_Q_
+
+</details>
+
+I don't know any cheats or console commands to load the levels. The names are just to identify the levels properly.
+The general idea for the map was to use the original naming. Wasn't worth it, names are kind of random and don match the order.
 
 Launch game, launch [Sysinternals Process Monitor](https://learn.microsoft.com/en-us/sysinternals/downloads/procmon). Add filters `Process Name` - `is` - `sinking_star.exe`, `Operation` - `is` - `CreateFile`, `Path` - `contains` - `levels`. Load the level in the game, you will see all the file names the game reads.
 
