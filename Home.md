@@ -26,7 +26,7 @@ Some levels have solutions in Autohotkey rle format, see file here: https://gith
 * Install [Autohotkey](https://www.autohotkey.com/). Run [Solution Player](https://github.com/joric/ootss/blob/main/scripts/player.ahk). Press Ctrl+Alt+E to select slot, Ctrl+E to record, Alt+E to play, ESC to stop.
 
 <details>
-<summary>Solution Player sends keystrokes with 150 ms interval, so record very carefully, using single keypresses.</summary>
+<summary>Solution Player sends keystrokes with 150 ms interval, so record very carefully, use single keypresses.</summary>
 
 ![](https://github.com/user-attachments/assets/1ad3dc71-2b8c-4030-a06e-080765bb2f07)
 
