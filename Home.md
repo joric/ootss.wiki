@@ -98,7 +98,8 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 
 ## Shout Outs
 
-* Big thanks to [@TEEHEETUMMYTUMMS](https://github.com/TEEHEETUMMYTUMMS) for Heroes 2 solutions ([#2](https://github.com/joric/ootss/pull/2)), it's a huge amount of work, thank you, man!
+* [@PassionSausage](https://www.twitch.tv/passionsausage/) for finding the player coordinates memory locations, and the the true center or the map.
+* [@TEEHEETUMMYTUMMS](https://github.com/TEEHEETUMMYTUMMS) for a good half of solutions ([#2](https://github.com/joric/ootss/pull/2)), it's a huge amount of work, thank you, man!
 
 ## References
 
