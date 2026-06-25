@@ -96,6 +96,10 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1u9vanc/069_104/
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1u8q385/what_do_numbers_069104_mean/
 
+## Shout Outs
+
+* Big thanks to [@TEEHEETUMMYTUMMS](https://github.com/TEEHEETUMMYTUMMS) for Heroes 2 solutions ([#2](https://github.com/joric/ootss/pull/2)), it's a huge amount of work, thank you, man!
+
 ## References
 
 * https://store.steampowered.com/app/499170/Order_of_the_Sinking_Star/
