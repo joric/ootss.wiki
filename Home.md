@@ -99,6 +99,7 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 ## References
 
 * https://store.steampowered.com/app/499170/Order_of_the_Sinking_Star/
+* https://steamcommunity.com/app/499170/discussions/
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1uaotqz/order_of_the_sinking_star_interactive_map_with/
 * https://youtu.be/lOzOaELzQ_Q My Mirror Isles solutions from Demo Phase 1
 * https://youtu.be/H01krPef69U Demo Phase 1 speedrun in 32 minutes
