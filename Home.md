@@ -123,7 +123,7 @@ Also see https://github.com/Auroriax/PuzzleScriptPlus (Puzzlescript compatible, 
 * To load level into level editor, simply Ctrl+click on the level text in the text editor.
 
 <details>
-<summary>Puzzlescript Plus solver seems to work pretty well, can solve mirror isles (the maps are pretty small).</summary>
+<summary>Puzzlescript Plus solver seems to work pretty well, can solve mirror isles (chokes on the 3rd level).</summary>
 
 ![](https://github.com/user-attachments/assets/532c3768-94c6-431a-91f2-e60d97df789e)
 <br>_The first Mirror Isles map (it's flipped, I had to flip it back) the solution is "drdrx llxll llllu", and it works._
