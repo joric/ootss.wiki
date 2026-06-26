@@ -128,6 +128,8 @@ Also see https://github.com/Auroriax/PuzzleScriptPlus (Puzzlescript compatible, 
 ![](https://github.com/user-attachments/assets/532c3768-94c6-431a-91f2-e60d97df789e)
 <br>_The first Mirror Isles map (it's flipped, I had to flip it back) the solution is "drdrx llxll llllu", and it works._
 
+I probably could hack up a player to play solutions using puzzlescript rules. Rules seem to work fine in all prototypes.
+
 </details>
 
 ## References
