@@ -115,7 +115,7 @@ They make the demo look like a facelift. Rules are about the same, some levels a
 * https://www.puzzlescript.net/play.html?p=6891949 Heroes of Sokoban 2: Monsters by Jonah Ostroff
 * https://www.puzzlescript.net/play.html?p=7072276 Heroes of Sokoban 3: Bard and Druid by Jonah Ostroff
 * https://silverspaceship.com/promesst/ Promesst by Sean Barrett
-* https://silverspaceship.com/promesst2/ Promesst 2 by Sean Barrett (not in the demo)
+* https://silverspaceship.com/promesst2/ Promesst 2 by Sean Barrett
 
 ## References
 
