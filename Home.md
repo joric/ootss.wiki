@@ -107,11 +107,11 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 
 See https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1pnfkl3/who_we_know_has_helped_design_ootss/
 
-* Alan Hazelden - Mirror Isles, Skipping Stones to Lonely Homes/
+* Alan Hazelden - Mirror Isles, Skipping Stones to Lonely Homes
 * Sean Barrett - Promesst 1 and 2
 * Jonah Ostroff - Heroes of Sokoban 1, 2 and 3
 
-Knowing them makes the demo look like a facelift. Some levels are modified. Puzzlescript can be edited (click the hack link).
+They make the demo look like a facelift. Rules are the same, some levels are modified. Can be edited (click the hack link).
 
 * https://www.puzzlescript.net/play.html?p=219a7db6511dad557b84 Mirror Isles
 * https://www.puzzlescript.net/play.html?p=d6fd6fcf84de185e2584 Skipping Stones to Lonely Homes (not in the demo)
