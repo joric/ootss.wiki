@@ -121,6 +121,7 @@ Also see https://github.com/Auroriax/PuzzleScriptPlus (Puzzlescript compatible, 
 
 * Mirror Isles in PS+: https://auroriax.github.io/PuzzleScript/editor.html?hack=219a7db6511dad557b84
 * To load level into level editor, simply Ctrl+click on the level text in the text editor.
+* It should be possible to make a solution player that uses puzzlescript rules. All rules seem to work.
 
 <details>
 <summary>Puzzlescript Plus solver seems to work pretty well, can solve mirror isles (chokes on the 3rd level).</summary>
@@ -129,8 +130,6 @@ Also see https://github.com/Auroriax/PuzzleScriptPlus (Puzzlescript compatible, 
 <br>_The first Mirror Isles map (it's flipped, I had to flip it back) the solution is "drdrx llxll llllu", and it works._
 
 </details>
-
-I probably could hack up a player to play solutions using puzzlescript rules. Rules seem to work fine in all prototypes.
 
 ## References
 
