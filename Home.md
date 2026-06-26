@@ -119,6 +119,14 @@ They make the demo look like a facelift. Rules are about the same, some levels a
 
 Also see https://github.com/Auroriax/PuzzleScriptPlus (Puzzlescript compatible, features mouse controls and automatic solver).
 
+<details>
+<summary>Puzzlescript Plus solver seems to work pretty well, can solve mirror isles.</summary>
+
+![](https://github.com/user-attachments/assets/532c3768-94c6-431a-91f2-e60d97df789e)
+<br>_The first Mirror Isles map (it's flipped, I had to flip it back) the solution is "drdrx llxll llllu", and it works._
+
+</details>
+
 ## References
 
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1uaotqz/order_of_the_sinking_star_interactive_map_with/
