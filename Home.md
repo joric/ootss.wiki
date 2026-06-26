@@ -5,7 +5,7 @@ Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/),
 The map features all 105 levels from the Order of the Sinking Star Demo 2 (Jun 19 2026).
 
 * Web: https://joric.github.io/ootss/
-* Source code: https://github.com/joric/ootss
+* Source: https://github.com/joric/ootss
 * Reddit: https://redd.it/1uaotqz
 
 ## Solutions
