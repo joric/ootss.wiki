@@ -103,7 +103,7 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 * [@PassionSausage](https://www.twitch.tv/passionsausage/) for finding the player coordinates memory locations, and the true center or the map.
 * [@TEEHEETUMMYTUMMS](https://github.com/TEEHEETUMMYTUMMS) for a good half of solutions, it's a huge amount of work, thank you, man!
 
-## Original Games
+## Prototypes
 
 See https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1pnfkl3/who_we_know_has_helped_design_ootss/
 
