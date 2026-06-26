@@ -112,6 +112,10 @@ Knowing them makes the demo look like a facelift. Some levels are modified. Game
 * https://www.puzzlescript.net/play.html?p=6891949 Heroes 2: Monsters
 * https://www.puzzlescript.net/play.html?p=7072276 Heroes 3: Bard and Druid
 
+Also see:
+
+* https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1pnfkl3/who_we_know_has_helped_design_ootss/
+
 ## References
 
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1uaotqz/order_of_the_sinking_star_interactive_map_with/
