@@ -98,7 +98,7 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1u9vanc/069_104/
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1u8q385/what_do_numbers_069104_mean/
 
-## Testimonials
+## Shout Outs
 
 * [@PassionSausage](https://www.twitch.tv/passionsausage/) for finding the memory locations for the player's coordinates, and the true center or the map.
 * [@TEEHEETUMMYTUMMS](https://github.com/TEEHEETUMMYTUMMS) for a good half of solutions, it's a huge amount of work, thank you, man!
