@@ -105,7 +105,7 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 
 ## Original Games
 
-Play them. Knowing them makes the demo look like a facelift. Mirror isles Level 1 is flipped for some reason.
+Play them. Knowing them makes the demo look like a facelift. Some levels are modified. Mirror isles Level 1 is flipped.
 
 * https://www.puzzlescript.net/play.html?p=219a7db6511dad557b84 Mirror Isles
 * https://www.puzzlescript.net/play.html?p=6860122 Heroes 1: Heroes of Hauling
