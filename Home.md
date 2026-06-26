@@ -117,6 +117,8 @@ They make the demo look like a facelift. Rules are about the same, some levels a
 * https://silverspaceship.com/promesst/ Promesst by Sean Barrett
 * https://silverspaceship.com/promesst2/ Promesst 2 by Sean Barrett
 
+Also see https://github.com/Auroriax/PuzzleScriptPlus (compatible, features mouse controls and automatic solver).
+
 ## References
 
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1uaotqz/order_of_the_sinking_star_interactive_map_with/
