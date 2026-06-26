@@ -107,19 +107,15 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 
 See https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1pnfkl3/who_we_know_has_helped_design_ootss/
 
-* Alan Hazelden - Mirror Isles, Skipping Stones to Lonely Homes
-* Sean Barrett - Promesst 1 and 2
-* Jonah Ostroff - Heroes of Sokoban 1, 2 and 3
-
 They make the demo look like a facelift. Rules are about the same, some levels are modified. Click the hack link to open editor.
 
-* https://www.puzzlescript.net/play.html?p=219a7db6511dad557b84 Mirror Isles
-* https://www.puzzlescript.net/play.html?p=d6fd6fcf84de185e2584 Skipping Stones to Lonely Homes (not in the demo)
-* https://www.puzzlescript.net/play.html?p=6860122 Heroes 1: Heroes of Hauling
-* https://www.puzzlescript.net/play.html?p=6891949 Heroes 2: Monsters
-* https://www.puzzlescript.net/play.html?p=7072276 Heroes 3: Bard and Druid
-* https://silverspaceship.com/promesst/ The Promise
-* https://silverspaceship.com/promesst2/ (not in the demo)
+* https://www.puzzlescript.net/play.html?p=219a7db6511dad557b84 Mirror Isles by Alan Hazelden
+* https://www.puzzlescript.net/play.html?p=d6fd6fcf84de185e2584 Skipping Stones to Lonely Homes by Alan Hazelden
+* https://www.puzzlescript.net/play.html?p=6860122 Heroes of Sokoban by Jonah Ostroff
+* https://www.puzzlescript.net/play.html?p=6891949 Heroes of Sokoban 2: Monsters by Jonah Ostroff
+* https://www.puzzlescript.net/play.html?p=7072276 Heroes of Sokoban 3: Bard and Druid by Jonah Ostroff
+* https://silverspaceship.com/promesst/ Promesst by Sean Barrett
+* https://silverspaceship.com/promesst2/ Promesst 2 by Sean Barrett (not in the demo)
 
 ## References
 
