@@ -105,6 +105,12 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 
 ## Original Games
 
+Game authors:
+
+* Alan Hazelden - Mirror Isles, Skipping Stones to Lonely Homes/
+* Sean Barrett - Promesst 1 and 2
+* Jonah Ostroff - Heroes of Sokoban 1, 2 and 3
+
 Knowing them makes the demo look like a facelift. Some levels are modified. Puzzlescript can be edited (click the hack link).
 
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1pnfkl3/who_we_know_has_helped_design_ootss/
