@@ -112,7 +112,7 @@ Knowing them makes the demo look like a facelift. Some levels are modified. Puzz
 * https://www.puzzlescript.net/play.html?p=6860122 Heroes 1: Heroes of Hauling
 * https://www.puzzlescript.net/play.html?p=6891949 Heroes 2: Monsters
 * https://www.puzzlescript.net/play.html?p=7072276 Heroes 3: Bard and Druid
-* https://silverspaceship.com/promesst/
+* https://silverspaceship.com/promesst/ The Promise
 
 ## References
 
