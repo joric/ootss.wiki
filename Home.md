@@ -111,7 +111,7 @@ See https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1pnfkl3/who_we_know_
 * Sean Barrett - Promesst 1 and 2
 * Jonah Ostroff - Heroes of Sokoban 1, 2 and 3
 
-They make the demo look like a facelift. Rules are the same, some levels are modified. Can be be edited (click the hack link).
+They make the demo look like a facelift. Rules are the same, some levels are modified. Click the hack link to open editor.
 
 * https://www.puzzlescript.net/play.html?p=219a7db6511dad557b84 Mirror Isles
 * https://www.puzzlescript.net/play.html?p=d6fd6fcf84de185e2584 Skipping Stones to Lonely Homes (not in the demo)
