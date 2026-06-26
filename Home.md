@@ -122,8 +122,6 @@ Also see https://github.com/Auroriax/PuzzleScriptPlus (Puzzlescript compatible, 
 * Mirror Isles: https://auroriax.github.io/PuzzleScript/editor.html?hack=219a7db6511dad557b84
 * To load level into level editor, simply Ctrl+click on the level text in the text editor.
 
-https://auroriax.github.io/PuzzleScript/editor.html?hack=c65aa0e6f030328728b878448ae1ade2
-
 <details>
 <summary>Puzzlescript Plus solver seems to work pretty well, can solve mirror isles (the maps are pretty small).</summary>
 
