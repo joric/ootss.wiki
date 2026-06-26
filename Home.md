@@ -105,7 +105,7 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 
 ## Original Games
 
-Game authors:
+See https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1pnfkl3/who_we_know_has_helped_design_ootss/
 
 * Alan Hazelden - Mirror Isles, Skipping Stones to Lonely Homes/
 * Sean Barrett - Promesst 1 and 2
@@ -113,7 +113,6 @@ Game authors:
 
 Knowing them makes the demo look like a facelift. Some levels are modified. Puzzlescript can be edited (click the hack link).
 
-* https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1pnfkl3/who_we_know_has_helped_design_ootss/
 * https://www.puzzlescript.net/play.html?p=219a7db6511dad557b84 Mirror Isles
 * https://www.puzzlescript.net/play.html?p=d6fd6fcf84de185e2584 Skipping Stones to Lonely Homes (not in the demo)
 * https://www.puzzlescript.net/play.html?p=6860122 Heroes 1: Heroes of Hauling
