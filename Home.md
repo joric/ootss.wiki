@@ -113,6 +113,8 @@ Knowing them makes the demo look like a facelift. Some levels are modified. Puzz
 * https://www.puzzlescript.net/play.html?p=6891949 Heroes 2: Monsters
 * https://www.puzzlescript.net/play.html?p=7072276 Heroes 3: Bard and Druid
 * https://silverspaceship.com/promesst/ The Promise
+* https://www.puzzlescript.net/play.html?p=d6fd6fcf84de185e2584 Skipping Stones (not in the demo)
+* https://silverspaceship.com/promesst2/ (not in the demo)
 
 ## References
 
