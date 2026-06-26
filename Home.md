@@ -109,11 +109,11 @@ Knowing them makes the demo look like a facelift. Some levels are modified. Puzz
 
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1pnfkl3/who_we_know_has_helped_design_ootss/
 * https://www.puzzlescript.net/play.html?p=219a7db6511dad557b84 Mirror Isles
+* https://www.puzzlescript.net/play.html?p=d6fd6fcf84de185e2584 Skipping Stones to Lonely Homes (not in the demo)
 * https://www.puzzlescript.net/play.html?p=6860122 Heroes 1: Heroes of Hauling
 * https://www.puzzlescript.net/play.html?p=6891949 Heroes 2: Monsters
 * https://www.puzzlescript.net/play.html?p=7072276 Heroes 3: Bard and Druid
 * https://silverspaceship.com/promesst/ The Promise
-* https://www.puzzlescript.net/play.html?p=d6fd6fcf84de185e2584 Skipping Stones (not in the demo)
 * https://silverspaceship.com/promesst2/ (not in the demo)
 
 ## References
