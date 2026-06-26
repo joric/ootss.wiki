@@ -112,7 +112,7 @@ Play them. Knowing them makes the demo look like a facelift. Mirror isles Level 
 * https://www.puzzlescript.net/play.html?p=6891949 Heroes 2: Monsters
 * https://www.puzzlescript.net/play.html?p=7072276 Heroes 3: Bard and Druid
 
-Each game can be edited (press hack link below).
+Each game can be edited (click the hack link below).
 
 ## References
 
