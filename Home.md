@@ -120,7 +120,7 @@ They make the demo look like a facelift. Rules are about the same, some levels a
 Also see https://github.com/Auroriax/PuzzleScriptPlus (Puzzlescript compatible, features mouse controls and automatic solver).
 
 * Mirror Isles: https://auroriax.github.io/PuzzleScript/editor.html?hack=219a7db6511dad557b84
-* To select level for editing, simply Ctrl+click on the level text in the text editor.
+* To load level into level editor, simply Ctrl+click on the level text in the text editor.
 
 https://auroriax.github.io/PuzzleScript/editor.html?hack=c65aa0e6f030328728b878448ae1ade2
 
