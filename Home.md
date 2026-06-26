@@ -124,7 +124,7 @@ Also see https://github.com/Auroriax/PuzzleScriptPlus (Puzzlescript compatible, 
 * It should be possible to make a solution player that uses puzzlescript code. All rules seem to work.
 
 <details>
-<summary>Puzzlescript Plus solver seems to work pretty well, can even solve mirror isles (chokes on the 3rd level).</summary>
+<summary>Puzzlescript Plus solver seems to work pretty well, can even solve mirror isles (chokes on 3rd level).</summary>
 
 ![](https://github.com/user-attachments/assets/532c3768-94c6-431a-91f2-e60d97df789e)
 <br>_The first Mirror Isles map (it's flipped, I had to flip it back) the solution is "drdrx llxll llllu", and it works._
