@@ -103,6 +103,15 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 * [@PassionSausage](https://www.twitch.tv/passionsausage/) for finding the player coordinates memory locations, and the true center or the map.
 * [@TEEHEETUMMYTUMMS](https://github.com/TEEHEETUMMYTUMMS) for a good half of solutions, it's a huge amount of work, thank you, man!
 
+## Original Games
+
+Play them. Knowing them makes the demo look like a facelift. Each game can be edited (press hack). Mirror isles Level 1 is flipped for some reason.
+
+* https://www.puzzlescript.net/play.html?p=219a7db6511dad557b84 Mirror Isles
+* https://www.puzzlescript.net/play.html?p=6860122 Heroes 1: Heroes of Hauling
+* https://www.puzzlescript.net/play.html?p=6891949 Heroes 2: Monsters
+* https://www.puzzlescript.net/play.html?p=7072276 Heroes 3: Bard and Druid
+
 ## References
 
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1uaotqz/order_of_the_sinking_star_interactive_map_with/
