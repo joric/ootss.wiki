@@ -131,6 +131,8 @@ Also see https://github.com/Auroriax/PuzzleScriptPlus (Puzzlescript compatible, 
 
 </details>
 
+I am going to rewrite the entire demo in a single puzzlescript, see https://joric.github.io/ootss/levels/
+
 ## References
 
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1uaotqz/order_of_the_sinking_star_interactive_map_with/
