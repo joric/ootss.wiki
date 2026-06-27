@@ -21,7 +21,7 @@ Some levels have solutions in RLE format, see file here: https://github.com/jori
 
 </details>
 
-Apparently, it's possible to make a solution player that uses puzzlescript code, see https://joric.github.io/ootss/levels/
+Apparently, it's possible to make a web solution player that uses puzzlescript code, see https://joric.github.io/ootss/levels/
 
 * Mirror Isles in PS+: https://auroriax.github.io/PuzzleScript/editor.html?hack=219a7db6511dad557b84
 * To load level into level editor, simply Ctrl+click on the level text in the text editor.
