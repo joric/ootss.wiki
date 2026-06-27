@@ -21,6 +21,20 @@ Some levels have solutions in RLE format, see file here: https://github.com/jori
 
 </details>
 
+Also see https://github.com/Auroriax/PuzzleScriptPlus (Puzzlescript compatible, features mouse controls and automatic solver).
+
+* Mirror Isles in PS+: https://auroriax.github.io/PuzzleScript/editor.html?hack=219a7db6511dad557b84
+* To load level into level editor, simply Ctrl+click on the level text in the text editor.
+* It's possible to make a solution player that uses puzzlescript code, see https://joric.github.io/ootss/levels/
+
+<details>
+<summary>Puzzlescript Plus solver seems to work pretty well, can even solve mirror isles (chokes on 3rd level).</summary>
+
+![](https://github.com/user-attachments/assets/532c3768-94c6-431a-91f2-e60d97df789e)
+<br>_The first Mirror Isles map (it's flipped, I had to flip it back) the solution is "drdrx llxll llllu", and it works._
+
+</details>
+
 ## Gallery
 
 Press Escape or click on the image in the marker popup to toggle image gallery (swiper lib). Select map image in the gallery, click on it (or press Enter) and it brings you to location.
@@ -116,20 +130,6 @@ Rules are about the same, some levels are modified, water levels seem original. 
 * https://www.puzzlescript.net/play.html?p=7072276 Heroes of Sokoban 3: Bard and Druid by Jonah Ostroff
 * https://silverspaceship.com/promesst/ Promesst by Sean Barrett
 * https://silverspaceship.com/promesst2/ Promesst 2 by Sean Barrett
-
-Also see https://github.com/Auroriax/PuzzleScriptPlus (Puzzlescript compatible, features mouse controls and automatic solver).
-
-* Mirror Isles in PS+: https://auroriax.github.io/PuzzleScript/editor.html?hack=219a7db6511dad557b84
-* To load level into level editor, simply Ctrl+click on the level text in the text editor.
-* It's possible to make a solution player that uses puzzlescript code, see https://joric.github.io/ootss/levels/
-
-<details>
-<summary>Puzzlescript Plus solver seems to work pretty well, can even solve mirror isles (chokes on 3rd level).</summary>
-
-![](https://github.com/user-attachments/assets/532c3768-94c6-431a-91f2-e60d97df789e)
-<br>_The first Mirror Isles map (it's flipped, I had to flip it back) the solution is "drdrx llxll llllu", and it works._
-
-</details>
 
 ## References
 
