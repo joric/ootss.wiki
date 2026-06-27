@@ -112,7 +112,7 @@ Most levels have human solutions in RLE format, see file here: https://github.co
 
 </details>
 
-It's possible to make a Web player that uses Puzzlescript, but it needs more levels, see https://joric.github.io/ootss/levels/
+It's possible to make a Web player that uses Puzzlescript, but it needs more levels, see https://joric.github.io/ootss/scripts/
 
 <details>
 <summary>Puzzlescript Plus solver seems to work pretty well, can even solve some mirror isles (chokes on 3rd level, need better one).</summary>
