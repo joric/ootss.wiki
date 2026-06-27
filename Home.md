@@ -128,7 +128,7 @@ Apparently, it's possible to make a web solution player that uses puzzlescript c
 ## Shout Outs
 
 * [@PassionSausage](https://www.twitch.tv/passionsausage/) for finding the memory locations for the player's coordinates, and the true center or the map.
-* [@TEEHEETUMMYTUMMS](https://github.com/TEEHEETUMMYTUMMS) for a good half of solutions, I know, it's a huge amount of work, thank you, man!
+* [@TEEHEETUMMYTUMMS](https://github.com/TEEHEETUMMYTUMMS) for a good half of solutions, it's a huge amount of work, thank you, man!
 
 ## References
 
