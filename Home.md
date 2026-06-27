@@ -21,11 +21,10 @@ Some levels have solutions in RLE format, see file here: https://github.com/jori
 
 </details>
 
-Also see https://github.com/Auroriax/PuzzleScriptPlus (Puzzlescript compatible, features mouse controls and automatic solver).
+Apparently, it's possible to make a solution player that uses puzzlescript code, see https://joric.github.io/ootss/levels/
 
 * Mirror Isles in PS+: https://auroriax.github.io/PuzzleScript/editor.html?hack=219a7db6511dad557b84
 * To load level into level editor, simply Ctrl+click on the level text in the text editor.
-* It's possible to make a solution player that uses puzzlescript code, see https://joric.github.io/ootss/levels/
 
 <details>
 <summary>Puzzlescript Plus solver seems to work pretty well, can even solve mirror isles (chokes on 3rd level).</summary>
