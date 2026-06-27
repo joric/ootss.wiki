@@ -3,7 +3,7 @@ Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/),
 * **New!** The demo is live till July 31 2026, see https://x.com/SinkingStarGame/status/2070177662367318263
 
 The map features all 105 levels from the Order of the Sinking Star Demo 2 (Jun 19 2026).
-
+f
 * Web: https://joric.github.io/ootss/
 * Source: https://github.com/joric/ootss
 * Reddit: https://redd.it/1uaotqz
@@ -115,7 +115,7 @@ Most levels have human solutions in RLE format, see file here: https://github.co
 It's possible to make a Web player that uses Puzzlescript, but it needs more levels, see https://joric.github.io/ootss/levels/
 
 <details>
-<summary>Puzzlescript Plus solver seems to work pretty well, can even solve some mirror isles (chokes on 3rd level).</summary>
+<summary>Puzzlescript Plus solver seems to work pretty well, can even solve some mirror isles (chokes on 3rd level, need better one).</summary>
 
 ![](https://github.com/user-attachments/assets/532c3768-94c6-431a-91f2-e60d97df789e)
 <br>_The first Mirror Isles map (it's flipped, I had to flip it back) the solution is "drdrx llxll llllu", and it works._
