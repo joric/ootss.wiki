@@ -101,7 +101,7 @@ Rules are about the same, some levels are modified, water levels seem original. 
 
 ## Solutions
 
-Most levels have solutions in RLE format, see file here: https://github.com/joric/ootss/tree/main/data/solutions.txt
+Most levels have solutions in RLE format, see the file here: https://github.com/joric/ootss/tree/main/data/solutions.txt
 
 * Install [Autohotkey](https://www.autohotkey.com/). Run [Solution Player](https://github.com/joric/ootss/blob/main/scripts/player.ahk). Press Alt+E to play, Ctrl+E to record, Ctrl+Shift+E to play/advance, ESC to stop.
 
