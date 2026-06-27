@@ -112,7 +112,7 @@ Most levels have solutions in RLE format, see the file here: https://github.com/
 
 </details>
 
-It's possible to make a Puzzlescript player, after merging all the rules, see https://joric.github.io/ootss/scripts/ (in progress).
+It's possible to make a Puzzlescript player (except there is no secondary action) see https://joric.github.io/ootss/scripts/ (in progress).
 
 <details>
 <summary>Puzzlescript Plus solver seems to work pretty well, can even solve some mirror isles (chokes on 3rd level, needs a better one).</summary>
