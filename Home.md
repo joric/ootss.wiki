@@ -115,7 +115,7 @@ Most levels have human solutions in RLE format, see file here: https://github.co
 * It's possible to make a Puzzlescript player, after merging all the rules, see https://joric.github.io/ootss/scripts/ (in progress).
 
 <details>
-<summary>Puzzlescript Plus solver seems to work pretty well, can even solve some mirror isles (chokes on 3rd level, need better one).</summary>
+<summary>Puzzlescript Plus solver seems to work pretty well, can even solve some mirror isles (chokes on 3rd level, needs a better one).</summary>
 
 ![](https://github.com/user-attachments/assets/532c3768-94c6-431a-91f2-e60d97df789e)
 <br>_The first Mirror Isles map (it's flipped, I had to flip it back) the solution is "drdrx llxll llllu", and it works._
