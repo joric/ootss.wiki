@@ -34,6 +34,20 @@ Apparently, it's possible to make a web solution player that uses puzzlescript c
 
 </details>
 
+## Prototypes
+
+See https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1pnfkl3/who_we_know_has_helped_design_ootss/
+
+Rules are about the same, some levels are modified, water levels seem original. Click the hack link to open editor. 
+
+* https://www.puzzlescript.net/play.html?p=219a7db6511dad557b84 Mirror Isles by Alan Hazelden
+* https://www.puzzlescript.net/play.html?p=d6fd6fcf84de185e2584 Skipping Stones to Lonely Homes by Alan Hazelden
+* https://www.puzzlescript.net/play.html?p=6860122 Heroes of Sokoban by Jonah Ostroff
+* https://www.puzzlescript.net/play.html?p=6891949 Heroes of Sokoban 2: Monsters by Jonah Ostroff
+* https://www.puzzlescript.net/play.html?p=7072276 Heroes of Sokoban 3: Bard and Druid by Jonah Ostroff
+* https://silverspaceship.com/promesst/ Promesst by Sean Barrett
+* https://silverspaceship.com/promesst2/ Promesst 2 by Sean Barrett
+
 ## Gallery
 
 Press Escape or click on the image in the marker popup to toggle image gallery (swiper lib). Select map image in the gallery, click on it (or press Enter) and it brings you to location.
@@ -115,20 +129,6 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 
 * [@PassionSausage](https://www.twitch.tv/passionsausage/) for finding the memory locations for the player's coordinates, and the true center or the map.
 * [@TEEHEETUMMYTUMMS](https://github.com/TEEHEETUMMYTUMMS) for a good half of solutions, I know, it's a huge amount of work, thank you, man!
-
-## Prototypes
-
-See https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1pnfkl3/who_we_know_has_helped_design_ootss/
-
-Rules are about the same, some levels are modified, water levels seem original. Click the hack link to open editor. 
-
-* https://www.puzzlescript.net/play.html?p=219a7db6511dad557b84 Mirror Isles by Alan Hazelden
-* https://www.puzzlescript.net/play.html?p=d6fd6fcf84de185e2584 Skipping Stones to Lonely Homes by Alan Hazelden
-* https://www.puzzlescript.net/play.html?p=6860122 Heroes of Sokoban by Jonah Ostroff
-* https://www.puzzlescript.net/play.html?p=6891949 Heroes of Sokoban 2: Monsters by Jonah Ostroff
-* https://www.puzzlescript.net/play.html?p=7072276 Heroes of Sokoban 3: Bard and Druid by Jonah Ostroff
-* https://silverspaceship.com/promesst/ Promesst by Sean Barrett
-* https://silverspaceship.com/promesst2/ Promesst 2 by Sean Barrett
 
 ## References
 
