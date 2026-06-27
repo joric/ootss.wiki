@@ -85,6 +85,19 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1u9vanc/069_104/
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1u8q385/what_do_numbers_069104_mean/
 
+## Prototypes
+
+See https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1pnfkl3/who_we_know_has_helped_design_ootss/
+
+Rules are about the same, some levels are modified, water levels seem original. Click the hack link to open editor. 
+
+* https://www.puzzlescript.net/play.html?p=219a7db6511dad557b84 Mirror Isles by Alan Hazelden
+* https://www.puzzlescript.net/play.html?p=d6fd6fcf84de185e2584 Skipping Stones to Lonely Homes by Alan Hazelden
+* https://www.puzzlescript.net/play.html?p=6860122 Heroes of Sokoban by Jonah Ostroff
+* https://www.puzzlescript.net/play.html?p=6891949 Heroes of Sokoban 2: Monsters by Jonah Ostroff
+* https://www.puzzlescript.net/play.html?p=7072276 Heroes of Sokoban 3: Bard and Druid by Jonah Ostroff
+* https://silverspaceship.com/promesst/ Promesst by Sean Barrett
+* https://silverspaceship.com/promesst2/ Promesst 2 by Sean Barrett
 
 ## Solutions
 
@@ -111,20 +124,6 @@ Apparently, it's possible to make a web solution player that uses puzzlescript c
 <br>_The first Mirror Isles map (it's flipped, I had to flip it back) the solution is "drdrx llxll llllu", and it works._
 
 </details>
-
-## Prototypes
-
-See https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1pnfkl3/who_we_know_has_helped_design_ootss/
-
-Rules are about the same, some levels are modified, water levels seem original. Click the hack link to open editor. 
-
-* https://www.puzzlescript.net/play.html?p=219a7db6511dad557b84 Mirror Isles by Alan Hazelden
-* https://www.puzzlescript.net/play.html?p=d6fd6fcf84de185e2584 Skipping Stones to Lonely Homes by Alan Hazelden
-* https://www.puzzlescript.net/play.html?p=6860122 Heroes of Sokoban by Jonah Ostroff
-* https://www.puzzlescript.net/play.html?p=6891949 Heroes of Sokoban 2: Monsters by Jonah Ostroff
-* https://www.puzzlescript.net/play.html?p=7072276 Heroes of Sokoban 3: Bard and Druid by Jonah Ostroff
-* https://silverspaceship.com/promesst/ Promesst by Sean Barrett
-* https://silverspaceship.com/promesst2/ Promesst 2 by Sean Barrett
 
 ## Shout Outs
 
