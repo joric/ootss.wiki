@@ -121,7 +121,7 @@ Also see https://github.com/Auroriax/PuzzleScriptPlus (Puzzlescript compatible, 
 
 * Mirror Isles in PS+: https://auroriax.github.io/PuzzleScript/editor.html?hack=219a7db6511dad557b84
 * To load level into level editor, simply Ctrl+click on the level text in the text editor.
-* It should be possible to make a solution player that uses puzzlescript code, see https://joric.github.io/ootss/levels/
+* It's possible to make a solution player, that uses puzzlescript code, see https://joric.github.io/ootss/levels/
 
 <details>
 <summary>Puzzlescript Plus solver seems to work pretty well, can even solve mirror isles (chokes on 3rd level).</summary>
