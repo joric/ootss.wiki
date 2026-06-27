@@ -124,6 +124,7 @@ It's possible to make a Puzzlescript player, after merging all the rules, see ht
 
 * Mirror Isles in PS+: https://auroriax.github.io/PuzzleScript/editor.html?hack=219a7db6511dad557b84
 * To load level into level editor, simply Ctrl+click on the level text in the text editor.
+* There's an issue with controls, Puzzlescript only supports one action button.
 
 ## Shout Outs
 
