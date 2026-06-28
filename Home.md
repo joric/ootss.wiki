@@ -124,7 +124,7 @@ It's possible to make a Puzzlescript player (with hacks, there is only one actio
 
 * Mirror Isles in PS+: https://auroriax.github.io/PuzzleScript/editor.html?hack=219a7db6511dad557b84
 * To load level into level editor, simply Ctrl+click on the level text in the text editor, then click "Solve".
-* All Puzzlescript versions (even Next) don't allow more than one action button or any user hotkeys at all.
+* All Puzzlescript versions (even Next) don't allow using secondary action buttons or any user hotkeys at all.
 
 ## Shout Outs
 
