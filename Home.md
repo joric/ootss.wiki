@@ -136,6 +136,7 @@ It's possible to make a Puzzlescript player (with hacks, there is only one actio
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1uaotqz/order_of_the_sinking_star_interactive_map_with/
 * https://store.steampowered.com/app/499170/Order_of_the_Sinking_Star/
 * https://steamcommunity.com/app/499170/discussions/
+* https://steamcommunity.com/app/499170/discussions/0/569290593938787992/
 * https://youtu.be/lOzOaELzQ_Q My Mirror Isles solutions from Demo Phase 1
 * https://youtu.be/H01krPef69U Demo Phase 1 speedrun in 32 minutes
 * https://youtu.be/evjZ_kY9hOk Demo Phase 2 full playthrough, 105 levels
