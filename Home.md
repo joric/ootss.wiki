@@ -103,7 +103,7 @@ Rules are about the same, some levels are modified, water levels seem original. 
 
 Most levels have solutions in RLE format, see the file here: https://github.com/joric/ootss/tree/main/data/solutions.txt
 
-* Install [Autohotkey](https://www.autohotkey.com/), run [Solution Player](https://github.com/joric/ootss/blob/main/scripts/player.ahk) (loads from `../data/solutions.txt`). Alt+E to play, Ctrl+E to record, ESC to stop.
+* Run [player.ahk](https://github.com/joric/ootss/blob/main/scripts/player.ahk) (loads from `../data/solutions.txt`). Alt+E to play, Ctrl+E to record, Alt + [/] to step, ESC to stop.
 
 <details>
 <summary>Solution Player sends keystrokes with 150 ms interval, so record very carefully, use single keypresses.</summary>
