@@ -99,6 +99,8 @@ Rules are about the same, some levels are modified, water levels seem original. 
 * https://silverspaceship.com/promesst/ Promesst by Sean Barrett
 * https://silverspaceship.com/promesst2/ Promesst 2 by Sean Barrett
 
+Promesst is not made in Puzzlescript. There is a source code on github [promesst](https://github.com/szymor/promesst).
+
 ## Solutions
 
 Most levels have solutions in RLE format, see the file here: https://github.com/joric/ootss/tree/main/data/solutions.txt
