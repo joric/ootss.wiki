@@ -89,7 +89,7 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 
 See https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1pnfkl3/who_we_know_has_helped_design_ootss/
 
-Rules are about the same, some levels are modified, water levels seem original. Click the hack link to open editor. 
+Rules are about the same, some levels are modified, water levels seem original. 
 
 * https://www.puzzlescript.net/play.html?p=219a7db6511dad557b84 Mirror Isles by Alan Hazelden
 * https://www.puzzlescript.net/play.html?p=d6fd6fcf84de185e2584 Skipping Stones to Lonely Homes by Alan Hazelden
@@ -99,9 +99,11 @@ Rules are about the same, some levels are modified, water levels seem original. 
 * https://silverspaceship.com/promesst/ Promesst by Sean Barrett
 * https://silverspaceship.com/promesst2/ Promesst 2 by Sean Barrett
 
-Promesst was inspired by "Corrypt" and "Game Title" by [Michael Brough aka smestorp](https://www.smestorp.com/). Promesst is an anagram of "smestorp".
+For the Puzzlescript games, you may click the "hack" link to open Puzzlescript editor. 
 
-* Promesst is not made in Puzzlescript. There is an open-source remake by @szymor: https://github.com/szymor/promesst
+Promesst is not made in Puzzlescript. There is an open-source remake by @szymor: https://github.com/szymor/promesst
+
+* Promesst inspired by "Corrypt" and "Game Title" by [Michael Brough aka smestorp](https://www.smestorp.com/). Promesst is an anagram of "smestorp".
 
 ## Solutions
 
