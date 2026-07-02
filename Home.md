@@ -89,7 +89,7 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 
 See https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1pnfkl3/who_we_know_has_helped_design_ootss/
 
-Rules are about the same, some levels are new, some are flipped or copied almost verbatim, water levels are original. 
+Rules are about the same, many levels are new, some are flipped or copied almost verbatim, water levels are original. 
 
 * https://www.puzzlescript.net/play.html?p=219a7db6511dad557b84 Mirror Isles by Alan Hazelden
 * https://www.puzzlescript.net/play.html?p=d6fd6fcf84de185e2584 Skipping Stones to Lonely Homes by Alan Hazelden
