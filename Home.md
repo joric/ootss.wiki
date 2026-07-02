@@ -105,7 +105,7 @@ For the Puzzlescript games, you may click the "hack" link to open Puzzlescript e
 
 ## Solutions
 
-I've made an OotSS Puzzlescript port that can play solutions, see https://joric.github.io/ootss/scripts/
+I've made an OotSS Puzzlescript port that can play solutions (under construction), see https://joric.github.io/ootss/scripts/
 
 Most levels have solutions in RLE format, see the file here: https://github.com/joric/ootss/tree/main/data/solutions.txt
 
