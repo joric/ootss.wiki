@@ -101,7 +101,7 @@ Rules are about the same, some levels are modified, water levels seem original. 
 
 Promesst is not made in Puzzlescript. There is also an open-source remake by @szymor: https://github.com/szymor/promesst
 
-* Promesst was inspired by "Corrypt" and "Game Title" by [Michael Brough aka smestorp](https://www.smestorp.com/). Promesst is an anagram of "smestorp".
+* Promesst inspired by "Corrypt" and "Game Title" by [Michael Brough aka smestorp](https://www.smestorp.com/). Promesst is an anagram of "smestorp".
 
 ## Solutions
 
