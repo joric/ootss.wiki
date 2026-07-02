@@ -96,12 +96,10 @@ Rules are about the same, some levels are modified, some are flipped or copied v
 * https://www.puzzlescript.net/play.html?p=6860122 Heroes of Sokoban by Jonah Ostroff
 * https://www.puzzlescript.net/play.html?p=6891949 Heroes of Sokoban 2: Monsters by Jonah Ostroff
 * https://www.puzzlescript.net/play.html?p=7072276 Heroes of Sokoban 3: Bard and Druid by Jonah Ostroff
-* https://silverspaceship.com/promesst/ Promesst by Sean Barrett
+* https://silverspaceship.com/promesst/ Promesst by Sean Barrett ("inspired by Corrypt and Game Title")
 * https://silverspaceship.com/promesst2/ Promesst 2 by Sean Barrett
 
-Promesst was inspired by "Corrypt" and "Game Title" by Michael Brough aka smestorp (Promesst is an anagram of "smestorp").
-
-* https://www.smestorp.com
+"Corrypt" and "Game Title" were made by Michael Brough aka smestorp (promesst is an anagram of "smestorp"): https://www.smestorp.com
 
 For the Puzzlescript games, you may click the "hack" link to open Puzzlescript editor. Promesst is not made in Puzzlescript, but there is an open-source remake by @szymor: https://github.com/szymor/promesst
 
