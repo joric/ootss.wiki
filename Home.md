@@ -109,14 +109,14 @@ Most levels have solutions in RLE format, see the file here: https://github.com/
 
 * Run [player.ahk](https://github.com/joric/ootss/blob/main/scripts/player.ahk) (loads from `../data/solutions.txt`). Alt+E to play, Ctrl+E to record, Alt + [ / ] to step, ESC to stop.
 
-I am also making an OotSS Puzzlescript port that can play solutions in a browser, see https://joric.github.io/ootss/scripts/
-
 <details>
 <summary>Solution Player sends keystrokes with 150 ms interval, so record very carefully, use single keypresses.</summary>
 
 ![](https://github.com/user-attachments/assets/1ad3dc71-2b8c-4030-a06e-080765bb2f07)
 
 </details>
+
+I am also making an OotSS Puzzlescript port that can play solutions in a browser, see https://joric.github.io/ootss/scripts/
 
 <details>
 <summary>Puzzlescript Plus solver seems to work pretty well, can even solve some mirror isles (chokes on 3rd level, needs a better one).</summary>
