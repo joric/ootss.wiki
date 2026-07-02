@@ -105,6 +105,8 @@ For the Puzzlescript games, you may click the "hack" link to open Puzzlescript e
 
 ## Solutions
 
+I've made an OotSS Puzzlescript port that can play solutions, see https://joric.github.io/ootss/scripts/
+
 Most levels have solutions in RLE format, see the file here: https://github.com/joric/ootss/tree/main/data/solutions.txt
 
 * Run [player.ahk](https://github.com/joric/ootss/blob/main/scripts/player.ahk) (loads from `../data/solutions.txt`). Alt+E to play, Ctrl+E to record, Alt + [ / ] to step, ESC to stop.
@@ -115,8 +117,6 @@ Most levels have solutions in RLE format, see the file here: https://github.com/
 ![](https://github.com/user-attachments/assets/1ad3dc71-2b8c-4030-a06e-080765bb2f07)
 
 </details>
-
-It's possible to make a Puzzlescript player (with hacks, there is only one action button) see https://joric.github.io/ootss/scripts/
 
 <details>
 <summary>Puzzlescript Plus solver seems to work pretty well, can even solve some mirror isles (chokes on 3rd level, needs a better one).</summary>
