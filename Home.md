@@ -105,11 +105,11 @@ For the Puzzlescript games, you may click the "hack" link to open Puzzlescript e
 
 ## Solutions
 
-I've made an OotSS Puzzlescript port that can play solutions (under construction), see https://joric.github.io/ootss/scripts/
-
 Most levels have solutions in RLE format, see the file here: https://github.com/joric/ootss/tree/main/data/solutions.txt
 
 * Run [player.ahk](https://github.com/joric/ootss/blob/main/scripts/player.ahk) (loads from `../data/solutions.txt`). Alt+E to play, Ctrl+E to record, Alt + [ / ] to step, ESC to stop.
+
+I am also making an OotSS Puzzlescript port that can play solutions in a browser, see https://joric.github.io/ootss/scripts/
 
 <details>
 <summary>Solution Player sends keystrokes with 150 ms interval, so record very carefully, use single keypresses.</summary>
