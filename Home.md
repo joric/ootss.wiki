@@ -89,7 +89,7 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 
 From: https://x.com/banteg/status/2067583047491289256
 
-The four main **Order of the Sinking Star** sections/sub-games map pretty directly to earlier free puzzle games - more than "inspired by," really: they were licensed/expanded and then smashed together.
+_The four main **Order of the Sinking Star** sections/sub-games map pretty directly to earlier free puzzle games - more than "inspired by," really: they were licensed/expanded and then smashed together._
 
 | Sinking Star section | Original inspiration / starting point | Designer | Core idea |
 |----------------------|----------------------------------------|----------|-----------|
