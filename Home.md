@@ -107,7 +107,7 @@ For the Puzzlescript games, you may click the "hack" link to open Puzzlescript e
 
 All levels (except promesst) have text solutions recorded in RLE format (see [data/solutions.txt](https://github.com/joric/ootss/tree/main/data/solutions.txt)). There are two players:
 
-* Puzzlescript OotSS port plays solutions in a browser (needs C and V keybinding): https://joric.github.io/ootss/scripts/
+* Puzzlescript OotSS port plays most solutions in a browser (needs better C/V keybinding): https://joric.github.io/ootss/scripts/
 * AutoHotkey [player.ahk](https://github.com/joric/ootss/blob/main/scripts/player.ahk) (loads from `../data/solutions.txt`). Alt+E to play, Ctrl+E to record, Alt+[] to step, ESC to stop.
 
 <details>
