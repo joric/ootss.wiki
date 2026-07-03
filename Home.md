@@ -120,7 +120,7 @@ Most levels have solutions in RLE format (https://github.com/joric/ootss/tree/ma
 ### Automatic Solvers
 
 <details>
-<summary>Puzzlescript Plus solver seems to work with any rules, can even solve mirror isles (chokes on 3rd level, needs a better one).</summary>
+<summary>Puzzlescript Plus solver works with any rules, can even solve some mirror isles (chokes on 3rd level, needs a better one).</summary>
 
 ![](https://github.com/user-attachments/assets/532c3768-94c6-431a-91f2-e60d97df789e)
 <br>_The first Mirror Isles map (it's flipped, I had to flip it back) the solution is "drdrx llxll llllu", and it works._
