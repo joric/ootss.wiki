@@ -2,7 +2,7 @@ Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/),
 
 * **New!** The demo is live till July 31 2026, see https://x.com/SinkingStarGame/status/2070177662367318263
 
-The map features all 105 levels from the Order of the Sinking Star Demo 2 (Jun 19 2026). (Demo 1 was 75 levels.)
+**New!** 2026-06-19 updated to Order of the Sinking Star Demo 2 (105 levels, Demo 1 had 75 levels).
 
 * Web: https://joric.github.io/ootss/
 * Source Code: https://github.com/joric/ootss
