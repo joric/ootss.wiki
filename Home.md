@@ -4,7 +4,7 @@ Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/),
 
 * Web: https://joric.github.io/ootss/
 * Source Code: https://github.com/joric/ootss
-* Reddit: https://redd.it/1uaotqz
+* Puzzlescript port: https://joric.github.io/ootss/scripts/
 
 The demo is live till July 31 2026, see https://x.com/SinkingStarGame/status/2070177662367318263
 
