@@ -96,7 +96,7 @@ The four main **Order of the Sinking Star** sections/sub-games map pretty direct
 | **North: The Hearty Heroes of Hauling** | **Heroes of Sokoban I–III** | Jonah Ostroff | Sokoban, but with RPG-party classes: warrior pushes, thief pulls, wizard swaps, etc. |
 | **East: The Mirror Isles** | **Mirror Isles** | Alan Hazelden / Draknek | Move mirrors, swap with reflections, eventually duplicate yourself. |
 | **South: Skipping Stones to Lonely Homes** | **Skipping Stones to Lonely Homes** | Alan Hazelden / Draknek | Stones skip across water; lily pads/rivers create chain-reaction routing puzzles. |
-| **West: The Promise** | **Promest / Promest series** | Sean Barrett | Gems and colored beams grant abilities like smashing boulders, phasing through walls, opening barriers. |
+| **West: The Promise** | **Promesst / Promesst series** | Sean Barrett | Gems and colored beams grant abilities like smashing boulders, phasing through walls, opening barriers. |
 
 
 Also see: https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1pnfkl3/who_we_know_has_helped_design_ootss/
