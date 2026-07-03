@@ -117,6 +117,8 @@ Most levels have solutions in RLE format (https://github.com/joric/ootss/tree/ma
 
 </details>
 
+### Solvers
+
 <details>
 <summary>Puzzlescript Plus solver seems to work pretty well, can even solve some mirror isles (chokes on 3rd level, needs a better one).</summary>
 
