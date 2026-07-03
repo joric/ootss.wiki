@@ -99,7 +99,7 @@ The four main **Order of the Sinking Star** sections/sub-games map pretty direct
 | **West: The Promise** | **Promest / Promest series** | Sean Barrett | Gems and colored beams grant abilities like smashing boulders, phasing through walls, opening barriers. |
 
 
-See https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1pnfkl3/who_we_know_has_helped_design_ootss/
+Also see: https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1pnfkl3/who_we_know_has_helped_design_ootss/
 
 Rules are about the same, many levels are new, some are flipped or copied almost verbatim, water levels seem original. 
 
