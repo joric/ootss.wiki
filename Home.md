@@ -4,7 +4,7 @@ Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/),
 
 * Web: https://joric.github.io/ootss/
 * Source Code: https://github.com/joric/ootss
-* Puzzlescript port: https://joric.github.io/ootss/scripts/
+* Puzzlescript port: https://joric.github.io/ootss/play/
 
 The demo is live till July 31 2026, see https://x.com/SinkingStarGame/status/2070177662367318263
 
@@ -119,7 +119,7 @@ Also see post by draknek here: https://bsky.app/profile/draknek.bsky.social/post
 
 All levels (except promesst) have text solutions recorded in RLE format (see [data/solutions.txt](https://github.com/joric/ootss/tree/main/data/solutions.txt)). There are two solution players:
 
-* Puzzlescript OotSS port plays most solutions in a browser (needs C/V keybinding): https://joric.github.io/ootss/scripts/
+* Puzzlescript OotSS port plays most solutions in a browser (needs C/V keybinding): https://joric.github.io/ootss/play/
 * AutoHotkey [player.ahk](https://github.com/joric/ootss/blob/main/scripts/player.ahk) (loads from `../data/solutions.txt`). Alt+E to play, Ctrl+E to record, Alt+[] to step, ESC to stop.
 
 <details>
