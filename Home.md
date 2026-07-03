@@ -107,7 +107,7 @@ For the Puzzlescript games, you may click the "hack" link to open Puzzlescript e
 
 All levels (except promesst) have solutions (https://github.com/joric/ootss/tree/main/data/solutions.txt). There are two players:
 
-* Puzzlescript OotSS port that can play most solutions in a browser (except a few levels): https://joric.github.io/ootss/scripts/
+* Puzzlescript OotSS port that can play solutions in a browser (needs C key support): https://joric.github.io/ootss/scripts/
 * AutoHotkey [player.ahk](https://github.com/joric/ootss/blob/main/scripts/player.ahk) (loads from `../data/solutions.txt`). Alt+E to play, Ctrl+E to record, Alt+[] to step, ESC to stop.
 
 <details>
@@ -116,8 +116,6 @@ All levels (except promesst) have solutions (https://github.com/joric/ootss/tree
 ![](https://github.com/user-attachments/assets/1ad3dc71-2b8c-4030-a06e-080765bb2f07)
 
 </details>
-
-* All Puzzlescript versions (even Next) only support single action key (C and V keys are the same), need some tinkering.
 
 ### Automatic Solvers
 
