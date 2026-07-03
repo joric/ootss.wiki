@@ -91,6 +91,19 @@ See https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1pnfkl3/who_we_know_
 
 Rules are about the same, many levels are new, some are flipped or copied almost verbatim, water levels seem original. 
 
+# Order of the Sinking Star — Sections Overview
+
+The four main **Order of the Sinking Star** sections/sub-games map pretty directly to earlier free puzzle games - more than "inspired by," really: they were licensed/expanded and then smashed together.
+
+| Sinking Star section | Original inspiration / starting point | Designer | Core idea |
+|----------------------|----------------------------------------|----------|-----------|
+| **North: The Hearty Heroes of Hauling** | **Heroes of Sokoban I–III** | Jonah Ostroff | Sokoban, but with RPG-party classes: warrior pushes, thief pulls, wizard swaps, etc. |
+| **East: The Mirror Isles** | **Mirror Isles** | Alan Hazelden / Draknek | Move mirrors, swap with reflections, eventually duplicate yourself. |
+| **South: Skipping Stones to Lonely Homes** | **Skipping Stones to Lonely Homes** | Alan Hazelden / Draknek | Stones skip across water; lily pads/rivers create chain-reaction routing puzzles. |
+| **West: The Promise** | **Promest / Promest series** | Sean Barrett | Gems and colored beams grant abilities like smashing boulders, phasing through walls, opening barriers. |
+
+
+
 * https://www.puzzlescript.net/play.html?p=219a7db6511dad557b84 Mirror Isles by Alan Hazelden
 * https://www.puzzlescript.net/play.html?p=d6fd6fcf84de185e2584 Skipping Stones to Lonely Homes by Alan Hazelden
 * https://www.puzzlescript.net/play.html?p=6860122 Heroes of Sokoban by Jonah Ostroff
