@@ -115,6 +115,8 @@ Rules are about the same, many levels are new, some are flipped or copied almost
 
 For the Puzzlescript games, you may click the "hack" link to open Puzzlescript editor. Promesst is not made in Puzzlescript, but there is an open-source remake by @szymor: https://github.com/szymor/promesst
 
+Also see post by draknek here: https://bsky.app/profile/draknek.bsky.social/post/3m7qybidq7k2s
+
 ## Solutions
 
 All levels (except promesst) have text solutions recorded in RLE format (see [data/solutions.txt](https://github.com/joric/ootss/tree/main/data/solutions.txt)). There are two solution players:
