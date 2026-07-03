@@ -87,9 +87,7 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 
 ## Prototypes
 
-See https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1pnfkl3/who_we_know_has_helped_design_ootss/
-
-Rules are about the same, many levels are new, some are flipped or copied almost verbatim, water levels seem original. 
+From https://x.com/banteg/status/2067583047491289256
 
 The four main **Order of the Sinking Star** sections/sub-games map pretty directly to earlier free puzzle games - more than "inspired by," really: they were licensed/expanded and then smashed together.
 
@@ -101,6 +99,9 @@ The four main **Order of the Sinking Star** sections/sub-games map pretty direct
 | **West: The Promise** | **Promest / Promest series** | Sean Barrett | Gems and colored beams grant abilities like smashing boulders, phasing through walls, opening barriers. |
 
 
+See https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1pnfkl3/who_we_know_has_helped_design_ootss/
+
+Rules are about the same, many levels are new, some are flipped or copied almost verbatim, water levels seem original. 
 
 * https://www.puzzlescript.net/play.html?p=219a7db6511dad557b84 Mirror Isles by Alan Hazelden
 * https://www.puzzlescript.net/play.html?p=d6fd6fcf84de185e2584 Skipping Stones to Lonely Homes by Alan Hazelden
