@@ -18,8 +18,6 @@ There are no tools for that game just yet, the engine is totally custom, let alo
 
 ### Level Names
 
-Uses Sysinternals Process Monitor (filtered by CreateFile) to get level names, uses 16k virtual display to capture the map.
-
 <details>
 <summary>I used my own numbering back then and it was way off, so I thought I'd rather use map names from the game engine.</summary>
 
