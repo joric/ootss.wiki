@@ -91,7 +91,7 @@ See https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1pnfkl3/who_we_know_
 
 Rules are about the same, many levels are new, some are flipped or copied almost verbatim, water levels seem original. 
 
-# Order of the Sinking Star — Sections Overview
+**Order of the Sinking Star — Sections Overview**
 
 The four main **Order of the Sinking Star** sections/sub-games map pretty directly to earlier free puzzle games - more than "inspired by," really: they were licensed/expanded and then smashed together.
 
