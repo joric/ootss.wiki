@@ -117,7 +117,7 @@ Most levels have solutions in RLE format (https://github.com/joric/ootss/tree/ma
 
 </details>
 
-* All Puzzlescript versions (even Next) only support single action key (C and V keys are the same).
+* All Puzzlescript versions (even Next) only support single action key (C and V keys are the same), need some tinkering.
 
 ### Automatic Solvers
 
