@@ -122,7 +122,7 @@ All levels (except promesst) have text solutions recorded in RLE format (see [da
 * Puzzlescript OotSS port plays most solutions in a browser (needs C/V keybinding): https://joric.github.io/ootss/play.html
 * AutoHotkey [player.ahk](https://github.com/joric/ootss/blob/main/scripts/player.ahk) (loads from `../data/solutions.txt`). Alt+E to play, Ctrl+E to record, Alt+[] to step, ESC to stop.
 
-Puzzlescript engines only supports one "fire" button (X, C, and Space all do the same thing) and no other keybindings at all. Picking action from context breaks existing solutions. May need some tinkering.
+Puzzlescript engines only support one "fire" button (X, C, and Space all do the same thing) and no other keybindings at all. Picking action from context breaks existing solutions. May need some tinkering.
 
 <details>
 <summary>AutoHotkey solution player sends keystrokes with 150 ms interval by default, so record carefully, use single keypresses.</summary>
