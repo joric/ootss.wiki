@@ -129,6 +129,8 @@ All levels (except promesst) have text solutions recorded in RLE format (see [da
 
 </details>
 
+Speaking of Puzzlescript, most levels work fine, but Puzzlescript only supports one "fire" button (X, C, and Space all do the same thing) and no other actions at all. Picking action from context breaks existing solutions. May need some tinkering.
+
 ### Automatic Solvers
 
 <details>
