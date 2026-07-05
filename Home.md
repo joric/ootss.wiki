@@ -85,7 +85,7 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 
 ## Characters
 
-It's always the same keybinds, don't know how it'll work in the future when characters start to crossover.
+It's always the same keybinds, reserved for the future when characters start to crossover.
 
 Key | Class   | Name
 ----|---------|-------
@@ -95,7 +95,9 @@ Key | Class   | Name
 4   | Cleric  | ?
 5   | Bard    | ?
 6   | Druid   | ?
-9   | Trader  | ? Mirror Guy, shares shortcut with his clone
+9   | Trader  | ? (Mirror Guy), shares shortcut with his clone
+
+Some levels (e.g. `heroes1_19_jail`) change the character swap order on `C`, thief is selected second after Wizard, though it would be Warrior on other levels. Probably depends on character location.
 
 ## Prototypes
 
