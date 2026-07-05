@@ -92,9 +92,9 @@ Key | Class   | Name    | Comment
 1   | Warrior | Valens  | Fighter in the Puzzlescript code
 2   | Thief   | Tif     |
 3   | Wizard  | Isidore | Wiki says Isidore is a male name
-4   | Cleric  | ?       |
-5   | Bard    | ?       |
-6   | Druid   | ?       |
+4   | Cleric  | ?       | Subtitle id "priestess"
+5   | Bard    | ?       | Also a girl, so bardess?
+6   | Druid   | ?       | 
 9   | Trader  | ?       | Mirror Guy in my Puzzlescript
 
 Some levels (e.g. `heroes1_19_jail`) change the character swap order on `C`, Thief is selected second after Wizard, though it would be Warrior on other levels. Probably depends on character location.
