@@ -97,7 +97,7 @@ Key | Class   | Name
 6   | Druid   | ?
 9   | Trader  | ? (Mirror Guy), shares shortcut with his clone
 
-Some levels (e.g. `heroes1_19_jail`) change the character swap order on `C`, thief is selected second after Wizard, though it would be Warrior on other levels. Probably depends on character location.
+Some levels (e.g. `heroes1_19_jail`) change the character swap order on `C`, Thief is selected second after Wizard, though it would be Warrior on other levels. Probably depends on character location.
 
 ## Prototypes
 
