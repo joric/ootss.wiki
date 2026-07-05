@@ -87,15 +87,15 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 
 It's always the same keybinds, don't know how it'll work in the future when characters start to crossover.
 
-Key | Name    | Role
+Key | Class   | Name
 ----|---------|-------
-1   | Valens  | Warrior (Fighter in Puzzlescript version)
-2   | Tif     | Thief
-3   | Isidore | Wizard
-4   | ?       | Cleric 
-5   | ?       | Bard
-6   | ?       | Druid
-9   | ?       | Trader (Mirror Guy), shares shortcut with his clone
+1   | Warrior | Valens (Fighter in Puzzlescript version)
+2   | Thief   | Tif
+3   | Wizard  | Isidore (wiki says it's a masculine name)
+4   | Cleric  | ?
+5   | Bard    | ?
+6   | Druid   | ?
+9   | Trader  | ? Mirror Guy, shares shortcut with his clone
 
 ## Prototypes
 
