@@ -83,6 +83,18 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1u9vanc/069_104/
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1u8q385/what_do_numbers_069104_mean/
 
+## Characters
+
+It's always the same keybinds, don't know how it'll work in the future when characters start to crossover.
+
+1 - Valens
+2 - Tif
+3 - Isadore 
+4 - Cleric 
+5 - Bard
+6 - Druid
+9 - Trader (Mirror Guy), shares shortcut with his clone
+
 ## Prototypes
 
 From: https://x.com/banteg/status/2067583047491289256
