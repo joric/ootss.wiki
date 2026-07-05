@@ -95,7 +95,7 @@ Key | Class   | Name    | Game ID | Comment
 4   | Cleric  | ?       | priestess | Subtitle id "priestess", so a girl
 5   | Bard    | ?       | bard    | Why not bardess then
 6   | Druid   | ?       | druid   |
-9   | Trader  | ?       | trader  | also trader_clone_1, shares 9 shortcut
+9   | Trader  | ?       | trader, trader_clone_1 | shares 9 shortcut
 
 Some levels (e.g. `heroes1_19_jail`) change the character swap order on `C`, Thief is selected second after Wizard, though it would be Warrior on other levels. Probably depends on character location.
 
