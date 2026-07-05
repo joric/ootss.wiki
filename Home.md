@@ -88,7 +88,7 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 It's always the same keybinds, reserved for the future when characters start to crossover.
 
 Key | Class   | Name
-----|---------|-------
+:--:|:-------:|:------
 1   | Warrior | Valens (Fighter in Puzzlescript version)
 2   | Thief   | Tif
 3   | Wizard  | Isidore (wiki says it's a masculine name)
