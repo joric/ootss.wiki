@@ -90,11 +90,11 @@ It's always the same keybinds, reserved for the future when characters start to 
 Key | Class   | Name    | Subtitle ID | Comment
 :--:|:-------:|:-------:|---------|-----------
 1   | Warrior | Valens  | warrior | Fighter in the Puzzlescript code
-2   | Thief   | Tif     | thief   |
+2   | Thief   | Tif     | thief   | "Compulsive" thief, can't not steal
 3   | Wizard  | Isidore | wizard  | Wiki says Isidore is a male name
 4   | Cleric  | ?       | priestess | Subtitle id "priestess", so a girl
 5   | Bard    | ?       | bard    | Also a girl, why not bardess then
-6   | Druid   | ?       | druid   |
+6   | Druid   | ?       | druid   | Can turn everything into gems and back
 9   | Trader  | ?       | trader, trader_clone_1 | shares 9 shortcut with a clone
 
 Some levels (e.g. `heroes1_19_jail`) change the character swap order on `C`, Thief is selected second after Wizard, though it would be Warrior on other levels. Probably depends on character location.
