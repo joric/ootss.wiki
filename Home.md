@@ -87,15 +87,15 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 
 It's always the same keybinds, reserved for the future when characters start to crossover.
 
-Key | Class   | Name
-:--:|:-------:|:------
-1   | Warrior | Valens (Fighter in the Puzzlescript code)
-2   | Thief   | Tif
-3   | Wizard  | Isidore (wiki says it's a masculine name)
-4   | Cleric  | ?
-5   | Bard    | ?
-6   | Druid   | ?
-9   | Trader  | ? (Mirror Guy), shares shortcut with his clone
+Key | Class   | Name    | Comment
+:--:|:-------:|:-------:|---------
+1   | Warrior | Valens  | Fighter in the Puzzlescript code
+2   | Thief   | Tif     |
+3   | Wizard  | Isidore | Wiki says it's a male name
+4   | Cleric  | ?       |
+5   | Bard    | ?       |
+6   | Druid   | ?       |
+9   | Trader  | ?       | Mirror Guy in my Puzzlescript
 
 Some levels (e.g. `heroes1_19_jail`) change the character swap order on `C`, Thief is selected second after Wizard, though it would be Warrior on other levels. Probably depends on character location.
 
