@@ -89,7 +89,7 @@ It's always the same keybinds, reserved for the future when characters start to 
 
 Key | Class   | Name
 :--:|:-------:|:------
-1   | Warrior | Valens (Fighter in Puzzlescript version)
+1   | Warrior | Valens (Fighter in the Puzzlescript code)
 2   | Thief   | Tif
 3   | Wizard  | Isidore (wiki says it's a masculine name)
 4   | Cleric  | ?
