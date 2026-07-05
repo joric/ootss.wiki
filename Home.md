@@ -1,12 +1,12 @@
 Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/), [Stalker 2](https://github.com/joric/stalker/wiki/), [Supraworld](https://github.com/joric/supraworld/wiki/), [SupraTools](https://github.com/joric/SupraTools/wiki), [Subnautica](https://github.com/joric/subnautica/wiki/), and [Sokoban](https://github.com/joric/sokoban/wiki/) wikis.
 
-**New!** 2026-06-19 updated to Order of the Sinking Star Demo Phase 2, with 105 levels (Phase 1 had 75 levels).
+* **New** The demo is live till July 31 2026, see https://x.com/SinkingStarGame/status/2070177662367318263
+
+The map was updated to Order of the Sinking Star Demo Phase 2, with 105 levels (Phase 1 had 75 levels), 2026-06-19.
 
 * Web: https://joric.github.io/ootss/
 * Source Code: https://github.com/joric/ootss
 * Puzzlescript port: https://joric.github.io/ootss/play.html
-
-The demo is live till July 31 2026, see https://x.com/SinkingStarGame/status/2070177662367318263
 
 ## Gallery
 
