@@ -87,7 +87,7 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 
 It's always the same keybinds, reserved for the future when characters start to crossover.
 
-Key | Class   | Name    | Game ID | Comment
+Key | Class   | Name    | Subtitle ID | Comment
 :--:|:-------:|:-------:|---------|-----------
 1   | Warrior | Valens  | warrior | Fighter in the Puzzlescript code
 2   | Thief   | Tif     | thief   |
