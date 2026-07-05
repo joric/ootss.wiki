@@ -91,7 +91,7 @@ Key | Class   | Name    | Comment
 :--:|:-------:|:-------:|---------
 1   | Warrior | Valens  | Fighter in the Puzzlescript code
 2   | Thief   | Tif     |
-3   | Wizard  | Isidore | Wiki says it's a male name
+3   | Wizard  | Isidore | Wiki says Isidore is a male name
 4   | Cleric  | ?       |
 5   | Bard    | ?       |
 6   | Druid   | ?       |
