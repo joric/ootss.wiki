@@ -164,7 +164,7 @@ Puzzlescript engines only support one "fire" button (X, C, and Space all do the 
 
 * [@PassionSausage](https://www.twitch.tv/passionsausage/) for finding the memory locations for the player's coordinates, and the true center or the map.
 * [@TEEHEETUMMYTUMMS](https://github.com/TEEHEETUMMYTUMMS) for a good half of solutions, it's a huge amount of work, thank you, man!
-* [@Silverbee-byte](https://github.com/Silverbee-byte), an ultimate speedrunner, for optimizing a dozen solutions to the absolute max.
+* [@Silverbee-byte](https://github.com/Silverbee-byte), an ultimate speedrunner, for optimizing more than a dozen solutions to the absolute max.
 
 ## References
 
