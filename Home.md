@@ -176,3 +176,4 @@ Puzzlescript engines only support one "fire" button (X, C, and Space all do the 
 * https://youtu.be/4QAmwa5BHzM The Promise solution in 3:49
 * https://github.com/qiekn/ootss Wiki-like notes of Order of the Sinking Star
 * https://youtu.be/N0JPjPmpL8A Demo Phase 2 speedrun in 50:50
+* https://youtu.be/PhYrUnp7Z2E Demo Phase 2 speedrun in 48:06
