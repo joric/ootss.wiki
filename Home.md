@@ -145,7 +145,7 @@ All levels (except promesst) have text solutions recorded in RLE format (see [da
 
 </details>
 
-Puzzlescript engines only support one "fire" button (X, C, and Space all do the same thing) and no other keybindings at all. Picking action from context breaks existing solutions. I'd rather make a character select mode, like action, then left/right to select character or a teleport target, then action to confirm. Could be better than the actual game. Action mode example: [test.ps](https://gist.github.com/joric/016815118e1c8b91cd5dfaf3bc20dade).
+Puzzlescript engines only support one "fire" button (X, C, and Space all do the same thing) and no other keybindings at all. Picking action from context breaks existing solutions. I'd rather make a character select mode, like action, then left/right to select character or a teleport target, then action to confirm. Action mode example: [test.ps](https://gist.github.com/joric/016815118e1c8b91cd5dfaf3bc20dade).
 
 ### Automatic Solvers
 
