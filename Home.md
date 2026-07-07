@@ -145,7 +145,7 @@ All levels (except promesst) have text solutions recorded in RLE format (see [da
 
 </details>
 
-Puzzlescript engines only support one "fire" button (X, C, and Space all do the same thing) and no other keybindings at all. Picking action from context breaks existing solutions. Going to add action modifiers, like, action, then left/right to select character or a teleport target, then action to confirm, and emulate X/C in the solution player. Example: [test.ps](https://gist.github.com/joric/016815118e1c8b91cd5dfaf3bc20dade).
+PuzzleScript engines only support one "fire" button (X, C, and Space all do the same thing) and no other keybindings at all. Picking action from context breaks existing solutions. Going to add action modifiers, like, action, then left/right to select character or a teleport target, then action to confirm, and emulate X/C in the solution player. Example: [test.ps](https://gist.github.com/joric/016815118e1c8b91cd5dfaf3bc20dade).
 
 * There's also a keybinding patch: https://xxuurruuii.github.io/PuzzleScriptNext/src/Documentation/more_action_keys.html
 
@@ -164,7 +164,7 @@ Puzzlescript engines only support one "fire" button (X, C, and Space all do the 
 
 Sokoban solvers are all about heuristics, so it's hard to expect a solver that's both fast and universal.
 
-* There's also that solver, haven't tried: https://github.com/icelabMIT/PuzzleScriptAI
+* There's also that PuzzleScript solver, haven't tried: https://github.com/icelabMIT/PuzzleScriptAI
 
 ## Shout Outs
 
