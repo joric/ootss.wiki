@@ -162,6 +162,8 @@ Puzzlescript engines only support one "fire" button (X, C, and Space all do the 
 * Mirror Isles in PS+: https://auroriax.github.io/PuzzleScript/editor.html?hack=219a7db6511dad557b84
 * To load level into level editor, simply Ctrl+click on the level text in the text editor, then click "Solve".
 
+There's also that solver, didn't try: https://github.com/icelabMIT/PuzzleScriptAI
+
 ## Shout Outs
 
 * [@PassionSausage](https://www.twitch.tv/passionsausage/) for finding the memory locations for the player's coordinates, and the true center or the map.
