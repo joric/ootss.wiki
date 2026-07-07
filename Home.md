@@ -173,10 +173,10 @@ Puzzlescript engines only support one "fire" button (X, C, and Space all do the 
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1uaotqz/order_of_the_sinking_star_interactive_map_with/
 * https://store.steampowered.com/app/499170/Order_of_the_Sinking_Star/
 * https://steamcommunity.com/app/499170/discussions/0/569290593938787992/
+* https://github.com/qiekn/ootss Wiki-like notes of Order of the Sinking Star
 * https://youtu.be/lOzOaELzQ_Q My Mirror Isles solutions from Demo Phase 1
 * https://youtu.be/H01krPef69U Demo Phase 1 speedrun in 32 minutes
 * https://youtu.be/evjZ_kY9hOk Demo Phase 2 full playthrough, 105 levels
 * https://youtu.be/4QAmwa5BHzM The Promise solution in 3:49
-* https://github.com/qiekn/ootss Wiki-like notes of Order of the Sinking Star
-* https://youtu.be/f6DvqLELmoI Demo Phase 2 speedrun in 47:49
 * https://youtu.be/oY_Oc9b9R4o Sped-up run of prologue+Promise in 1:11
+* https://www.youtube.com/@Silvergrooves42 Demo speedruns
