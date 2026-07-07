@@ -162,7 +162,7 @@ Puzzlescript engines only support one "fire" button (X, C, and Space all do the 
 * Mirror Isles in PS+: https://auroriax.github.io/PuzzleScript/editor.html?hack=219a7db6511dad557b84
 * To load level into level editor, simply Ctrl+click on the level text in the text editor, then click "Solve".
 
-Sokoban solvers are all about heuristics, so it's hard to expect a solver that would be both fast and universal.
+Sokoban solvers are all about heuristics, so it's hard to expect a solver that's both fast and universal.
 
 * There's also that solver, haven't tried: https://github.com/icelabMIT/PuzzleScriptAI
 
