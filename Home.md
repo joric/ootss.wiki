@@ -179,5 +179,5 @@ Puzzlescript engines only support one "fire" button (X, C, and Space all do the 
 * https://youtu.be/evjZ_kY9hOk Demo Phase 2 full playthrough, 105 levels
 * https://youtu.be/4QAmwa5BHzM The Promise solution in 3:49
 * https://youtu.be/oY_Oc9b9R4o Sped-up run of prologue+Promise in 1:11
-* https://www.youtube.com/@Silvergrooves42 Demo speedruns by Silver
-* https://www.youtube.com/@jasonmiller7474 Demo speedruns by Jason
+* https://www.youtube.com/@Silvergrooves42 speedruns by Silver
+* https://www.youtube.com/@jasonmiller7474 speedruns by Jason
