@@ -178,6 +178,5 @@ Puzzlescript engines only support one "fire" button (X, C, and Space all do the 
 * https://youtu.be/evjZ_kY9hOk Demo Phase 2 full playthrough, 105 levels
 * https://youtu.be/4QAmwa5BHzM The Promise solution in 3:49
 * https://github.com/qiekn/ootss Wiki-like notes of Order of the Sinking Star
-* https://youtu.be/N0JPjPmpL8A Demo Phase 2 speedrun in 50:50
 * https://youtu.be/f6DvqLELmoI Demo Phase 2 speedrun in 47:49
 * https://youtu.be/oY_Oc9b9R4o Sped-up run of prologue+Promise in 1:11
