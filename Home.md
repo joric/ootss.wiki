@@ -151,6 +151,7 @@ Most PuzzleScript engines only support one "fire" button (X, C, and Space all do
 
 * There's also a keybinding patch: https://xxuurruuii.github.io/PuzzleScriptNext/src/Documentation/more_action_keys.html
 * You can try new PS-XR features here https://xxuurruuii.github.io/PuzzleScriptNext/src/editor.html
+* You can implement level sections and even a hub
 
 ## Solvers
 
