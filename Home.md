@@ -166,7 +166,7 @@ Sokoban solvers are all about heuristics and compound moves, it's hard to make a
 
 * Mirror Isles in PS+: https://auroriax.github.io/PuzzleScript/editor.html?hack=219a7db6511dad557b84
 * To load level into level editor, simply Ctrl+click on the level text in the text editor, then click "Solve".
-* There's also that PuzzleScript solver, haven't tried: https://github.com/icelabMIT/PuzzleScriptAI
+* There's also that PuzzleScript solver: https://github.com/icelabMIT/PuzzleScriptAI
 
 ## Shout Outs
 
