@@ -152,7 +152,7 @@ Most PuzzleScript engines only support one "fire" button (X, C, and Space all do
 * There's also a keybinding patch: https://xxuurruuii.github.io/PuzzleScriptNext/src/Documentation/more_action_keys.html
 * You can try new PS-XR features here https://xxuurruuii.github.io/PuzzleScriptNext/src/editor.html
 
-## Automatic Solvers
+## Solvers
 
 <details>
 <summary>Puzzlescript Plus solver works with any rules, can even solve some mirror isles, but it's quite slow (chokes on the 3rd level).</summary>
