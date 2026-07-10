@@ -164,7 +164,7 @@ There are some features that exist only in certain forks:
 
 ## Solvers
 
-Sokoban solvers are all about heuristics and compound moves, it's hard to make a solver that's both fast and universal.
+Sokoban solvers are all about heuristics, fixed rules and compound moves, it's hard to make a solver that's both fast and universal.
 
 <details>
 <summary>Puzzlescript Plus solver works with any rules, can even solve some mirror isles, but it's quite slow (chokes on the 3rd level).</summary>
