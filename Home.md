@@ -152,7 +152,7 @@ Most PuzzleScript engines only support one "fire" button (X, C, and Space all do
 There are a lot of good and bad forks besides the original:
 
 * [PuzzleScript](https://www.puzzlescript.net/) - base version
-* [Pattern:Script](https://github.com/ClementSparrow/Pattern-Script/) - Open Source HTML5 Game Engine based on PuzzleScript
+* [Pattern:Script](https://github.com/ClementSparrow/Pattern-Script/wiki) ([GitHub](https://github.com/ClementSparrow/Pattern-Script/))- Open Source HTML5 Game Engine based on PuzzleScript
 * [PuzzleScriptNext](https://puzzlescriptnext.polyomino.com/) ([GitHub](https://github.com/david-pfx/PuzzleScriptNext)) - A direct successor to PuzzleScript, built on PuzzleScript Plus, Pattern:Script and others.
 * [PuzzleScriptPlus](https://auroriax.github.io/PuzzleScript/) ([GitHub](https://github.com/Auroriax/PuzzleScriptPlus)) - Puzzlescript Plus: Open Source HTML5 Puzzle Game Engine (with lots of extra functionality)
 * [Super-Puzzlescript](https://super-puzzlescript.github.io/) ([GitHub](https://github.com/super-puzzlescript)) - a js wrapper (CDN-published) I use for my solution player.
