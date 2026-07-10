@@ -149,7 +149,7 @@ All levels (except promesst) have text solutions recorded in RLE format (see [da
 
 Most PuzzleScript engines only support one "fire" button (X, C, and Space all do the same thing) and no other keybindings at all. Picking action from context breaks existing solutions. I was going to use vanilla PuzzleScript with action modifiers - fire, then left/right to select action, then fire to confirm, and emulate X/C in the solution player. Example: [test.pz](https://gist.github.com/joric/016815118e1c8b91cd5dfaf3bc20dade).
 
-There are a lot of good and bad forks besides the original:
+There are a lot of forks besides the original:
 
 * [PuzzleScript](https://www.puzzlescript.net/) ([GitHub](https://github.com/increpare/puzzlescript))- base version by Increpare (an author of Stephen's Sausage Roll).
 * [Pattern:Script](https://github.com/ClementSparrow/Pattern-Script/wiki) ([GitHub](https://github.com/ClementSparrow/Pattern-Script/))- Open Source HTML5 Game Engine based on PuzzleScript
