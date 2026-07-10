@@ -159,8 +159,8 @@ There are a lot of good and bad forks besides the original:
 
 There are some features that exist only in certain forks:
 
-* With the PuzzleScriptNext extensions (`level_select`) you can implement level sections and even a level hub. Example: [hub.pz](https://gist.github.com/joric/d29cdce052bf2dfa41b4ed4a6d84ecac)
-* [PuzzleScriptNext by xxuurruuii](https://xxuurruuii.github.io/PuzzleScriptNext/src/Documentation/documentation.html) ([GitHub](https://github.com/david-pfx/PuzzleScriptNext)) ([Editor](https://xxuurruuii.github.io/PuzzleScriptNext/src/editor.html)) - Adds features like more action keys
+* With the PuzzleScriptNext extensions (`level_select`) you can implement level selection or a hub. Example: [hub.pz](https://gist.github.com/joric/d29cdce052bf2dfa41b4ed4a6d84ecac)
+* [PuzzleScriptNext by xxuurruuii](https://xxuurruuii.github.io/PuzzleScriptNext/src/Documentation/documentation.html) ([GitHub](https://github.com/david-pfx/PuzzleScriptNext)) ([Editor](https://xxuurruuii.github.io/PuzzleScriptNext/src/editor.html)) - Adds features like you can bind more action keys (only exists in this fork).
 
 ## Solvers
 
