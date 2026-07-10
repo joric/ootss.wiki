@@ -157,7 +157,7 @@ There are a lot of forks besides the original:
 * [PuzzleScriptNext](https://puzzlescriptnext.polyomino.com/) ([GitHub](https://github.com/david-pfx/PuzzleScriptNext)) - A direct successor to PuzzleScript, built on PuzzleScript Plus, Pattern:Script and others.
 * [Super-Puzzlescript](https://super-puzzlescript.github.io/) ([GitHub](https://github.com/super-puzzlescript)) - CDN-published base PuzzleScript js wrapper I use in my solution player.
 
-There are some features that exist only in certain forks:
+There are some features that exist only in certain forks (incuding unofficial ones):
 
 * With the PuzzleScriptNext extensions (`level_select`) you can implement level selection or a hub. Example: [hub.pz](https://gist.github.com/joric/d29cdce052bf2dfa41b4ed4a6d84ecac)
 * PuzzleScriptNext adds image spritesheet loading in png (the `load_images` keyword in prelude, see [documentation](https://puzzlescriptnext.polyomino.com/Documentation/prelude.html)).
