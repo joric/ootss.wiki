@@ -97,7 +97,7 @@ Key | Class   | Name    | Subtitle ID | Comment
 6   | Druid   | ?       | druid   | Can turn everything into gems and back
 9   | Trader  | ?       | trader, trader_clone_1 | Mirror guy, shares 9 shortcut with a clone
 
-Some levels (e.g. `heroes1_19_jail`) change the character swap order on `C`, Thief is selected second after Wizard, though it would be Warrior on other levels. Probably depends on character's relative start location (it's the only affected level so far).
+Some levels (e.g. `heroes1_19_jail`) change the character swap order on `C`, Thief is selected second after Wizard, though it would be Warrior on other levels. Probably depends on character's relative location (`heroes1_19_jail` is the only affected level so far).
 
 ## Prototypes
 
