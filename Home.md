@@ -155,6 +155,7 @@ There are a lot of good and bad forks besides the original:
 * [Pattern:Script](https://github.com/ClementSparrow/Pattern-Script/) - Open Source HTML5 Game Engine based on PuzzleScript
 * [PuzzleScriptNext](https://puzzlescriptnext.polyomino.com/) [GitHub](https://github.com/david-pfx/PuzzleScriptNext) - A direct successor to PuzzleScript, built on PuzzleScript Plus, Pattern:Script and others.
 * [PuzzleScriptPlus](https://auroriax.github.io/PuzzleScript/) [GitHub](https://github.com/Auroriax/PuzzleScriptPlus) - Puzzlescript Plus: Open Source HTML5 Puzzle Game Engine (with lots of extra functionality)
+* [Super-Puzzlescript](https://super-puzzlescript.github.io/) [GitHub](https://github.com/super-puzzlescript) - a js wrapper (with CDN sources) I use for my solution player.
 
 There are some features that exist only in certain forks:
 
