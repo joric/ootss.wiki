@@ -161,7 +161,7 @@ I'll probably use one of the forks for extra features. There are a lot of Puzzle
 * [Pattern:Script](https://github.com/ClementSparrow/Pattern-Script/wiki) ([GitHub](https://github.com/ClementSparrow/Pattern-Script/))- Open Source HTML5 Game Engine based on PuzzleScript
 * [PuzzleScriptPlus](https://auroriax.github.io/PuzzleScript/) ([GitHub](https://github.com/Auroriax/PuzzleScriptPlus)) - Puzzlescript Plus: Open Source HTML5 Puzzle Game Engine (with lots of extra functionality)
 * [PuzzleScriptNext](https://puzzlescriptnext.polyomino.com/) ([GitHub](https://github.com/david-pfx/PuzzleScriptNext)) - A direct successor to PuzzleScript, built on PuzzleScript Plus, Pattern:Script and others.
-* [Super-Puzzlescript](https://super-puzzlescript.github.io/) ([GitHub](https://github.com/super-puzzlescript)) - CDN-published base PuzzleScript js wrapper I use in my solution player.
+* [Super-Puzzlescript](https://super-puzzlescript.github.io/) ([GitHub](https://github.com/super-puzzlescript)) - PuzzleScript as an UMD module, I use that in my solution player.
 
 There are some features that exist only in certain forks (incuding unofficial ones):
 
