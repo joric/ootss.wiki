@@ -160,7 +160,7 @@ I'll probably use one of the forks for extra features. There are a lot of Puzzle
 * [PuzzleScript](https://www.puzzlescript.net/) ([GitHub](https://github.com/increpare/puzzlescript))- base version by Increpare (an author of Stephen's Sausage Roll).
 * [Pattern:Script](https://github.com/ClementSparrow/Pattern-Script/wiki) ([GitHub](https://github.com/ClementSparrow/Pattern-Script/))- Open Source HTML5 Game Engine based on PuzzleScript
 * [PuzzleScriptPlus](https://auroriax.github.io/PuzzleScript/) ([GitHub](https://github.com/Auroriax/PuzzleScriptPlus)) - Supports `level_select` so you can implement level menu or a hub. Example: [hub.pz](https://gist.github.com/joric/d29cdce052bf2dfa41b4ed4a6d84ecac)
-* [PuzzleScriptNext](https://puzzlescriptnext.polyomino.com/) ([GitHub](https://github.com/david-pfx/PuzzleScriptNext)) - Supports `load_images` so you can load a spritesheet in png format, see [documentation](https://puzzlescriptnext.polyomino.com/Documentation/prelude.html)).
+* [PuzzleScriptNext](https://puzzlescriptnext.polyomino.com/) ([GitHub](https://github.com/david-pfx/PuzzleScriptNext)) - Supports `load_images` so you can use a spritesheet in png format.
 * [Super-Puzzlescript](https://super-puzzlescript.github.io/) ([GitHub](https://github.com/super-puzzlescript)) - PuzzleScript as an UMD module, I use that in my solution player.
 * [PuzzleScriptNext fork by xxuurruuii](https://xxuurruuii.github.io/PuzzleScriptNext/src/index.html) ([GitHub](https://github.com/xxuurruuii/PuzzleScriptNext)) ([Editor](https://xxuurruuii.github.io/PuzzleScriptNext/src/editor.html)) adds features like 3d and [more action keys](https://xxuurruuii.github.io/PuzzleScriptNext/src/Documentation/more_action_keys.html) (only exist in this fork).
 
