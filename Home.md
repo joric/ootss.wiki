@@ -149,7 +149,7 @@ All levels (except promesst) have text solutions recorded in RLE format (see [da
 
 A few levels out of 105 still have issues (marked with TODO, see [ootss.pz](https://github.com/joric/ootss/blob/main/scripts/ootss.pz)).
 
-* [ ] Most PuzzleScript engines only support one "fire" button (X, C, and Space all do the same thing) and no other keybindings at all. Picking action from context breaks existing solutions. I was going to use action modifiers - fire, left/right to select, fire to confirm, and emulate X/C in the solution player (example: [test.pz](https://gist.github.com/joric/016815118e1c8b91cd5dfaf3bc20dade)), but maybe I go with @xxuurruuii's fork.
+* [ ] Most PuzzleScript engines only support one "fire" button (X, C, and Space all do the same thing) and no other keybindings at all. Picking action from context breaks existing solutions. I was going to use action modifiers - fire, left/right to select, fire to confirm, and emulate X/C in the solution player (example: [test.pz](https://gist.github.com/joric/016815118e1c8b91cd5dfaf3bc20dade)), but maybe I'll go with @xxuurruuii's fork.
 * [ ] Some levels calculate the length of secondary reflection wrong. Commit [133469cd](https://github.com/joric/ootss/commit/133469cd7bbec06065dc3c04fb595841691da5c9) and a few following commits supposed to fix this but there was an issue with reflective crates so I had too roll it back. This is still under development.
 * [x] Levels with Bard and crates in water (currently solved). Nothing fancy, just a lot of new rules.
 * [x] Inverted doors. Currently solved with a few extra states and an initialization code.
