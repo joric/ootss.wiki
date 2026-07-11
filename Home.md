@@ -155,7 +155,7 @@ A few levels out of 105 still have issues (marked with TODO, see [ootss.pz](http
 * [x] Inverted doors. Currently solved with a few extra states and an initialization code.
 * [x] Sublevel or "basement" doors. Vanilla puzzlescript doesn't support level layers, so that would exhaust the entire symbol budget. Solved with a "seed" object that "digs" holes in a cross shape. The level geometry allows this so far.
 
-There are a lot of PuzzleScript forks besides the original:
+I'll probably use one of the forks for extra features. There are a lot of PuzzleScript forks besides the original:
 
 * [PuzzleScript](https://www.puzzlescript.net/) ([GitHub](https://github.com/increpare/puzzlescript))- base version by Increpare (an author of Stephen's Sausage Roll).
 * [Pattern:Script](https://github.com/ClementSparrow/Pattern-Script/wiki) ([GitHub](https://github.com/ClementSparrow/Pattern-Script/))- Open Source HTML5 Game Engine based on PuzzleScript
