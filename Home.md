@@ -153,7 +153,7 @@ There are still issues in my port, but it's all seems solvable. A few levels out
 * [ ] Some levels calculate the length of secondary reflection wrong. Commit [133469cd](https://github.com/joric/ootss/commit/133469cd7bbec06065dc3c04fb595841691da5c9) and a few following commits supposed to fix this but there was an issue with reflective crates so I had too roll it back. This is still under development.
 * [x] Levels with Bard and crates in water (currently solved). Nothing fancy, just a lot of new rules.
 * [x] Inverted doors. Currently solved with a few extra states and an initialization code.
-* [x] Sublevel or "basement" doors. Puzzlescript doesn't allow adding layers, so that would exhaust the entire symbol budget. Solved with a "seed" object that "digs" holes in a cross shape. The level geometry allows this so far.
+* [x] Sublevel or "basement" doors. Vanilla puzzlescript doesn't support level layers, so that would exhaust the entire symbol budget. Solved with a "seed" object that "digs" holes in a cross shape. The level geometry allows this so far.
 
 There are a lot of PuzzleScript forks besides the original:
 
