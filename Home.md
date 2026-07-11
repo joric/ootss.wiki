@@ -6,7 +6,7 @@ The map was updated to Order of the Sinking Star Demo Phase 2, with 105 levels (
 
 * Web: https://joric.github.io/ootss/
 * Source Code: https://github.com/joric/ootss
-* Puzzlescript port: https://joric.github.io/ootss/play.html
+* PuzzleScript port: https://joric.github.io/ootss/play.html
 
 ## Gallery
 
@@ -147,7 +147,7 @@ All levels (except promesst) have text solutions recorded in RLE format (see [da
 
 ## PuzzleScript
 
-There is still a little bit of issues my [Puzzlescript port](https://joric.github.io/ootss/play.html), though it's all seem solvable. A few levels out of 105 still have issues.
+There is still a little bit of issues my [PuzzleScript port](https://joric.github.io/ootss/play.html), though it's all seem solvable. A few levels out of 105 still have issues.
 
 1) Most PuzzleScript engines only support one "fire" button (X, C, and Space all do the same thing) and no other keybindings at all. Picking action from context breaks existing solutions. I was going to use vanilla PuzzleScript with action modifiers - fire, then left/right to select action, then fire to confirm, and emulate X/C in the solution player. Example: [test.pz](https://gist.github.com/joric/016815118e1c8b91cd5dfaf3bc20dade).
 2) Some levels calculate the length of secondary reflection wrong. Commit [133469cd](https://github.com/joric/ootss/commit/133469cd7bbec06065dc3c04fb595841691da5c9) and a few following commits supposed to fix this but there was an issue with reflective crates so I had too roll it back. This is still under development.
@@ -155,7 +155,7 @@ There is still a little bit of issues my [Puzzlescript port](https://joric.githu
 4) Inverted doors. Currently solved with a few extra states.
 5) Sublevel or "basement" doors. That would need more characters than I have for overlapping objects. Solved with a "seed" object that "digs" holes in a cross shape. Level geometry allows that so far.
 
-There are a lot of forks besides the original:
+There are a lot of PuzzleScript forks besides the original:
 
 * [PuzzleScript](https://www.puzzlescript.net/) ([GitHub](https://github.com/increpare/puzzlescript))- base version by Increpare (an author of Stephen's Sausage Roll).
 * [Pattern:Script](https://github.com/ClementSparrow/Pattern-Script/wiki) ([GitHub](https://github.com/ClementSparrow/Pattern-Script/))- Open Source HTML5 Game Engine based on PuzzleScript
