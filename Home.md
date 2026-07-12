@@ -154,7 +154,7 @@ A few levels out of 105 still have issues (marked with TODO, see [ootss.pz](http
 * [x] Levels with Bard and crates in water (currently solved). Nothing fancy, just a lot of new rules.
 * [x] Inverted doors. Currently solved with a few extra states and an initialization code.
 * [x] Sublevel or "basement" doors. Vanilla puzzlescript doesn't support level layers, so that would exhaust the entire symbol budget. Solved with a "seed" object that "digs" holes in a cross shape. The level geometry allows this so far.
-* [x] Level `one_fire_v2` killed goblin on character switch, switch shouldn't count as a game tick.
+* [x] Some levels allowed dragons to make a move on character switch, it shouldn't count as a game tick.
 
 I'll probably use one of the forks for extra features. There are a lot of PuzzleScript forks besides the original:
 
