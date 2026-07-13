@@ -6,7 +6,6 @@ The map was updated to Order of the Sinking Star Demo Phase 2, with 105 levels (
 
 * Web: https://joric.github.io/ootss/
 * Source Code: https://github.com/joric/ootss
-* PuzzleScript port: https://joric.github.io/ootss/play.html (glitchy)
 * PuzzleScript-Next port: https://joric.github.io/ootss/play-next.html (use RMB to rotate)
 
 ## Gallery
@@ -151,7 +150,7 @@ All levels (except promesst) have text solutions recorded in RLE format (see [da
 A few levels out of 105 still have issues (marked with TODO, see [ootss.pz](https://github.com/joric/ootss/blob/main/scripts/ootss.pz)).
 
 * [ ] Most PuzzleScript engines only support one "fire" button (X, C, and Space all do the same thing) and no other keybindings at all. Picking action from context breaks existing solutions. I was going to use action modifiers - fire, left/right to select, fire to confirm, and emulate X/C in the solution player (example: [test.pz](https://gist.github.com/joric/016815118e1c8b91cd5dfaf3bc20dade)), but maybe I'll go with @xxuurruuii's fork.
-It's pretty easy, you bound object creation like `actionkey c CharacterSwap` and then do `[ CharacterSwap MirrorGuy ] [ SMirrorGuy] -> [ SMirrorGuy] [ MirrorGuy ]`. For that I would have to make an UMD module of the fork (see [#16](https://github.com/super-puzzlescript/puzzlescript/issues/16)). **Upd.** it's actually easier to use standard play.html API (like `state` and `loadLevel()`), working on it. Experimental version: https://joric.github.io/ootss/play-next.html
+It's pretty easy, you bound object creation like `actionkey c CharacterSwap` and then do `[ CharacterSwap MirrorGuy ] [ SMirrorGuy] -> [ SMirrorGuy] [ MirrorGuy ]`. For that I would have to make an UMD module of the fork (see [#16](https://github.com/super-puzzlescript/puzzlescript/issues/16)). **Upd.** it's actually easier to use standard play.html API (like `state` and `loadLevel()`), working on it. Experimental (working) version: https://joric.github.io/ootss/play-next.html
 * [x] Some levels calculate the length of secondary reflection wrong. Commit [133469cd](https://github.com/joric/ootss/commit/133469cd7bbec06065dc3c04fb595841691da5c9) and a few following commits supposed to fix this but there was an issue with reflective crates so I had too roll it back. Finally fixed in [0e19f375](https://github.com/joric/ootss/commit/0e19f375dc7be005c362adbb3c5c3fc1c4de8b58).
 * [x] Levels with Bard and crates in water (currently solved). Nothing fancy, just a lot of new rules.
 * [x] Inverted doors. Currently solved with a few extra states and an initialization code.
