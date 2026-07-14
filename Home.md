@@ -157,7 +157,7 @@ It's pretty easy, you bound object creation like `actionkey c CharacterSwap` and
 * [x] Sublevel or "basement" doors. Vanilla puzzlescript doesn't support level layers, so that would exhaust the entire symbol budget. Solved with a "seed" object that "digs" holes in a cross shape. The level geometry allows this so far.
 * [x] Some levels allowed dragons to make a move on character switch, failing the solution, it was fixed also.
 
-I'll probably use one of the forks for extra features. There are a lot of PuzzleScript forks besides the original:
+There are a lot of PuzzleScript forks besides the original:
 
 * [PuzzleScript](https://www.puzzlescript.net/) ([GitHub](https://github.com/increpare/puzzlescript)) ([Editor](https://www.puzzlescript.net/editor.html)) - base version by Increpare (an author of Stephen's Sausage Roll).
 * [Pattern:Script](https://github.com/ClementSparrow/Pattern-Script/wiki) ([GitHub](https://github.com/ClementSparrow/Pattern-Script/)) ([Editor](https://clementsparrow.github.io/Pattern-Script/src/editor.html)) - Open Source HTML5 Game Engine based on PuzzleScript
