@@ -147,7 +147,7 @@ All levels (except promesst) have text solutions recorded in RLE format (see [da
 
 ## PuzzleScript
 
-A few levels out of 105 still have issues (marked with TODO, see [ootss.pz](https://github.com/joric/ootss/blob/main/scripts/ootss.pz)).
+A few levels out of 105 had porting issues (marked with TODO, see [ootss.pz](https://github.com/joric/ootss/blob/main/scripts/ootss.pz)).
 
 * [x] Most PuzzleScript engines only support one "fire" button (X, C, and Space all do the same thing) and no other keybindings at all. Picking action from context breaks existing solutions. I was going to use action modifiers - fire, left/right to select, fire to confirm, and emulate X/C in the solution player (example: [test.pz](https://gist.github.com/joric/016815118e1c8b91cd5dfaf3bc20dade)), but maybe I'll go with @xxuurruuii's fork.
 It's pretty easy, you bound object creation like `actionkey c CharacterSwap` and then do `[ CharacterSwap MirrorGuy ] [ SMirrorGuy] -> [ SMirrorGuy] [ MirrorGuy ]`. For that I would have to make an UMD module of the fork (see [#16](https://github.com/super-puzzlescript/puzzlescript/issues/16)). **Upd.** it's actually easier to use standard play.html API (like `state` and `loadLevel()`), working on it. Experimental (working) version: https://joric.github.io/ootss/play-next.html
