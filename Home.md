@@ -6,7 +6,7 @@ The map was updated to Order of the Sinking Star Demo Phase 2, with 105 levels (
 
 * Web: https://joric.github.io/ootss/
 * Source Code: https://github.com/joric/ootss
-* PuzzleScript-Next port: https://joric.github.io/ootss/play-next.html (use RMB to rotate, uses features from @xxuurruuii's fork)
+* PuzzleScript-Next port: https://joric.github.io/ootss/play-next.html (@xxuurruuii's 3d fork, use RMB to rotate)
 
 ## Gallery
 
