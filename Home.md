@@ -135,7 +135,7 @@ Also see post by draknek here: https://bsky.app/profile/draknek.bsky.social/post
 
 All levels (except promesst) have text solutions recorded in RLE format (see [data/solutions.txt](https://github.com/joric/ootss/tree/main/data/solutions.txt)). There are two solution players:
 
-* Puzzlescript OotSS port plays level solutions in a browser: https://joric.github.io/ootss/play-next.html
+* Puzzlescript OotSS port, that plays level solutions in a browser: https://joric.github.io/ootss/play-next.html
 * AutoHotkey [player.ahk](https://github.com/joric/ootss/blob/main/scripts/player.ahk) (loads from `../data/solutions.txt`). Alt+E to play, Ctrl+E to record, Alt+[] to step, ESC to stop.
 
 <details>
