@@ -11,7 +11,7 @@ The map was updated to Order of the Sinking Star Demo Phase 2, with 105 levels (
 
 ## Video
 
-[![](https://github.com/user-attachments/assets/b1954ab8-c9be-4e47-a71a-e34ef24a61fc)](https://youtu.be/JgYVn0HSFb8)
+[![](https://i3.ytimg.com/vi/JgYVn0HSFb8/hqdefault.jpg)](https://youtu.be/JgYVn0HSFb8)
 
 ## Gallery
 
