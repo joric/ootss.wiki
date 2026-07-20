@@ -104,38 +104,6 @@ Key | Class   | Name    | Subtitle ID | Comment
 
 Some levels (e.g. `heroes1_19_jail`) change the character swap order on `C`, Thief is selected second after Wizard, though it would be Warrior on other levels. Probably depends on character's location (`heroes1_19_jail` is the only affected level so far).
 
-## Prototypes
-
-From: https://x.com/banteg/status/2067583047491289256
-
-_The four main **Order of the Sinking Star** sections/sub-games map pretty directly to earlier free puzzle games - more than "inspired by," really: they were licensed/expanded and then smashed together._
-
-| Sinking Star section | Original inspiration / starting point | Designer | Core idea |
-|----------------------|----------------------------------------|----------|-----------|
-| **North: The Hearty Heroes of Hauling** | **Heroes of Sokoban I–III** | Jonah Ostroff | Sokoban, but with RPG-party classes: warrior pushes, thief pulls, wizard swaps, etc. |
-| **East: The Mirror Isles** | **Mirror Isles** | Alan Hazelden / Draknek | Move mirrors, swap with reflections, eventually duplicate yourself. |
-| **South: Skipping Stones to Lonely Homes** | **Skipping Stones to Lonely Homes** | Alan Hazelden / Draknek | Stones skip across water; lily pads/rivers create chain-reaction routing puzzles. |
-| **West: The Promise** | **Promesst / Promesst series** | Sean Barrett | Gems and colored beams grant abilities like smashing boulders, phasing through walls, opening barriers. |
-
-
-Also see: https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1pnfkl3/who_we_know_has_helped_design_ootss/
-
-Rules are about the same, many levels are new, some are flipped or copied almost verbatim, water levels seem original. 
-
-* https://www.puzzlescript.net/play.html?p=219a7db6511dad557b84 Mirror Isles by Alan Hazelden
-* https://www.puzzlescript.net/play.html?p=d6fd6fcf84de185e2584 Skipping Stones to Lonely Homes by Alan Hazelden
-* https://www.puzzlescript.net/play.html?p=6860122 Heroes of Sokoban by Jonah Ostroff
-* https://www.puzzlescript.net/play.html?p=6891949 Heroes of Sokoban 2: Monsters by Jonah Ostroff
-* https://www.puzzlescript.net/play.html?p=7072276 Heroes of Sokoban 3: Bard and Druid by Jonah Ostroff
-* https://silverspaceship.com/promesst/ Promesst by Sean Barrett ("inspired by Corrypt and Game Title")
-* https://silverspaceship.com/promesst2/ Promesst 2 by Sean Barrett
-
-"Corrypt" and "Game Title" by Michael Brough ("promesst" is an anagram of "smestorp"): https://www.smestorp.com
-
-For the Puzzlescript games, you may click the "hack" link to open Puzzlescript editor. Promesst is not made in Puzzlescript, but there is an open-source remake by @szymor: https://github.com/szymor/promesst
-
-Also see post by draknek here: https://bsky.app/profile/draknek.bsky.social/post/3m7qybidq7k2s
-
 ## Solutions
 
 All levels (except promesst) have text solutions recorded in RLE format (see [data/solutions.txt](https://github.com/joric/ootss/tree/main/data/solutions.txt)). There are two solution players:
@@ -168,6 +136,38 @@ There are a lot of PuzzleScript forks besides the original:
 * [PuzzleScriptNext](https://puzzlescriptnext.polyomino.com/) ([GitHub](https://github.com/david-pfx/PuzzleScriptNext)) ([Editor](https://puzzlescriptnext.polyomino.com/editor.html)) - Supports `load_images` so you can use a spritesheet in png format.
 * [PuzzleScriptNext fork by xxuurruuii](https://xxuurruuii.github.io/PuzzleScriptNext/src/index.html) ([GitHub](https://github.com/xxuurruuii/PuzzleScriptNext)) ([Editor](https://xxuurruuii.github.io/PuzzleScriptNext/src/editor.html)) adds features like 3d and [more action keys](https://xxuurruuii.github.io/PuzzleScriptNext/src/Documentation/more_action_keys.html) (only exist in this fork).
 * [Super-Puzzlescript](https://super-puzzlescript.github.io/) ([GitHub](https://github.com/super-puzzlescript)) - Vanilla PuzzleScript as an UMD module, used that in my solution player.
+
+## Prototypes
+
+From: https://x.com/banteg/status/2067583047491289256
+
+_The four main **Order of the Sinking Star** sections/sub-games map pretty directly to earlier free puzzle games - more than "inspired by," really: they were licensed/expanded and then smashed together._
+
+| Sinking Star section | Original inspiration / starting point | Designer | Core idea |
+|----------------------|----------------------------------------|----------|-----------|
+| **North: The Hearty Heroes of Hauling** | **Heroes of Sokoban I–III** | Jonah Ostroff | Sokoban, but with RPG-party classes: warrior pushes, thief pulls, wizard swaps, etc. |
+| **East: The Mirror Isles** | **Mirror Isles** | Alan Hazelden / Draknek | Move mirrors, swap with reflections, eventually duplicate yourself. |
+| **South: Skipping Stones to Lonely Homes** | **Skipping Stones to Lonely Homes** | Alan Hazelden / Draknek | Stones skip across water; lily pads/rivers create chain-reaction routing puzzles. |
+| **West: The Promise** | **Promesst / Promesst series** | Sean Barrett | Gems and colored beams grant abilities like smashing boulders, phasing through walls, opening barriers. |
+
+
+Also see: https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1pnfkl3/who_we_know_has_helped_design_ootss/
+
+Rules are about the same, many levels are new, some are flipped or copied almost verbatim, water levels seem original. 
+
+* https://www.puzzlescript.net/play.html?p=219a7db6511dad557b84 Mirror Isles by Alan Hazelden
+* https://www.puzzlescript.net/play.html?p=d6fd6fcf84de185e2584 Skipping Stones to Lonely Homes by Alan Hazelden
+* https://www.puzzlescript.net/play.html?p=6860122 Heroes of Sokoban by Jonah Ostroff
+* https://www.puzzlescript.net/play.html?p=6891949 Heroes of Sokoban 2: Monsters by Jonah Ostroff
+* https://www.puzzlescript.net/play.html?p=7072276 Heroes of Sokoban 3: Bard and Druid by Jonah Ostroff
+* https://silverspaceship.com/promesst/ Promesst by Sean Barrett ("inspired by Corrypt and Game Title")
+* https://silverspaceship.com/promesst2/ Promesst 2 by Sean Barrett
+
+"Corrypt" and "Game Title" by Michael Brough ("promesst" is an anagram of "smestorp"): https://www.smestorp.com
+
+For the Puzzlescript games, you may click the "hack" link to open Puzzlescript editor. Promesst is not made in Puzzlescript, but there is an open-source remake by @szymor: https://github.com/szymor/promesst
+
+Also see post by draknek here: https://bsky.app/profile/draknek.bsky.social/post/3m7qybidq7k2s
 
 ## Solvers
 
