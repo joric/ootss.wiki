@@ -118,25 +118,6 @@ All levels (except promesst) have text solutions recorded in RLE format (see [da
 
 </details>
 
-## PuzzleScript
-
-* [x] Most PuzzleScript engines only support one "fire" button (X, C, and Space all do the same thing) and no other keybindings at all. Picking action from context breaks existing solutions. I was going to use action modifiers - fire, left/right to select, fire to confirm, and emulate X/C in the solution player (example: [test.pz](https://gist.github.com/joric/016815118e1c8b91cd5dfaf3bc20dade)), but maybe I'll go with @xxuurruuii's fork.
-It's pretty easy, you bound object creation like `actionkey c CharacterSwap` and then do `[ CharacterSwap MirrorGuy ] [ SMirrorGuy] -> [ SMirrorGuy] [ MirrorGuy ]`. For that I would have to make an UMD module of the fork (see [#16](https://github.com/super-puzzlescript/puzzlescript/issues/16)). **Upd.** it's actually easier to use standard play.html API (like `state` and `loadLevel()`), working on it. Experimental (working) version: https://joric.github.io/ootss/play-next.html
-* [x] Some levels calculate the length of secondary reflection wrong. Commit [133469cd](https://github.com/joric/ootss/commit/133469cd7bbec06065dc3c04fb595841691da5c9) and a few following commits supposed to fix this but there was an issue with reflective crates so I had too roll it back. Finally fixed in [0e19f375](https://github.com/joric/ootss/commit/0e19f375dc7be005c362adbb3c5c3fc1c4de8b58).
-* [x] Levels with Bard and crates in water (currently solved). Nothing fancy, just a lot of new rules.
-* [x] Inverted doors. Currently solved with a few extra states and an initialization code.
-* [x] Sublevel or "basement" doors. Vanilla puzzlescript doesn't support level layers, so that would exhaust the entire symbol budget. Solved with a "seed" object that "digs" holes in a cross shape. The level geometry allows this so far.
-* [x] Some levels allowed dragons to make a move on character switch, failing the solution, it was fixed also.
-
-There are a lot of PuzzleScript forks besides the original:
-
-* [PuzzleScript](https://www.puzzlescript.net/) ([GitHub](https://github.com/increpare/puzzlescript)) ([Editor](https://www.puzzlescript.net/editor.html)) - base version by Increpare (an author of Stephen's Sausage Roll).
-* [Pattern:Script](https://github.com/ClementSparrow/Pattern-Script/wiki) ([GitHub](https://github.com/ClementSparrow/Pattern-Script/)) ([Editor](https://clementsparrow.github.io/Pattern-Script/src/editor.html)) - Open Source HTML5 Game Engine based on PuzzleScript
-* [PuzzleScriptPlus](https://auroriax.github.io/PuzzleScript/) ([GitHub](https://github.com/Auroriax/PuzzleScriptPlus)) ([Editor](https://auroriax.github.io/PuzzleScript/editor.html)) - Supports `level_select` so you can implement level menu or [a hub](https://gist.github.com/joric/d29cdce052bf2dfa41b4ed4a6d84ecac).
-* [PuzzleScriptNext](https://puzzlescriptnext.polyomino.com/) ([GitHub](https://github.com/david-pfx/PuzzleScriptNext)) ([Editor](https://puzzlescriptnext.polyomino.com/editor.html)) - Supports `load_images` so you can use a spritesheet in png format.
-* [PuzzleScriptNext fork by xxuurruuii](https://xxuurruuii.github.io/PuzzleScriptNext/src/index.html) ([GitHub](https://github.com/xxuurruuii/PuzzleScriptNext)) ([Editor](https://xxuurruuii.github.io/PuzzleScriptNext/src/editor.html)) adds features like 3d and [more action keys](https://xxuurruuii.github.io/PuzzleScriptNext/src/Documentation/more_action_keys.html) (only exist in this fork).
-* [Super-Puzzlescript](https://super-puzzlescript.github.io/) ([GitHub](https://github.com/super-puzzlescript)) - Vanilla PuzzleScript as an UMD module, used that in my solution player.
-
 ## Prototypes
 
 From: https://x.com/banteg/status/2067583047491289256
@@ -168,6 +149,27 @@ Rules are about the same, many levels are new, some are flipped or copied almost
 For the Puzzlescript games, you may click the "hack" link to open Puzzlescript editor. Promesst is not made in Puzzlescript, but there is an open-source remake by @szymor: https://github.com/szymor/promesst
 
 Also see post by draknek here: https://bsky.app/profile/draknek.bsky.social/post/3m7qybidq7k2s
+
+## PuzzleScript
+
+The puzzlescript port uses a new set of rules to match the solutions and xxuurruuii's fork for 3d and keybinding.
+
+* [x] Most PuzzleScript engines only support one "fire" button (X, C, and Space all do the same thing) and no other keybindings at all. Picking action from context breaks existing solutions. I was going to use action modifiers - fire, left/right to select, fire to confirm, and emulate X/C in the solution player (example: [test.pz](https://gist.github.com/joric/016815118e1c8b91cd5dfaf3bc20dade)), but maybe I'll go with @xxuurruuii's fork.
+It's pretty easy, you bound object creation like `actionkey c CharacterSwap` and then do `[ CharacterSwap MirrorGuy ] [ SMirrorGuy] -> [ SMirrorGuy] [ MirrorGuy ]`. For that I would have to make an UMD module of the fork (see [#16](https://github.com/super-puzzlescript/puzzlescript/issues/16)). **Upd.** it's actually easier to use standard play.html API (like `state` and `loadLevel()`), working on it. Experimental (working) version: https://joric.github.io/ootss/play-next.html
+* [x] Some levels calculate the length of secondary reflection wrong. Commit [133469cd](https://github.com/joric/ootss/commit/133469cd7bbec06065dc3c04fb595841691da5c9) and a few following commits supposed to fix this but there was an issue with reflective crates so I had too roll it back. Finally fixed in [0e19f375](https://github.com/joric/ootss/commit/0e19f375dc7be005c362adbb3c5c3fc1c4de8b58).
+* [x] Levels with Bard and crates in water (currently solved). Nothing fancy, just a lot of new rules.
+* [x] Inverted doors. Currently solved with a few extra states and an initialization code.
+* [x] Sublevel or "basement" doors. Vanilla puzzlescript doesn't support level layers, so that would exhaust the entire symbol budget. Solved with a "seed" object that "digs" holes in a cross shape. The level geometry allows this so far.
+* [x] Some levels allowed dragons to make a move on character switch, failing the solution, it was fixed also.
+
+There are a lot of PuzzleScript forks besides the original:
+
+* [PuzzleScript](https://www.puzzlescript.net/) ([GitHub](https://github.com/increpare/puzzlescript)) ([Editor](https://www.puzzlescript.net/editor.html)) - base version by Increpare (an author of Stephen's Sausage Roll).
+* [Pattern:Script](https://github.com/ClementSparrow/Pattern-Script/wiki) ([GitHub](https://github.com/ClementSparrow/Pattern-Script/)) ([Editor](https://clementsparrow.github.io/Pattern-Script/src/editor.html)) - Open Source HTML5 Game Engine based on PuzzleScript
+* [PuzzleScriptPlus](https://auroriax.github.io/PuzzleScript/) ([GitHub](https://github.com/Auroriax/PuzzleScriptPlus)) ([Editor](https://auroriax.github.io/PuzzleScript/editor.html)) - Supports `level_select` so you can implement level menu or [a hub](https://gist.github.com/joric/d29cdce052bf2dfa41b4ed4a6d84ecac).
+* [PuzzleScriptNext](https://puzzlescriptnext.polyomino.com/) ([GitHub](https://github.com/david-pfx/PuzzleScriptNext)) ([Editor](https://puzzlescriptnext.polyomino.com/editor.html)) - Supports `load_images` so you can use a spritesheet in png format.
+* [PuzzleScriptNext fork by xxuurruuii](https://xxuurruuii.github.io/PuzzleScriptNext/src/index.html) ([GitHub](https://github.com/xxuurruuii/PuzzleScriptNext)) ([Editor](https://xxuurruuii.github.io/PuzzleScriptNext/src/editor.html)) adds features like 3d and [more action keys](https://xxuurruuii.github.io/PuzzleScriptNext/src/Documentation/more_action_keys.html) (only exist in this fork).
+* [Super-Puzzlescript](https://super-puzzlescript.github.io/) ([GitHub](https://github.com/super-puzzlescript)) - Vanilla PuzzleScript as an UMD module, used that in my solution player.
 
 ## Solvers
 
