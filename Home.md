@@ -162,7 +162,7 @@ There are a lot of PuzzleScript forks besides the original:
 * [Super-Puzzlescript](https://super-puzzlescript.github.io/) ([GitHub](https://github.com/super-puzzlescript)) - Vanilla PuzzleScript as an UMD module, used that in my first solution player.
 
 
-This PuzzleScript port uses an updated set of rules to match the solutions and xxuurruuii's fork for 3d and keybinding.
+This PuzzleScript port uses all new levels, updated rules to match the solutions and xxuurruuii's fork for 3d and keybinding.
 
 * [x] Most PuzzleScript engines only support one "fire" button (X, C, and Space all do the same thing) and no other keybindings at all. Picking action from context breaks existing solutions. I was going to use action modifiers - fire, left/right to select, fire to confirm, and emulate X/C in the solution player (example: [test.pz](https://gist.github.com/joric/016815118e1c8b91cd5dfaf3bc20dade)). You could also use @xxuurruuii's fork.
 It's pretty easy, you bound object creation like `actionkey c CharacterSwap` and then do `[ CharacterSwap MirrorGuy ] [ SMirrorGuy] -> [ SMirrorGuy] [ MirrorGuy ]`. For that you would need an UMD version of the PuzzleScript (see [#16](https://github.com/super-puzzlescript/puzzlescript/issues/16)). **Upd.** it's actually easier to use global API from `play.html`. Working version: https://joric.github.io/ootss/play-next.html
