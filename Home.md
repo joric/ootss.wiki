@@ -44,6 +44,14 @@ On the 1920x1080 overhead screenshot the grid size is precisely 10 pixels with m
 
 Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki/#regions) (raster map traced with `rasterio` and cleaned up with `mapshaper`). Regions appear to be slightly off in the demo, e.g. `heroes2_10` level does not belong to any region boundaries.
 
+### Grid
+
+Added grid and new overworld overlay image in 3840x2160 from the new trailer to the map. Seems kind of aligned to fog of war (especially on the demo overworld map).
+
+* Trailer with more region names: https://youtu.be/4m8R1BjjioU
+
+I couldn't really find a good fit for the grid. Even the fog of war seems a bit off, and the cell size is weird (my version is 19x13 units), so I am pretty sceptical about this. Many regions on the map simply don't fit this grid. People already tried to align the game map to the grid, the grid size was different and it didn't fit too https://redd.it/1ualmcn
+
 ## Secrets
 
 
