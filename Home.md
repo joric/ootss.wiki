@@ -46,7 +46,7 @@ Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki
 
 ### Grid
 
-Added grid and new overworld overlay image in 3840x2160 from the [YouTube trailer](https://youtu.be/4m8R1BjjioU) to the map. Seems kind of aligned to fog of war (especially on the demo overworld map). I couldn't really find a good fit for the grid. Even the fog of war seems a bit off, and the cell size is weird (my version is 19x13 units), so I am pretty sceptical about this. Many regions on the map simply don't fit this grid. People already tried to align the game map to the grid, the grid size varies but doesn't fit https://redd.it/1ualmcn
+Added grid and new overworld overlay image in 3840x2160 from the [YouTube trailer](https://youtu.be/4m8R1BjjioU) to the map. Seems kind of aligned to fog of war (especially on the demo overworld map). I couldn't really find a good fit for the grid. Fog of war seems a bit off, and the cell size is weird (my version is 19x13 units), so I am pretty sceptical about this. Many regions on the map simply don't fit this grid. People already tried to align the game map to the grid, the grid size varies but still doesn't fit: https://redd.it/1ualmcn
 
 ## Secrets
 
