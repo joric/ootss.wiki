@@ -42,7 +42,7 @@ On the 1920x1080 overhead screenshot the grid size is precisely 10 pixels with m
 
 ### Regions
 
-Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki/#regions) (raster map traced with `rasterio` and cleaned up with `mapshaper`). Regions appear to be slightly off in the demo, e.g. `heroes2_10` level does not belong to any region boundaries. These are real in-game regions that you can track by observing how region labels appear and disappear as you walk.
+Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki/#regions) (raster map traced with `rasterio` and cleaned up with `mapshaper`). Regions appear to be slightly off in the demo, e.g. `heroes2_10` entry point does not belong to any region at all. These are real in-game regions that you can track by observing how region labels appear and disappear as you walk.
 
 ### Grid
 
