@@ -4,7 +4,7 @@ Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/),
 
 The map was updated to Order of the Sinking Star Demo Phase 2, with 105 levels (Phase 1 had 75 levels), 2026-06-19.
 
-* Web: https://joric.github.io/ootss/
+* Interactive Map: https://joric.github.io/ootss/
 * Source Code: https://github.com/joric/ootss
 * Solution Player: https://joric.github.io/ootss/play-next.html (runs [[PuzzleScript|https://github.com/joric/ootss/wiki#puzzlescript]] fork by @xxuurruuii, RMB to rotate)
 * PuzzleScript Source: https://github.com/joric/ootss/blob/main/scripts/ootss-next.pz
