@@ -196,7 +196,7 @@ Sokoban solvers are all about heuristics, fixed rules and meta-moves, it's hard 
 
 * [@PassionSausage](https://www.twitch.tv/passionsausage/) for finding the memory locations for the player's coordinates, and the true center or the map.
 * [@TEEHEETUMMYTUMMS](https://github.com/TEEHEETUMMYTUMMS) for a more than a half of all the solutions, it's a huge amount of work, thank you, man!
-* [@Silverbee-byte](https://github.com/Silverbee-byte), an ultimate speedrunner, for optimizing a bunch of solutions, for bonus maps and for general help.
+* [@Silverbee-byte](https://github.com/Silverbee-byte) for optimizing a bunch of solutions, for bonus maps, and for general help.
 
 ## References
 
