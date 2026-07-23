@@ -6,8 +6,8 @@ The map was updated to Order of the Sinking Star Demo Phase 2, with 105 levels (
 
 * Interactive Map: https://joric.github.io/ootss/
 * Source Code: https://github.com/joric/ootss
-* Solution Player: https://joric.github.io/ootss/play-next.html (runs [[PuzzleScript|https://github.com/joric/ootss/wiki#puzzlescript]] fork by @xxuurruuii, RMB to rotate)
-* PuzzleScript Source: https://github.com/joric/ootss/blob/main/scripts/ootss-next.pz
+* Solution Player: https://joric.github.io/ootss/play.html (runs [[PuzzleScript|https://github.com/joric/ootss/wiki#puzzlescript]] fork by @xxuurruuii, RMB to rotate)
+* PuzzleScript Source: https://github.com/joric/ootss/blob/main/scripts/ootss.pz
 
 ## Video
 
@@ -112,7 +112,7 @@ Some levels (e.g. `heroes1_19_jail`) change the character swap order on `C`, Thi
 
 All levels (except promesst) have text solutions recorded in RLE format (see [data/solutions.txt](https://github.com/joric/ootss/tree/main/data/solutions.txt)). There are two solution players:
 
-* Puzzlescript OotSS port, that plays level solutions in a browser: https://joric.github.io/ootss/play-next.html
+* Puzzlescript OotSS port, that plays level solutions in a browser: https://joric.github.io/ootss/play.html
 * AutoHotkey [player.ahk](https://github.com/joric/ootss/blob/main/scripts/player.ahk) (loads from `../data/solutions.txt`). Alt+E to play, Ctrl+E to record, Alt+[] to step, ESC to stop.
 
 <details>
@@ -168,7 +168,7 @@ There are a lot of PuzzleScript forks besides the original:
 This PuzzleScript port has all levels from the demo, except "The Promise" which was written in C++. Some demo levels are taken from the prototypes and mirrored or flipped, but most are completely new. It features an updated rule set to match the solutions and uses xxuurruuii's fork for 3D and keybinding support.
 
 * [x] Most PuzzleScript engines only support one "fire" button (X, C, and Space all do the same thing) and no other keybindings at all. Picking action from context breaks existing solutions. I was going to use action modifiers - fire, left/right to select, fire to confirm, and emulate X/C in the solution player (example: [test.pz](https://gist.github.com/joric/016815118e1c8b91cd5dfaf3bc20dade)). You could also use @xxuurruuii's fork.
-It's pretty easy, you bound object creation like `actionkey c CharacterSwap` and then do `[ CharacterSwap MirrorGuy ] [ SMirrorGuy] -> [ SMirrorGuy] [ MirrorGuy ]`. You would need an UMD wrapper for the player (see [#16](https://github.com/super-puzzlescript/puzzlescript/issues/16)). **Upd.** it's actually easier to use global API from `play.html`. Working version: https://joric.github.io/ootss/play-next.html
+It's pretty easy, you bound object creation like `actionkey c CharacterSwap` and then do `[ CharacterSwap MirrorGuy ] [ SMirrorGuy] -> [ SMirrorGuy] [ MirrorGuy ]`. You would need an UMD wrapper for the player (see [#16](https://github.com/super-puzzlescript/puzzlescript/issues/16)). **Upd.** it's actually easier to use global API from `play.html`. Working version: https://joric.github.io/ootss/play.html
 * [x] Some levels calculate the length of secondary reflection wrong. Commit [133469cd](https://github.com/joric/ootss/commit/133469cd7bbec06065dc3c04fb595841691da5c9) and a few following commits supposed to fix this but there was an issue with reflective crates so I had too roll it back. Finally fixed in [0e19f375](https://github.com/joric/ootss/commit/0e19f375dc7be005c362adbb3c5c3fc1c4de8b58).
 * [x] Levels with Bard and crates in water introduce a new mechanics. Nothing fancy, just a lot of new rules.
 * [x] Inverted doors. Currently solved with a few extra states and an initialization code.
