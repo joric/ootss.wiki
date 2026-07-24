@@ -6,7 +6,7 @@ The map was updated to Order of the Sinking Star Demo Phase 2, with 105 levels (
 
 * Interactive Map: https://joric.github.io/ootss/
 * Source Code: https://github.com/joric/ootss
-* Solution Player: https://joric.github.io/ootss/play.html (RMB to rotate)
+* Solution Player: https://joric.github.io/ootss/play.html
 * PuzzleScript Source: https://github.com/joric/ootss/blob/main/scripts/ootss.pz
 
 ## Video
@@ -165,7 +165,7 @@ There are a lot of PuzzleScript forks besides the original:
 * [Super-Puzzlescript](https://super-puzzlescript.github.io/) ([GitHub](https://github.com/super-puzzlescript)) - Vanilla PuzzleScript wrapped in UMD module, used that in my first solution player.
 * [PuzzleScriptNext fork by xxuurruuii](https://xxuurruuii.github.io/PuzzleScriptNext/src/index.html) ([GitHub](https://github.com/xxuurruuii/PuzzleScriptNext)) ([Editor](https://xxuurruuii.github.io/PuzzleScriptNext/src/editor.html)) adds features like 3d and [more action keys](https://xxuurruuii.github.io/PuzzleScriptNext/src/Documentation/more_action_keys.html) (only exist in this fork).
 
-This PuzzleScript port has all levels from the demo, except "The Promise" which was written in C++. Some demo levels are taken from the prototypes and mirrored or flipped, but most are completely new. It features an updated rule set to match the solutions and uses xxuurruuii's fork for 3D and keybinding support.
+This PuzzleScript port has all levels from the demo, except "The Promise" which was written in C++. Some demo levels are taken from the prototypes and mirrored or flipped, but most are completely new. It features an updated rule set to match the solutions and uses xxuurruuii's fork for keybinding and 3D support (use RMB to rotate).
 
 * [x] Most PuzzleScript engines only support one "fire" button (X, C, and Space all do the same thing) and no other keybindings at all. Picking action from context breaks existing solutions. I was going to use action modifiers - fire, left/right to select, fire to confirm, and emulate X/C in the solution player (example: [test.pz](https://gist.github.com/joric/016815118e1c8b91cd5dfaf3bc20dade)). You could also use @xxuurruuii's fork.
 It's pretty easy, you bound object creation like `actionkey c CharacterSwap` and then do `[ CharacterSwap MirrorGuy ] [ SMirrorGuy] -> [ SMirrorGuy] [ MirrorGuy ]`. You would need an UMD wrapper for the player (see [#16](https://github.com/super-puzzlescript/puzzlescript/issues/16)). **Upd.** it's actually easier to use global API from `play.html`. Working version: https://joric.github.io/ootss/play.html
