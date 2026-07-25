@@ -62,11 +62,9 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 
 
 <details>
-<summary>The cage in the center of the map is at 80,69 and Y grows up (you can find player's coordinates in memory).</summary>
+<summary>The cage in the center of the map is at 80,69 and Y grows up (CheatEngine file: [sinking_star.CT](https://github.com/joric/ootss/blob/main/scripts/sinking_star.CT))</summary>
 
 ![](https://github.com/user-attachments/assets/e8f9fd34-e67a-418d-8530-88c1f87dbd87)
-
-* [sinking_star.CT](https://github.com/joric/ootss/blob/main/scripts/sinking_star.CT)
 
 </details>
 
