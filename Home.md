@@ -7,7 +7,7 @@ The map was updated to Order of the Sinking Star Demo Phase 2, with 105 levels (
 * Interactive Map: https://joric.github.io/ootss/
 * Source Code: https://github.com/joric/ootss
 * Solution Player: https://joric.github.io/ootss/play.html
-* Reddit: https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1uaotqz/order_of_the_sinking_star_interactive_map_with/
+* Reddit: https://redd.it/1uaotqz
 
 ## Video
 
