@@ -113,7 +113,7 @@ Some levels (e.g. `heroes1_19_jail`) change the character swap order on `C`, Thi
 All levels (except promesst) have text solutions recorded in RLE format (see [data/solutions.txt](https://github.com/joric/ootss/tree/main/data/solutions.txt)). There are two solution players:
 
 * AutoHotkey [player.ahk](https://github.com/joric/ootss/blob/main/scripts/player.ahk) (loads from `../data/solutions.txt`). Alt+E to play, Ctrl+E to record, Alt+[] to step, ESC to stop.
-* Puzzlescript OotSS port, that plays level solutions in a browser (it's actually pretty cool): https://joric.github.io/ootss/play.html
+* Puzzlescript OotSS port, that plays level solutions in a browser (it's pretty cool): https://joric.github.io/ootss/play.html
 
 <details>
 <summary>AutoHotkey solution player sends keystrokes with 150 ms interval by default, so record carefully, use single keypresses.</summary>
