@@ -172,7 +172,7 @@ It's pretty easy, you bound object creation like `actionkey c CharacterSwap` and
 * [x] Some levels calculate the length of secondary reflection wrong. Commit [133469cd](https://github.com/joric/ootss/commit/133469cd7bbec06065dc3c04fb595841691da5c9) and a few following commits supposed to fix this but there was an issue with reflective crates so I had too roll it back. Finally fixed in [0e19f375](https://github.com/joric/ootss/commit/0e19f375dc7be005c362adbb3c5c3fc1c4de8b58).
 * [x] Levels with Bard and crates in water introduce a new mechanics. Nothing fancy, just a lot of new rules.
 * [x] Inverted doors. Currently solved with a few extra states and an initialization code.
-* [x] Sublevel or "basement" doors. Vanilla puzzlescript doesn't support level layers, so that would exhaust the entire symbol budget. Solved with a "seed" object that "digs" holes in a cross shape. The level geometry allows this so far.
+* [x] Sublevel or "basement" doors. Vanilla PuzzleScript allows one entity per cell, so that would exhaust the entire symbol budget. Solved with a "seed" object that "digs" holes in a cross shape. The level geometry allows this so far.
 * [x] Some levels allowed dragons to make a move on character switch, failing the solution, it was fixed also.
 
 ## Solvers
