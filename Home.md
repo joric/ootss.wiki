@@ -211,3 +211,4 @@ Sokoban solvers are all about heuristics, fixed rules and meta-moves, it's hard 
 * https://youtu.be/oY_Oc9b9R4o Sped-up run of prologue+Promise in 1:11
 * https://www.youtube.com/@Silvergrooves42 speedruns by Silver Grooves
 * https://www.youtube.com/@jasonmiller7474 speedruns by Jason Miller
+* https://youtu.be/b5QdpY1YZho Gamirror China, July 30, 2026, Full Video of Speech/Q&A
