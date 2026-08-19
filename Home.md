@@ -1,7 +1,7 @@
 Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/), [Stalker 2](https://github.com/joric/stalker/wiki/), [Supraworld](https://github.com/joric/supraworld/wiki/), [SupraTools](https://github.com/joric/SupraTools/wiki), [Subnautica](https://github.com/joric/subnautica/wiki/), and [Sokoban](https://github.com/joric/sokoban/wiki/) wikis.
 
 * The demo is live till July 31 2026 (maybe longer), see https://x.com/SinkingStarGame/status/2070177662367318263
-* Release date (October 8, 2026) trailer (about 230 puzzles flashed total): https://youtu.be/TJs_fhdMN94
+* Release date (October 8, 2026) trailer (about 230 puzzles flashed total in the trailer): https://youtu.be/TJs_fhdMN94
 
 The map was updated to Order of the Sinking Star Demo Phase 2, with 105 levels (Phase 1 had 75 levels), 2026-06-19.
 
