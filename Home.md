@@ -124,7 +124,7 @@ All levels (except promesst) have text solutions recorded in RLE format (see [da
 
 * AutoHotkey [player.ahk](https://github.com/joric/ootss/blob/main/scripts/player.ahk) (loads from `../data/solutions.txt`). Alt+E to play, Ctrl+E to record, Alt+[] to step, ESC to stop.
 * Puzzlescript OotSS port, that runs level solutions in a browser (allows to play too): https://joric.github.io/ootss/play.html
-* ootss-cmd by @qiekn, https://github.com/qiekn/ootss-cmd - a new one, provides better UI, recommended!
+* ootss-cmd by @qiekn, https://github.com/qiekn/ootss-cmd - a new one, provides better solution UI, recommended!
 
 <details>
 <summary>AutoHotkey solution player sends keystrokes with 150 ms interval by default, so record carefully, use single keypresses.</summary>
