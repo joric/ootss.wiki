@@ -39,7 +39,7 @@ Launch game, launch [Sysinternals Process Monitor](https://learn.microsoft.com/e
 
 The release version doesn't read from `levels` anymore but you can filter on `.history`.
 
-* 10 Oct. 2026: I started adding release levels to heroes3 area, see `compactor_v2`, etc. Level screenshots are webp with quality 70, saved with `vips webpsave <src.png> <dest.webp> --Q 70 --vips-progress`.
+* 10 Oct. 2026: I started adding release levels to heroes3 area, see `compactor_v2`, etc. Level screenshots are webp with quality 70, saved with `vips webpsave <src.png> <dest.webp> --Q 70 --vips-progress`. Sliced tileset is from [#9](https://github.com/joric/ootss/pull/9).
 
 ### Map Capture
 
