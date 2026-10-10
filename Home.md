@@ -39,6 +39,8 @@ Launch game, launch [Sysinternals Process Monitor](https://learn.microsoft.com/e
 
 The release version doesn't read from `levels` anymore but you can filter on `.history`.
 
+* 10 Oct. 2026: I started adding levels to heroes3 area, see `compactor_v2`, etc.
+
 ### Map Capture
 
 On the 1920x1080 overhead screenshot the grid size is precisely 10 pixels with map center at 860,740 but the resolution is low. Download [Universal Virtual Display Driver](https://github.com/timminator/Virtual-Display-Driver/releases). Unpack to `C:\IddSampleDriver`. Edit `option.txt`, add `16384, 9216, 30`. Do not install .inf from explorer, use Device Manager - Action - Add legacy hardware - Display Drivers - Have disk. Set virtual display resolution to 16384x9216, run the game, open map, press Win+Shift+Right to move the game to Virtual Display, press PrnScr, paste image into editor. I tried to capture at 8192x8192 but apparently the game doesn't like square geometry (cuts the map). Meshes are broken, because the map draws in lowest LOD. Local maps (Q) can't be used because of perspective projection.
