@@ -39,7 +39,7 @@ Launch game, launch [Sysinternals Process Monitor](https://learn.microsoft.com/e
 
 The release version doesn't read from `levels` anymore but you can filter on `.history`.
 
-* 10 Oct. 2026: I started adding levels to heroes3 area, see `compactor_v2`, etc.
+* 10 Oct. 2026: I started adding release levels to heroes3 area, see `compactor_v2`, etc.
 
 ### Map Capture
 
