@@ -44,7 +44,7 @@ The release version doesn't read from `levels` anymore but you can filter on `.h
 * 10 Oct. 2026: I started adding release levels to heroes3 area, see `compactor_v2`, etc. Level screenshots are webp with quality 70, saved with `vips webpsave <src.png> <dest.webp> --Q 70 --vips-progress`. Sliced tileset is from [#9](https://github.com/joric/ootss/pull/9).
 
 
-**Upd.** you can load level by name with https://github.com/qiekn/ootss-cmd, study the tool, it's fantastic. Put my [markers.json](https://raw.githubusercontent.com/joric/ootss/refs/heads/main/data/markers.json) geojson to `data/marker.json` ("marker.json", singular, not a typo, v0.3 specific), and use `switch` command, e.g. `switch heroes1_1` and it opens the level.
+**Upd.** you can load level by name with https://github.com/qiekn/ootss-cmd, study the tool, it's fantastic. Put my [markers.json](https://raw.githubusercontent.com/joric/ootss/refs/heads/main/data/markers.json) geojson to `data/marker.json` ("marker.json", singular, not a typo, v0.3 specific), and use `switch` command, e.g. `switch heroes1_1` and it opens the level. You can also quickly peek up level name with `show level` command and use `show position` command to get coordinates.
 
 ### Map Capture
 
