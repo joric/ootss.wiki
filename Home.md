@@ -5,7 +5,11 @@ Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/),
 * The demo is live till July 31 2026 (maybe longer), see https://x.com/SinkingStarGame/status/2070177662367318263
 * Release date (October 8, 2026) announcement (about 230 puzzles flashed in the trailer): https://youtu.be/TJs_fhdMN94
 
-The map was updated to Order of the Sinking Star Demo Phase 2, with 105 levels (Phase 1 had 75 levels), 2026-06-19.
+<details>
+<summary>The map was updated to Order of the Sinking Star release, 2026-10-08 (click to expand)</summary>
+* 2026-10-08 Updated to release version
+* 2026-06-19 The map was updated to Order of the Sinking Star Demo Phase 2, with 105 levels (Phase 1 had 75 levels)
+</details>
 
 * Interactive Map: https://joric.github.io/ootss/
 * GitHub Project: https://github.com/joric/ootss
