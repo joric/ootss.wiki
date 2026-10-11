@@ -12,8 +12,8 @@ Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/),
 <br>
 
 * 2026-10-08 Updated to release version
-* 2026-06-19 Updated to Demo Phase 2, with 105 levels (Phase 1 had 75 levels)
-
+* 2026-06-20 Updated to Demo Phase 2, with 105 levels (Phase 1 had 75 levels)
+* 2026-06-15 Initial version, Demo Phase 1
 
 Track updates here: https://steamdb.info/app/499170/patchnotes/
 
