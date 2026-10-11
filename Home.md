@@ -8,7 +8,7 @@ Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/),
 * PuzzleScript Source: https://github.com/joric/ootss/blob/main/scripts/ootss.pz
 
 <details>
-<summary>The map was updated to Order of the Sinking Star release, 10 Oct. 2026 (click to expand)</summary>
+<summary>The map was updated to Order of the Sinking Star release (click to expand)</summary>
 <br>
 
 * 2026-10-10 Updated to release version (8 Oct 2026), 920 levels
