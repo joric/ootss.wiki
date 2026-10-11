@@ -7,8 +7,11 @@ Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/),
 
 <details>
 <summary>The map was updated to Order of the Sinking Star release, 2026-10-08 (click to expand)</summary>
+<br>
+
 * 2026-10-08 Updated to release version
 * 2026-06-19 The map was updated to Order of the Sinking Star Demo Phase 2, with 105 levels (Phase 1 had 75 levels)
+
 </details>
 
 * Interactive Map: https://joric.github.io/ootss/
