@@ -52,7 +52,7 @@ The release version doesn't read from `levels` anymore but you can filter on `.h
 
 **Upd.** you can load level by name with https://github.com/qiekn/ootss-cmd, study the tool, it's fantastic. Put my [markers.json](https://raw.githubusercontent.com/joric/ootss/refs/heads/main/data/markers.json) geojson to `data/marker.json` ("marker.json", singular, not a typo, v0.3 specific), and use `switch` command, e.g. `switch heroes1_1` and it opens the level. You can also quickly peek up level name with `show level` command and use `show position` command to get coordinates.
 
-* New level names by qiekn, https://github.com/qiekn/ootss-cmd/issues/1
+* New markers by qiekn, 920 markers ripped from overworld.entities, https://github.com/qiekn/ootss-cmd/issues/1
 * Python script to save markers: https://github.com/joric/ootss/blob/main/scripts/simp_tool.py
 
 ### Map Capture
