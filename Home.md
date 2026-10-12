@@ -6,6 +6,7 @@ Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/),
 * GitHub Project: https://github.com/joric/ootss
 * Solution Player: https://joric.github.io/ootss/play.html
 * PuzzleScript Source: https://github.com/joric/ootss/blob/main/scripts/ootss.pz
+* Reddit: https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1uaotqz/order_of_the_sinking_star_interactive_map_with/
 
 <details>
 <summary>The map was updated to Order of the Sinking Star release (click to expand)</summary>
