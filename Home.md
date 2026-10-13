@@ -31,7 +31,7 @@ Press Escape or click on the image in the marker popup to toggle image gallery (
 
 ## Development
 
-### Level Names
+### Levels
 
 <details>
 <summary>I used my own numbering back then and it was way off, so I thought I'd rather use map names from the game engine.</summary>
@@ -56,6 +56,8 @@ The release version doesn't read from `levels` anymore but you can filter on `.h
 * New markers by qiekn, 920 markers ripped from overworld.entities, https://github.com/qiekn/ootss-cmd/issues/1
 * My Python script to export markers, based on ootss-cmd: https://github.com/joric/ootss/blob/main/scripts/simp_tool.py
 * A better script, reads .entities (use simp_tool first): https://github.com/joric/ootss/blob/main/scripts/export_markers.py
+
+Also see [[Custom_Levels]].
 
 ### Map Capture
 
