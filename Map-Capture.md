@@ -1,4 +1,4 @@
-Translated from https://github.com/qiekn/ootss-cmd/blob/main/docs/map-capture.md (Chinese)
+Translated from Chinese: https://github.com/qiekn/ootss-cmd/blob/main/docs/map-capture.md
 
 # Top-Down Camera and Map Capture
 
