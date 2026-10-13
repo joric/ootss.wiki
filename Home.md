@@ -73,7 +73,7 @@ Added grid and new overworld overlay image in 3840x2160 from the [YouTube traile
 
 ### Save File
 
-Game save is in `C:\Users\user\Saved Games\Order of the Sinking Star\default\Status.sokoban_status`. It's a binary format, it contains all names of currently opened levels, can be used for tracking the items. Example script to read save tables:
+Game save is in `C:\Users\user\Saved Games\Order of the Sinking Star\default\Status.sokoban_status`. It's a binary format, it contains all names of currently opened levels, can be used for tracking the items. Example script to read .status tables:
 
 * https://github.com/joric/ootss/blob/main/scripts/dump_save.py
 
