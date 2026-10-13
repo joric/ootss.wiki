@@ -114,6 +114,12 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1u9vanc/069_104/
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1u8q385/what_do_numbers_069104_mean/
 
+## Save Files
+
+Game save is in `C:\Users\user\Saved Games\Order of the Sinking Star\default\Status.sokoban_status`. It's a binary format, it contains all names of currently opened levels, can be used for tracking the items. Example script to read save tables:
+
+* https://github.com/joric/ootss/blob/main/scripts/dump_save.py
+
 ## Characters
 
 It's always the same keybinds, reserved for the future when characters start to crossover.
