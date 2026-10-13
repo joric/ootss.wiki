@@ -1,4 +1,4 @@
-Taken from https://github.com/qiekn/ootss-cmd/blob/main/docs/custom_levels.md
+Translated from Chinese: https://github.com/qiekn/ootss-cmd/blob/main/docs/custom_levels.md
 
 # Custom Level Guide (Offline Package Modding)
 
