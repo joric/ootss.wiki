@@ -31,7 +31,7 @@ Press Escape or click on the image in the marker popup to toggle image gallery (
 
 ## Development
 
-### Level names
+### Levels
 
 <details>
 <summary>I used my own numbering back then and it was way off, so I thought I'd rather use map names from the game engine.</summary>
@@ -59,7 +59,7 @@ The release version doesn't read from `levels` anymore but you can filter on `.h
 
 Also see [[Custom Levels]].
 
-### Map Capture
+### Capture
 
 On the 1920x1080 overhead screenshot the grid size is precisely 10 pixels with map center at 860,740 but the resolution is low. Download [Universal Virtual Display Driver](https://github.com/timminator/Virtual-Display-Driver/releases). Unpack to `C:\IddSampleDriver`. Edit `option.txt`, add `16384, 9216, 30`. Do not install .inf from explorer, use Device Manager - Action - Add legacy hardware - Display Drivers - Have disk. Set virtual display resolution to 16384x9216, run the game, open map, press Win+Shift+Right to move the game to Virtual Display, press PrnScr, paste image into editor. I tried to capture at 8192x8192 but apparently the game doesn't like square geometry (cuts the map). Meshes are broken, because the map draws in lowest LOD. Local maps (Q) can't be used because of perspective projection.
 
@@ -75,7 +75,7 @@ Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki
 
 Added grid and new overworld overlay image in 3840x2160 from the [YouTube trailer](https://youtu.be/4m8R1BjjioU) to the map. Seems kind of aligned to fog of war (especially on the demo overworld map). I couldn't really find a good fit for the grid. Fog of war seems a bit off, and the cell size is weird (my version is 19x13 units), so I am pretty sceptical about this. Many regions on the map simply don't fit this grid. People already tried to align the game map to the grid, the grid size varies but still doesn't fit: https://redd.it/1ualmcn
 
-### Save File
+### Save
 
 Game save is in `C:\Users\user\Saved Games\Order of the Sinking Star\default\Status.sokoban_status`. It's a binary format, it contains all names of currently opened levels, can be used for tracking the items. Example script to read .status tables:
 
