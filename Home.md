@@ -70,6 +70,13 @@ Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki
 
 Added grid and new overworld overlay image in 3840x2160 from the [YouTube trailer](https://youtu.be/4m8R1BjjioU) to the map. Seems kind of aligned to fog of war (especially on the demo overworld map). I couldn't really find a good fit for the grid. Fog of war seems a bit off, and the cell size is weird (my version is 19x13 units), so I am pretty sceptical about this. Many regions on the map simply don't fit this grid. People already tried to align the game map to the grid, the grid size varies but still doesn't fit: https://redd.it/1ualmcn
 
+### Save File
+
+Game save is in `C:\Users\user\Saved Games\Order of the Sinking Star\default\Status.sokoban_status`. It's a binary format, it contains all names of currently opened levels, can be used for tracking the items. Example script to read save tables:
+
+* https://github.com/joric/ootss/blob/main/scripts/dump_save.py
+
+
 ## Secrets
 
 
@@ -113,12 +120,6 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1u9vanc/069_104/
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1u8q385/what_do_numbers_069104_mean/
-
-## Save Files
-
-Game save is in `C:\Users\user\Saved Games\Order of the Sinking Star\default\Status.sokoban_status`. It's a binary format, it contains all names of currently opened levels, can be used for tracking the items. Example script to read save tables:
-
-* https://github.com/joric/ootss/blob/main/scripts/dump_save.py
 
 ## Characters
 
