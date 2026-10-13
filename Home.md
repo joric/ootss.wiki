@@ -181,7 +181,7 @@ Also see post by draknek here: https://bsky.app/profile/draknek.bsky.social/post
 
 ## PuzzleScript
 
-There are a lot of PuzzleScript forks besides the original:
+There are a lot of PuzzleScript forks besides the original PuzzleScript by Increpare.
 
 * [PuzzleScript](https://www.puzzlescript.net/) ([GitHub](https://github.com/increpare/puzzlescript)) ([Editor](https://www.puzzlescript.net/editor.html)) - base version by Increpare (an author of Stephen's Sausage Roll).
 * [Pattern:Script](https://github.com/ClementSparrow/Pattern-Script/wiki) ([GitHub](https://github.com/ClementSparrow/Pattern-Script/)) ([Editor](https://clementsparrow.github.io/Pattern-Script/src/editor.html)) - Open Source HTML5 Game Engine based on PuzzleScript
