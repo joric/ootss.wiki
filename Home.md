@@ -237,7 +237,7 @@ Sokoban solvers are all about heuristics, fixed rules and meta-moves, it's hard 
 
 ## Community Maps
 
-* https://claude.ai/artifact/Hyhyxd6kTFfVcMt6fbuLMa very impressive AI-powered map by xPaw. Can parse saves, and show progress.
+* https://claude.ai/artifact/Hyhyxd6kTFfVcMt6fbuLMa AI-powered map by xPaw. Can parse saves, and show progress.
 
 ## References
 
