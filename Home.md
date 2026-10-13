@@ -145,6 +145,8 @@ All levels (except promesst) have text solutions recorded in RLE format (see [da
 
 </details>
 
+* Related issue https://github.com/qiekn/ootss-cmd/issues/2
+
 ## Prototypes
 
 From: https://x.com/banteg/status/2067583047491289256
