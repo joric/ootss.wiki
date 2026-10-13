@@ -235,6 +235,10 @@ Sokoban solvers are all about heuristics, fixed rules and meta-moves, it's hard 
 * [@TEEHEETUMMYTUMMS](https://github.com/TEEHEETUMMYTUMMS) for a more than a half of all the solutions, it's a huge amount of work, thank you, man!
 * [@Silverbee-byte](https://github.com/Silverbee-byte) for optimizing a bunch of solutions, for bonus maps, and for general help.
 
+## Community Maps
+
+* https://claude.ai/artifact/Hyhyxd6kTFfVcMt6fbuLMa very impressive AI-powered map by xPaw. Can parse saves, and show progress.
+
 ## References
 
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1uaotqz/order_of_the_sinking_star_interactive_map_with/
