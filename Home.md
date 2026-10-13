@@ -31,7 +31,7 @@ Press Escape or click on the image in the marker popup to toggle image gallery (
 
 ## Development
 
-### Levels
+### Level names
 
 <details>
 <summary>I used my own numbering back then and it was way off, so I thought I'd rather use map names from the game engine.</summary>
