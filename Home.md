@@ -57,7 +57,7 @@ The release version doesn't read from `levels` anymore but you can filter on `.h
 * My Python script to export markers, based on ootss-cmd: https://github.com/joric/ootss/blob/main/scripts/simp_tool.py
 * A better script, reads .entities (use simp_tool first): https://github.com/joric/ootss/blob/main/scripts/export_markers.py
 
-Also see [[Custom_Levels]].
+Also see [[Custom Levels]].
 
 ### Map Capture
 
@@ -65,7 +65,7 @@ On the 1920x1080 overhead screenshot the grid size is precisely 10 pixels with m
 
 A new tool, ootss-cmd supports map capture, that's how the release map was made. See scripts in scripts/capture. Run console command, e.g. `capture C:\Temp\plan.json` to save chunks to plan directory. Use `stitch_map.py` to combine tiles into a map (you can also feed it to `vips` for very high-resolution maps). Capture resolution depends on z and crop_world_size (tile size in game units), with z=16, world size 78, and crop_world_size 4, the output map is about 8192x8192 pixels.
 
-Also see [[Map_Capture]].
+Also see [[Map Capture]].
 
 ### Regions
 
