@@ -33,7 +33,7 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 
 ## Gallery
 
-Press Escape or click on the image in the marker popup to toggle image gallery (swiper lib). Select map image in the gallery, click on it (or press Enter) and it brings you to location. You can also reverse search image by pasting image with Ctrl+V in the map.
+Press Escape or click on the image in the marker popup to toggle image gallery (swiper lib). Select map image in the gallery, click on it (or press Enter) and it brings you to location. You can also reverse search image by pasting it with Ctrl+V in the map.
 
 ## Development
 
