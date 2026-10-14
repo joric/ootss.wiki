@@ -18,6 +18,10 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 
 </details>
 
+## Video
+
+[![](https://i3.ytimg.com/vi/JgYVn0HSFb8/hqdefault.jpg)](https://youtu.be/JgYVn0HSFb8)
+
 ## Shout Outs
 
 * [@PassionSausage](https://www.twitch.tv/passionsausage/) for finding the memory locations for the player's coordinates, and the true center or the map.
@@ -26,10 +30,6 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 * [@qiekn](https://github.com/joric/ootss/pull/9) for capturing the overworld map and a fantastic in-game console tool https://github.com/qiekn/ootss-cmd.
 * [@xPaw](https://github.com/xPaw) for helping with jai headers, and the the progress tracking tool https://github.com/xPaw/order-of-the-sinking-cost
 * [@rhenandias](https://github.com/joric/ootss/pull/10) for 900+ level images used in reverse search and developing new features (audio logs, subtitles, etc.)
-
-## Video
-
-[![](https://i3.ytimg.com/vi/JgYVn0HSFb8/hqdefault.jpg)](https://youtu.be/JgYVn0HSFb8)
 
 ## Gallery
 
