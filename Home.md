@@ -21,7 +21,7 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 ## Shout Outs
 
 * [@PassionSausage](https://www.twitch.tv/passionsausage/) for finding the memory locations for the player's coordinates, and the true center or the map.
-* [@TEEHEETUMMYTUMMS](https://github.com/joric/ootss/pull/2) for a more than a half of all the solutions, it's a huge amount of work, thank you, man!
+* [@TEEHEETUMMYTUMMS](https://github.com/joric/ootss/pull/2) for a more than a half of demo solutions, it's a huge amount of work, thank you, man!
 * [@Silverbee-byte](https://github.com/joric/ootss/pull/5) for optimizing a bunch of solutions, for bonus PuzzleScript maps, and for general help.
 * [@qiekn](https://github.com/joric/ootss/pull/9) for capturing the overworld map and a fantastic in-game console tool https://github.com/qiekn/ootss-cmd.
 * [@xPaw](https://github.com/xPaw) for helping with jai headers, and the the progress tracking tool https://github.com/xPaw/order-of-the-sinking-cost
