@@ -279,7 +279,6 @@ Sokoban solvers are all about heuristics, fixed rules and meta-moves, it's hard 
 
 ## References
 
-* https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1uaotqz/order_of_the_sinking_star_interactive_map_with/
 * https://store.steampowered.com/app/499170/Order_of_the_Sinking_Star/
 * https://steamcommunity.com/app/499170/discussions/0/569290593938787992/
 * https://github.com/qiekn/ootss Wiki-like notes of Order of the Sinking Star
