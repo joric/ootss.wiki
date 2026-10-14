@@ -61,7 +61,7 @@ Also see [[Custom Levels]], [[Save Format]], [[Progression Rules]].
 
 ### Capture
 
-A new tool, ootss-cmd supports map capture, that's how the release map was made. See scripts in scripts/capture. Run console command, e.g. `capture C:\Temp\plan.json` to save chunks to plan directory. Use `stitch_map.py` to combine tiles into a map (you can also feed it to `vips` for very high-resolution maps). Capture resolution depends on z and crop_world_size (tile size in game units), with z=16, world size 78, and crop_world_size 4, the output map is about 8192x8192 pixels.
+A new tool, ootss-cmd supports map capture, that's how the release map was made. See scripts in scripts/capture. Run console command, e.g. `capture C:\Capture\Temp\plan.json` to save chunks to plan directory. Use `stitch_map.py` to combine tiles into a map (you can also feed it to `vips` for very high-resolution maps). Capture resolution depends on z and crop_world_size (tile size in game units), with z=16, world size 78, and crop_world_size 4, the output map is about 8192x8192 pixels. The overworld bounds is about 190x156 game units.
 
 * Scripts: https://github.com/joric/ootss/tree/main/scripts/capture (need ootss-cmd)
 
