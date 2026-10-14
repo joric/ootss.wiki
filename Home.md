@@ -25,13 +25,8 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 * [@PassionSausage](https://www.twitch.tv/passionsausage/) for finding the memory locations for the player's coordinates, and the true center or the map.
 * [@TEEHEETUMMYTUMMS](https://github.com/TEEHEETUMMYTUMMS) for a more than a half of all the solutions, it's a huge amount of work, thank you, man!
 * [@Silverbee-byte](https://github.com/Silverbee-byte) for optimizing a bunch of solutions, for bonus maps, and for general help.
-* [@xPaw](https://github.com/xPaw) for helping with jai headers, and the great map https://github.com/xPaw/order-of-the-sinking-cost
-
-## Community Maps
-
-* https://github.com/xPaw/order-of-the-sinking-cost AI-powered map by xPaw. Can parse saves, and show progress.
-* https://github.com/rhenandias/ootss @rhenandias's for with new features (audio logs, subtitles, etc.)
-* https://sinkingstar.wikitactics.com a fantastic map with many solutions (solution player-compatible)
+* [@xPaw](https://github.com/xPaw) for helping with jai headers, and the progress tracker https://github.com/xPaw/order-of-the-sinking-cost
+* [@rhenandias](https://github.com/rhenandias/ootss) for providing 900+ images and investigating new features (audio logs, subtitles, etc.)
 
 ## Video
 
@@ -297,3 +292,4 @@ Sokoban solvers are all about heuristics, fixed rules and meta-moves, it's hard 
 * https://www.youtube.com/@Silvergrooves42 speedruns by Silver Grooves
 * https://www.youtube.com/@jasonmiller7474 speedruns by Jason Miller
 * https://youtu.be/b5QdpY1YZho Gamirror China, July 30, 2026, Full Video of Speech/Q&A
+* https://sinkingstar.wikitactics.com a fantastic map with many solutions (solution player-compatible)
