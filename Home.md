@@ -25,7 +25,7 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 * [@Silverbee-byte](https://github.com/Silverbee-byte) for optimizing a bunch of solutions, for bonus PuzzleScript maps, and for general help.
 * [@qiekn](https://github.com/qiekn) for capturing the overworld map and a fantastic in-game console tool https://github.com/qiekn/ootss-cmd.
 * [@xPaw](https://github.com/xPaw) for helping with jai headers, and the progress tracker map https://github.com/xPaw/order-of-the-sinking-cost
-* [@rhenandias](https://github.com/rhenandias/ootss) for providing 900+ images and investigating new features (audio logs, subtitles, etc.)
+* [@rhenandias](https://github.com/rhenandias/ootss) for providing reverse search images and showing new features (audio logs, subtitles, etc.)
 
 ## Video
 
