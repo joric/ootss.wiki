@@ -1,7 +1,5 @@
 Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/), [Stalker 2](https://github.com/joric/stalker/wiki/), [Supraworld](https://github.com/joric/supraworld/wiki/), [SupraTools](https://github.com/joric/SupraTools/wiki), [Subnautica](https://github.com/joric/subnautica/wiki/), and [Sokoban](https://github.com/joric/sokoban/wiki/) wikis.
 
-**New!** there's a new in-game console tool by qiekn, https://github.com/qiekn/ootss-cmd, ~ to open, help to list commands.
-
 * Interactive Map: https://joric.github.io/ootss/
 * GitHub Project: https://github.com/joric/ootss
 * Solution Player: https://joric.github.io/ootss/play.html
@@ -25,6 +23,7 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 * [@PassionSausage](https://www.twitch.tv/passionsausage/) for finding the memory locations for the player's coordinates, and the true center or the map.
 * [@TEEHEETUMMYTUMMS](https://github.com/TEEHEETUMMYTUMMS) for a more than a half of all the solutions, it's a huge amount of work, thank you, man!
 * [@Silverbee-byte](https://github.com/Silverbee-byte) for optimizing a bunch of solutions, for bonus PuzzleScript maps, and for general help.
+* [@qiekn](https://github.com/qiekn) for capturing the map and the in-game console tool https://github.com/qiekn/ootss-cmd (~, help to start).
 * [@xPaw](https://github.com/xPaw) for helping with jai headers, and the progress tracker map https://github.com/xPaw/order-of-the-sinking-cost
 * [@rhenandias](https://github.com/rhenandias/ootss) for providing 900+ images and investigating new features (audio logs, subtitles, etc.)
 
