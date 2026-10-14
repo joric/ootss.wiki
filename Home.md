@@ -63,7 +63,13 @@ Also see [[Custom Levels]], [[Save Format]], [[Progression Rules]].
 
 A new tool, ootss-cmd supports map capture, that's how the release map was made. See scripts in scripts/capture. Run console command, e.g. `capture start C:\Temp\Capture\plan.json` to save chunks to plan directory. Use `stitch_map.py` to combine tiles into a map (you can also feed it to `vips` for very high-resolution maps). Capture resolution depends on z and crop_world_size (tile size in game units), with z=16 and crop_world_size 4, the output map is about 8192x8192 pixels. It makes sense to start from 0,0 and crop to size to repeat the map afterwards. You must be in the play mode, (not in the overview mode) to start capture. Zoom 20 is roughly equal to play mode, zoom 32 is local map, zoom 64 is overview. Don't forget to `unfog` before and `fog` after. `crop_world_size` 4 may be too slow (4x4 game units per tile), maybe try 8 or 16, just make sure they fit the screen in your zoom level.
 
-The overworld size is about 190x156 game units (repeated). But the endgame temple is actually out of bounds in the bottom left corner and not rendered above so you have to use negative bounds. Original plan.json:
+The overworld size is about 190x156 game units (repeated). But the endgame temple is actually out of bounds in the bottom left corner and not rendered above so you have to use negative bounds.
+
+<details>
+
+<summary>Original plan.json (click to expand)</summary>
+
+<br>
 
 ```json
 {
@@ -86,6 +92,8 @@ The overworld size is about 190x156 game units (repeated). But the endgame templ
   "require_map_view": true
 }
 ```
+
+</details>
 
 * Scripts: https://github.com/joric/ootss/tree/main/scripts/capture (need ootss-cmd)
 
