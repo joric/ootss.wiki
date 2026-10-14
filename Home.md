@@ -20,6 +20,17 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 
 </details>
 
+## Shout Outs
+
+* [@PassionSausage](https://www.twitch.tv/passionsausage/) for finding the memory locations for the player's coordinates, and the true center or the map.
+* [@TEEHEETUMMYTUMMS](https://github.com/TEEHEETUMMYTUMMS) for a more than a half of all the solutions, it's a huge amount of work, thank you, man!
+* [@Silverbee-byte](https://github.com/Silverbee-byte) for optimizing a bunch of solutions, for bonus maps, and for general help.
+
+## Community Maps
+
+* https://github.com/xPaw/order-of-the-sinking-cost AI-powered map by xPaw. Can parse saves, and show progress.
+* https://github.com/rhenandias/ootss @rhenandias's for with new features (audio logs, subtitles, etc.)
+* https://sinkingstar.wikitactics.com a fantastic map with many solutions (solution player-compatible)
 
 ## Video
 
@@ -270,18 +281,6 @@ Sokoban solvers are all about heuristics, fixed rules and meta-moves, it's hard 
 * To load level into level editor, simply Ctrl+click on the level text in the text editor, then click "Solve".
 * There's also that PuzzleScript solver: https://github.com/icelabMIT/PuzzleScriptAI
 * There's also that [Solvers](https://github.com/joric/sokoban/wiki/Solvers) article in my [Sokoban](https://github.com/joric/sokoban/wiki) wiki.
-
-## Shout Outs
-
-* [@PassionSausage](https://www.twitch.tv/passionsausage/) for finding the memory locations for the player's coordinates, and the true center or the map.
-* [@TEEHEETUMMYTUMMS](https://github.com/TEEHEETUMMYTUMMS) for a more than a half of all the solutions, it's a huge amount of work, thank you, man!
-* [@Silverbee-byte](https://github.com/Silverbee-byte) for optimizing a bunch of solutions, for bonus maps, and for general help.
-
-## Community Maps
-
-* https://github.com/xPaw/order-of-the-sinking-cost AI-powered map by xPaw. Can parse saves, and show progress.
-* https://github.com/rhenandias/ootss @rhenandias's for with new features (audio logs, subtitles, etc.)
-* https://sinkingstar.wikitactics.com a fantastic map with many solutions (solution player-compatible)
 
 ## References
 
