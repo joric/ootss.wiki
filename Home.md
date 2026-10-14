@@ -246,6 +246,7 @@ Sokoban solvers are all about heuristics, fixed rules and meta-moves, it's hard 
 ## Community Maps
 
 * https://github.com/xPaw/order-of-the-sinking-cost AI-powered map by xPaw. Can parse saves, and show progress.
+* https://github.com/rhenandias/ootss @rhenandias's for with new features (audio logs, subtitles, etc.)
 
 ## References
 
