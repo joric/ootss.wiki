@@ -18,15 +18,6 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 
 </details>
 
-## Shout Outs
-
-* [@PassionSausage](https://www.twitch.tv/passionsausage/) for finding the memory locations for the player's coordinates, and the true center or the map.
-* [@TEEHEETUMMYTUMMS](https://github.com/joric/ootss/pull/2) for a more than a half of demo solutions, it's a huge amount of work, thank you, man!
-* [@Silverbee-byte](https://github.com/joric/ootss/pull/5) for optimizing a bunch of solutions, for bonus PuzzleScript maps, and for general help.
-* [@qiekn](https://github.com/joric/ootss/pull/9) for capturing the overworld map and a fantastic in-game console tool https://github.com/qiekn/ootss-cmd.
-* [@xPaw](https://github.com/xPaw) for helping with jai headers, and the the progress tracking tool https://github.com/xPaw/order-of-the-sinking-cost
-* [@rhenandias](https://github.com/joric/ootss/pull/10) for 900+ level images used in reverse search and investigating new features (audio logs, subtitles, etc.)
-
 ## Video
 
 [![](https://i3.ytimg.com/vi/JgYVn0HSFb8/hqdefault.jpg)](https://youtu.be/JgYVn0HSFb8)
@@ -276,6 +267,15 @@ Sokoban solvers are all about heuristics, fixed rules and meta-moves, it's hard 
 * To load level into level editor, simply Ctrl+click on the level text in the text editor, then click "Solve".
 * There's also that PuzzleScript solver: https://github.com/icelabMIT/PuzzleScriptAI
 * There's also that [Solvers](https://github.com/joric/sokoban/wiki/Solvers) article in my [Sokoban](https://github.com/joric/sokoban/wiki) wiki.
+
+## Shout Outs
+
+* [@PassionSausage](https://www.twitch.tv/passionsausage/) for finding the memory locations for the player's coordinates, and the true center or the map.
+* [@TEEHEETUMMYTUMMS](https://github.com/joric/ootss/pull/2) for a more than a half of demo solutions, it's a huge amount of work, thank you, man!
+* [@Silverbee-byte](https://github.com/joric/ootss/pull/5) for optimizing a bunch of solutions, for bonus PuzzleScript maps, and for general help.
+* [@qiekn](https://github.com/joric/ootss/pull/9) for capturing the overworld map and a fantastic in-game console tool https://github.com/qiekn/ootss-cmd.
+* [@xPaw](https://github.com/xPaw) for helping with jai headers, and the the progress tracking tool https://github.com/xPaw/order-of-the-sinking-cost
+* [@rhenandias](https://github.com/joric/ootss/pull/10) for 900+ level images used in reverse search and investigating new features (audio logs, subtitles, etc.)
 
 ## References
 
