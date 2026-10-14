@@ -25,7 +25,7 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 * [@PassionSausage](https://www.twitch.tv/passionsausage/) for finding the memory locations for the player's coordinates, and the true center or the map.
 * [@TEEHEETUMMYTUMMS](https://github.com/TEEHEETUMMYTUMMS) for a more than a half of all the solutions, it's a huge amount of work, thank you, man!
 * [@Silverbee-byte](https://github.com/Silverbee-byte) for optimizing a bunch of solutions, for bonus maps, and for general help.
-* [@xPaw](https://github.com/xPaw) for helping with jai headers, stellar work.
+* [@xPaw](https://github.com/xPaw) for helping with jai headers, and the great map https://github.com/xPaw/order-of-the-sinking-cost
 
 ## Community Maps
 
