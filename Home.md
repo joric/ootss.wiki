@@ -65,6 +65,10 @@ A new tool, ootss-cmd supports map capture, that's how the release map was made.
 
 The overworld size is about 190x156 game units (repeated). But the endgame temple is actually out of bounds in the bottom left corner and not rendered above so you have to use negative bounds.
 
+* Scripts: https://github.com/joric/ootss/tree/main/scripts/capture (need ootss-cmd)
+
+Also see [[Map Capture]].
+
 <details>
 
 <summary>Original plan.json (click to expand)</summary>
@@ -94,10 +98,6 @@ The overworld size is about 190x156 game units (repeated). But the endgame templ
 ```
 
 </details>
-
-* Scripts: https://github.com/joric/ootss/tree/main/scripts/capture (need ootss-cmd)
-
-Also see [[Map Capture]].
 
 <details>
 <summary>Old method with 16k virtual display (click to expand)</summary>
