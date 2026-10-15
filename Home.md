@@ -1,6 +1,6 @@
 Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/), [Stalker 2](https://github.com/joric/stalker/wiki/), [Supraworld](https://github.com/joric/supraworld/wiki/), [SupraTools](https://github.com/joric/SupraTools/wiki), [Subnautica](https://github.com/joric/subnautica/wiki/), and [Sokoban](https://github.com/joric/sokoban/wiki/) wikis.
 
-** New! ** Game injector written in Jai, implements debug console with many features https://github.com/qiekn/ootss-cmd
+**New!** Game injector written in Jai, implements debug console with many features https://github.com/qiekn/ootss-cmd
 
 * Interactive Map: https://joric.github.io/ootss/
 * GitHub Project: https://github.com/joric/ootss
@@ -272,7 +272,7 @@ Sokoban solvers are all about heuristics, fixed rules and meta-moves, it's hard 
 ## Community Maps:
 
 * Progression tracker by xPaw, uses game data for pathfinding: https://github.com/xPaw/order-of-the-sinking-cost
-* Unnoficial solution repository https://sinkingstar.wikitactics.com, reddit: https://redd.it/1x66cdd
+* Wikitactics, claims to have 679+ solutions: https://sinkingstar.wikitactics.com, reddit: https://redd.it/1x66cdd
 
 ## Shout Outs
 
