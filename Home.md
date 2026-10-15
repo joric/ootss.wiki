@@ -1,5 +1,7 @@
 Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/), [Stalker 2](https://github.com/joric/stalker/wiki/), [Supraworld](https://github.com/joric/supraworld/wiki/), [SupraTools](https://github.com/joric/SupraTools/wiki), [Subnautica](https://github.com/joric/subnautica/wiki/), and [Sokoban](https://github.com/joric/sokoban/wiki/) wikis.
 
+** New! ** Game injector written in Jai, implements debug console with many features https://github.com/qiekn/ootss-cmd
+
 * Interactive Map: https://joric.github.io/ootss/
 * GitHub Project: https://github.com/joric/ootss
 * Solution Player: https://joric.github.io/ootss/play.html
@@ -17,11 +19,6 @@ Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/),
 Track game updates here: https://steamdb.info/app/499170/patchnotes/
 
 </details>
-
-Related projects:
-
-* Game injector written in Jai, implements debug console with many features https://github.com/qiekn/ootss-cmd
-* Progression tracker by xPaw, uses game data for pathfinding: https://github.com/xPaw/order-of-the-sinking-cost
 
 ## Video
 
@@ -271,6 +268,11 @@ Sokoban solvers are all about heuristics, fixed rules and meta-moves, it's hard 
 * To load level into level editor, simply Ctrl+click on the level text in the text editor, then click "Solve".
 * There's also that PuzzleScript solver: https://github.com/icelabMIT/PuzzleScriptAI
 * There's also that [Solvers](https://github.com/joric/sokoban/wiki/Solvers) article in my [Sokoban](https://github.com/joric/sokoban/wiki) wiki.
+
+## Community Maps:
+
+* Progression tracker by xPaw, uses game data for pathfinding: https://github.com/xPaw/order-of-the-sinking-cost
+* Unnoficial solution repository https://sinkingstar.wikitactics.com, reddit: https://redd.it/1x66cdd
 
 ## Shout Outs
 
