@@ -1,7 +1,5 @@
 Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/), [Stalker 2](https://github.com/joric/stalker/wiki/), [Supraworld](https://github.com/joric/supraworld/wiki/), [SupraTools](https://github.com/joric/SupraTools/wiki), [Subnautica](https://github.com/joric/subnautica/wiki/), and [Sokoban](https://github.com/joric/sokoban/wiki/) wikis.
 
-**New!** Fantastic progress tracker by xPaw, uses game rules and pathfinding: https://github.com/xPaw/order-of-the-sinking-cost
-
 * Interactive Map: https://joric.github.io/ootss/
 * GitHub Project: https://github.com/joric/ootss
 * Solution Player: https://joric.github.io/ootss/play.html
@@ -19,6 +17,11 @@ Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/),
 Track game updates here: https://steamdb.info/app/499170/patchnotes/
 
 </details>
+
+Related projects:
+
+* Map capture and in-game console tool, uses process injector written in Jai https://github.com/qiekn/ootss-cmd
+* Progress tracker by xPaw, uses game rules and pathfinding: https://github.com/xPaw/order-of-the-sinking-cost
 
 ## Video
 
