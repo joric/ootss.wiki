@@ -21,7 +21,7 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 Related projects:
 
 * Map capture and in-game console tool, uses process injector written in Jai https://github.com/qiekn/ootss-cmd
-* Progress tracker by xPaw, uses game rules and pathfinding: https://github.com/xPaw/order-of-the-sinking-cost
+* Progress tracker by xPaw, uses game rules for pathfinding: https://github.com/xPaw/order-of-the-sinking-cost
 
 ## Video
 
