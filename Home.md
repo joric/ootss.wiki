@@ -54,7 +54,6 @@ The release version doesn't read from `levels` anymore but you can filter on `.h
 
 * New markers by qiekn, 920 markers ripped from overworld.entities, https://github.com/qiekn/ootss-cmd/issues/1
 * My Python script to export markers, based on ootss-cmd: https://github.com/joric/ootss/blob/main/scripts/simp_tool.py
-* A better script, reads .entities (use simp_tool first): https://github.com/joric/ootss/blob/main/scripts/export_markers.py
 
 Also see [[Custom Levels]], [[Save Format]], [[Progression Rules]].
 
