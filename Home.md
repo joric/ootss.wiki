@@ -261,6 +261,8 @@ Sokoban solvers are all about heuristics, fixed rules and meta-moves, it's hard 
 ![](https://github.com/user-attachments/assets/532c3768-94c6-431a-91f2-e60d97df789e)
 <br>_The first Mirror Isles map (it's flipped, I had to flip it back) the solution is "drdrx llxll llllu", and it works._
 
+* Wikitactics claim to have a solver that's capable to solve release version: https://redd.it/1x66cdd
+
 </details>
 
 * Mirror Isles in PS+: https://auroriax.github.io/PuzzleScript/editor.html?hack=219a7db6511dad557b84
