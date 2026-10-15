@@ -267,7 +267,6 @@ Sokoban solvers are all about heuristics, fixed rules and meta-moves, it's hard 
 * To load level into level editor, simply Ctrl+click on the level text in the text editor, then click "Solve".
 * There's also that PuzzleScript solver: https://github.com/icelabMIT/PuzzleScriptAI
 * There's also that [Solvers](https://github.com/joric/sokoban/wiki/Solvers) article in my [Sokoban](https://github.com/joric/sokoban/wiki) wiki.
-
 * Wikitactics claims to have a solver that solves the release version of the game: https://redd.it/1x66cdd
 
 ## Community Maps:
