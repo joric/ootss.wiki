@@ -22,7 +22,7 @@ Related projects:
 
 * Game injector written in Jai, implements debug console with many features: https://github.com/qiekn/ootss-cmd
 * Progress tracker, monitors game save, implements pathfinding: https://github.com/xPaw/order-of-the-sinking-cost
-* A fantastic project with many text solutions (features real ootss solver): https://sinkingstar.wikitactics.com
+* A fantastic project with a solution player (features real ootss solver): https://sinkingstar.wikitactics.com
 
 ## Video
 
