@@ -22,6 +22,7 @@ Related projects:
 
 * Game injector written in Jai, implements debug console with many features: https://github.com/qiekn/ootss-cmd
 * Progress tracker, monitors game save, implements pathfinding: https://github.com/xPaw/order-of-the-sinking-cost
+* A fantastic project with many text solutions (features real ootss solver): https://sinkingstar.wikitactics.com
 
 ## Video
 
@@ -303,4 +304,4 @@ Sokoban solvers are all about heuristics, fixed rules and meta-moves, it's hard 
 * https://www.youtube.com/@Silvergrooves42 speedruns by Silver Grooves
 * https://www.youtube.com/@jasonmiller7474 speedruns by Jason Miller
 * https://youtu.be/b5QdpY1YZho Gamirror China, July 30, 2026, Full Video of Speech/Q&A
-* https://sinkingstar.wikitactics.com a fantastic map with many solutions (solution player-compatible)
+
