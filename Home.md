@@ -18,11 +18,12 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 
 </details>
 
-Related projects:
+Related projects (since ootss-cmd updated solution database, you don't really need to play the game anymore):
 
-* Game injector written in Jai, implements debug console with many features: https://github.com/qiekn/ootss-cmd
+* Game injector written in Jai, implements debug console and solution player: https://github.com/qiekn/ootss-cmd
 * Progress tracker, monitors game save, implements pathfinding: https://github.com/xPaw/order-of-the-sinking-cost
-* An OOtSS solver project with a solution player (many text-based solutions): https://sinkingstar.wikitactics.com
+* An ootss solution player project, claims to have a solver (closed source): https://sinkingstar.wikitactics.com
+
 
 ## Video
 
