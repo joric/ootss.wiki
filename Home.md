@@ -18,7 +18,7 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 
 </details>
 
-Related projects (since ootss-cmd updated the solution database, you don't really need to play the game anymore):
+Related projects (since ootss-cmd updated the solution database, you don't really need to solve most of the game):
 
 * ootss-cmd, game injector written in jai, adds debug console and solution player: https://github.com/qiekn/ootss-cmd
 * Progress tracker, monitors game save, implements pathfinding: https://github.com/xPaw/order-of-the-sinking-cost
