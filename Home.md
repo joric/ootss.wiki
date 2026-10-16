@@ -22,7 +22,7 @@ Related projects (since ootss-cmd updated the solution database, you don't reall
 
 * ootss-cmd, game injector written in jai, adds debug console and solution player: https://github.com/qiekn/ootss-cmd
 * Progress tracker, monitors game save, implements pathfinding: https://github.com/xPaw/order-of-the-sinking-cost
-* An ootss solution player project, claims to have a solver (closed source): https://sinkingstar.wikitactics.com
+* An ootss solution player project, claims to have a real solver (closed source): https://sinkingstar.wikitactics.com
 
 
 ## Video
