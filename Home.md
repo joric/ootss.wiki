@@ -7,7 +7,7 @@ Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/),
 * Reddit: https://reddit.com/r/OrderOfTheSinkingStar/comments/1uaotqz/order_of_the_sinking_star_interactive_map_with/
 
 <details>
-<summary>The map was updated to Order of the Sinking Star release build 66830 (click to expand)</summary>
+<summary>The map was updated to Order of the Sinking Star release build 67006 (click to expand)</summary>
 <br>
 
 * 2026-10-10 Updated to release version (8 Oct 2026), 920 levels
