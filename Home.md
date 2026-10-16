@@ -21,7 +21,7 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 Related projects:
 
 * Game injector written in Jai, implements debug console with many features: https://github.com/qiekn/ootss-cmd
-* Progress tracker based on decompiled data, save parser, pathfinding: https://github.com/xPaw/order-of-the-sinking-cost
+* Progress tracker based on decompiled data, implements pathfinding: https://github.com/xPaw/order-of-the-sinking-cost
 
 ## Video
 
