@@ -6,6 +6,11 @@ Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/),
 * PuzzleScript: https://github.com/joric/ootss/blob/main/scripts/ootss.pz
 * Reddit: https://reddit.com/r/OrderOfTheSinkingStar/comments/1uaotqz/order_of_the_sinking_star_interactive_map_with/
 
+Related projects:
+
+* A game injector written in jai, implements debug console and a solution player: https://github.com/qiekn/ootss-cmd
+* Progress tracker, monitors game save, implements pathfinding: https://github.com/xPaw/order-of-the-sinking-cost
+
 <details>
 <summary>The map was updated to Order of the Sinking Star release build (click to expand)</summary>
 <br>
@@ -18,15 +23,16 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 
 </details>
 
-* An ootss solution player project, claims to have an automated solver (closed source): https://sinkingstar.wikitactics.com
-* A game injector written in jai, implements debug console and a solution player: https://github.com/qiekn/ootss-cmd
-* Progress tracker, monitors game save, implements pathfinding: https://github.com/xPaw/order-of-the-sinking-cost
-
 ## Video
 
 [![](https://i3.ytimg.com/vi/JgYVn0HSFb8/hqdefault.jpg)](https://youtu.be/JgYVn0HSFb8)
 
 ## Solutions
+
+Combined together they have both text and video solutions for the vast majority of the world:
+
+* An ootss solution player project, claims to have an automated solver (closed source): https://sinkingstar.wikitactics.com
+* A video solution collection: https://sinkingstarwalkthrough.com/#zones
 
 All levels (except promesst) have text solutions recorded in RLE format (see [data/solutions.txt](https://github.com/joric/ootss/tree/main/data/solutions.txt)). There are a few solution players:
 
@@ -43,9 +49,6 @@ All levels (except promesst) have text solutions recorded in RLE format (see [da
 
 * Wikitactics solutions: https://github.com/qiekn/ootss-cmd/issues/2 (wikitactics had at least 664/920 solutions to date).
 * There's also Order of the Sinking Star wiki walkthrough (https://sinkingstarwalkthrough.com/#zones), organized by zone.
-
-Combined together they have both text and video solutions for the vast majority of the world.
-
 
 ## Gallery
 
