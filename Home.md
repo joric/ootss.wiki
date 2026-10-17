@@ -6,11 +6,6 @@ Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/),
 * PuzzleScript: https://github.com/joric/ootss/blob/main/scripts/ootss.pz
 * Reddit: https://reddit.com/r/OrderOfTheSinkingStar/comments/1uaotqz/order_of_the_sinking_star_interactive_map_with/
 
-Related projects:
-
-* A game injector written in jai, implements debug console and a solution player: https://github.com/qiekn/ootss-cmd
-* Progress tracker, monitors game save, implements pathfinding: https://github.com/xPaw/order-of-the-sinking-cost
-
 <details>
 <summary>The map was updated to Order of the Sinking Star release build (click to expand)</summary>
 <br>
@@ -22,6 +17,9 @@ Related projects:
 Track game updates here: https://steamdb.info/app/499170/patchnotes/
 
 </details>
+
+* A game injector written in jai, implements debug console and a solution player: https://github.com/qiekn/ootss-cmd
+* Progress tracker, monitors game save, implements pathfinding: https://github.com/xPaw/order-of-the-sinking-cost
 
 ## Video
 
