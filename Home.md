@@ -49,7 +49,7 @@ All demo levels (except promesst) have text solutions in RLE format (see [data/s
 </details>
 
 * An issue about adding more solutions to ootss-cmd: https://github.com/qiekn/ootss-cmd/issues/2
-* Latests solutions for ootss-cmd: https://gist.github.com/joric/a5b959f69ae790b0fc94cf8b2fba8779
+* Solution pack for ootss-cmd (547 solutions): https://gist.github.com/joric/a5b959f69ae790b0fc94cf8b2fba8779
 
 ## Gallery
 
