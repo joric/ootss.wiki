@@ -203,10 +203,10 @@ All levels (except promesst) have text solutions recorded in RLE format (see [da
 
 </details>
 
-* Related issue https://github.com/qiekn/ootss-cmd/issues/2 (wikitactics had at least 664/920 solutions added up to date).
+* Wikitactics solutions: https://github.com/qiekn/ootss-cmd/issues/2 (wikitactics had at least 664/920 solutions added up to date).
 * There's also Order of the Sinking Star wiki walkthrough (https://sinkingstarwalkthrough.com/#zones), organized by zone.
 
-
+Together you'll have both text and video solutions for the vast majority of the world.
 
 ## Prototypes
 
