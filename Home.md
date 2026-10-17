@@ -35,7 +35,7 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 
 Combined together they have both text and video solutions for the vast majority of the world.
 
-All levels (except promesst) have text solutions recorded in RLE format (see [data/solutions.txt](https://github.com/joric/ootss/tree/main/data/solutions.txt)). There are a few solution players:
+All demo levels (except promesst) have text solutions in RLE format (see [data/solutions.txt](https://github.com/joric/ootss/tree/main/data/solutions.txt)). There are a few solution players:
 
 * AutoHotkey [player.ahk](https://github.com/joric/ootss/blob/main/scripts/player.ahk) (loads from `../data/solutions.txt`). Alt+E to play, Ctrl+E to record, Alt+[] to step, ESC to stop.
 * Puzzlescript OotSS port, that runs level solutions in a browser (allows to play too): https://joric.github.io/ootss/play.html
