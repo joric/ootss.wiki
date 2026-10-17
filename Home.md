@@ -18,10 +18,9 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 
 </details>
 
+* An ootss solution player project, claims to have an automated solver (closed source): https://sinkingstar.wikitactics.com
 * When ootss-cmd updates the solutions, you won't need to solve most of the game: https://github.com/qiekn/ootss-cmd
 * Progress tracker, monitors game save, implements pathfinding: https://github.com/xPaw/order-of-the-sinking-cost
-* An ootss solution player project, claims to have a real solver (closed source): https://sinkingstar.wikitactics.com
-
 
 ## Video
 
