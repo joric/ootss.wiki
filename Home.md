@@ -35,6 +35,11 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 
 Combined together they have both text and video solutions for the vast majority of the world.
 
+The best way to play solutions is to use ootss-cmd player:
+
+* An issue about adding more solutions to ootss-cmd: https://github.com/qiekn/ootss-cmd/issues/2
+* Solution pack for ootss-cmd (547 solutions): https://gist.github.com/joric/a5b959f69ae790b0fc94cf8b2fba8779
+
 All demo levels (except promesst) have text solutions in RLE format (see [data/solutions.txt](https://github.com/joric/ootss/tree/main/data/solutions.txt)). There are a few solution players:
 
 * AutoHotkey [player.ahk](https://github.com/joric/ootss/blob/main/scripts/player.ahk) (loads from `../data/solutions.txt`). Alt+E to play, Ctrl+E to record, Alt+[] to step, ESC to stop.
@@ -47,9 +52,6 @@ All demo levels (except promesst) have text solutions in RLE format (see [data/s
 ![](https://github.com/user-attachments/assets/1ad3dc71-2b8c-4030-a06e-080765bb2f07)
 
 </details>
-
-* An issue about adding more solutions to ootss-cmd: https://github.com/qiekn/ootss-cmd/issues/2
-* Solution pack for ootss-cmd (547 solutions): https://gist.github.com/joric/a5b959f69ae790b0fc94cf8b2fba8779
 
 ## Gallery
 
