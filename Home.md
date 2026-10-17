@@ -27,6 +27,27 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 
 [![](https://i3.ytimg.com/vi/JgYVn0HSFb8/hqdefault.jpg)](https://youtu.be/JgYVn0HSFb8)
 
+## Solutions
+
+All levels (except promesst) have text solutions recorded in RLE format (see [data/solutions.txt](https://github.com/joric/ootss/tree/main/data/solutions.txt)). There are a few solution players:
+
+* AutoHotkey [player.ahk](https://github.com/joric/ootss/blob/main/scripts/player.ahk) (loads from `../data/solutions.txt`). Alt+E to play, Ctrl+E to record, Alt+[] to step, ESC to stop.
+* Puzzlescript OotSS port, that runs level solutions in a browser (allows to play too): https://joric.github.io/ootss/play.html
+* ootss-cmd by @qiekn, https://github.com/qiekn/ootss-cmd - a new one, provides better solution UI, recommended!
+
+<details>
+<summary>AutoHotkey solution player sends keystrokes with 150 ms interval by default, so record carefully, use single keypresses.</summary>
+
+![](https://github.com/user-attachments/assets/1ad3dc71-2b8c-4030-a06e-080765bb2f07)
+
+</details>
+
+* Wikitactics solutions: https://github.com/qiekn/ootss-cmd/issues/2 (wikitactics had at least 664/920 solutions to date).
+* There's also Order of the Sinking Star wiki walkthrough (https://sinkingstarwalkthrough.com/#zones), organized by zone.
+
+Combined together they have both text and video solutions for the vast majority of the world.
+
+
 ## Gallery
 
 Press Escape or click on the image in the marker popup to toggle image gallery (swiper lib). Select map image in the gallery, click on it (or press Enter) and it brings you to location. You can also reverse search image by pasting it with Ctrl+V in the map.
@@ -187,26 +208,6 @@ Key | Class   | Name    | Subtitle ID | Comment
 9   | Trader  | ?       | trader, trader_clone_1 | Mirror guy, shares 9 shortcut with a clone
 
 Some levels (e.g. `heroes1_19_jail`) change the character swap order on `C`, Thief is selected second after Wizard, though it would be Warrior on other levels. Probably depends on character's location (`heroes1_19_jail` is the only affected level so far).
-
-## Solutions
-
-All levels (except promesst) have text solutions recorded in RLE format (see [data/solutions.txt](https://github.com/joric/ootss/tree/main/data/solutions.txt)). There are a few solution players:
-
-* AutoHotkey [player.ahk](https://github.com/joric/ootss/blob/main/scripts/player.ahk) (loads from `../data/solutions.txt`). Alt+E to play, Ctrl+E to record, Alt+[] to step, ESC to stop.
-* Puzzlescript OotSS port, that runs level solutions in a browser (allows to play too): https://joric.github.io/ootss/play.html
-* ootss-cmd by @qiekn, https://github.com/qiekn/ootss-cmd - a new one, provides better solution UI, recommended!
-
-<details>
-<summary>AutoHotkey solution player sends keystrokes with 150 ms interval by default, so record carefully, use single keypresses.</summary>
-
-![](https://github.com/user-attachments/assets/1ad3dc71-2b8c-4030-a06e-080765bb2f07)
-
-</details>
-
-* Wikitactics solutions: https://github.com/qiekn/ootss-cmd/issues/2 (wikitactics had at least 664/920 solutions to date).
-* There's also Order of the Sinking Star wiki walkthrough (https://sinkingstarwalkthrough.com/#zones), organized by zone.
-
-Combined together they have both text and video solutions for the vast majority of the world.
 
 ## Prototypes
 
