@@ -31,7 +31,7 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 ## Solutions
 
 * Wikitactics solutions: https://sinkingstar.wikitactics.com/ (664/920 solutions up to date, https://redd.it/1x66cdd).
-* Order of the Sinking Star wiki walkthrough (https://sinkingstarwalkthrough.com/#zones), organized by zone.
+* Order of the Sinking Star wiki video walkthrough (https://sinkingstarwalkthrough.com/#zones), organized by zone.
 
 Combined together they have both text and video solutions for the vast majority of the world.
 
