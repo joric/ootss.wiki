@@ -27,6 +27,11 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 
 ## Solutions
 
+* Wikitactics solutions: https://sinkingstar.wikitactics.com/ (wikitactics had at least 664/920 solutions to date).
+* There's also Order of the Sinking Star wiki walkthrough (https://sinkingstarwalkthrough.com/#zones), organized by zone.
+
+Combined together they have both text and video solutions for the vast majority of the world.
+
 All levels (except promesst) have text solutions recorded in RLE format (see [data/solutions.txt](https://github.com/joric/ootss/tree/main/data/solutions.txt)). There are a few solution players:
 
 * AutoHotkey [player.ahk](https://github.com/joric/ootss/blob/main/scripts/player.ahk) (loads from `../data/solutions.txt`). Alt+E to play, Ctrl+E to record, Alt+[] to step, ESC to stop.
@@ -39,11 +44,6 @@ All levels (except promesst) have text solutions recorded in RLE format (see [da
 ![](https://github.com/user-attachments/assets/1ad3dc71-2b8c-4030-a06e-080765bb2f07)
 
 </details>
-
-* Wikitactics solutions: https://sinkingstar.wikitactics.com/ (wikitactics had at least 664/920 solutions to date).
-* There's also Order of the Sinking Star wiki walkthrough (https://sinkingstarwalkthrough.com/#zones), organized by zone.
-
-Combined together they have both text and video solutions for the vast majority of the world.
 
 * An issue about adding more solutions to ootss-cmd: https://github.com/qiekn/ootss-cmd/issues/2
 
