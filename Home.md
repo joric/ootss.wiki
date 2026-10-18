@@ -62,6 +62,8 @@ Press Escape or click on the image in the marker popup to toggle image gallery (
 
 ### Levels
 
+The names are just to identify the levels properly. The general idea for the map was to use the original naming.
+
 <details>
 <summary>I used my own numbering back then and it was way off, so I thought I'd rather use map names from the game engine.</summary>
 
@@ -69,8 +71,6 @@ Press Escape or click on the image in the marker popup to toggle image gallery (
 <br>_YouTube video with arbitrary numbering. Courtesy of YouTube, https://youtu.be/lOzOaELzQ_Q_
 
 </details>
-
-The names are just to identify the levels properly. The general idea for the map was to use the original naming. Wasn't worth it, names are kind of random and don match the order.
 
 <details>
 <summary>Older method to get level names using Sysinternals Process Monitor (click to expand)</summary>
