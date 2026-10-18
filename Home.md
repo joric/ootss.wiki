@@ -155,6 +155,7 @@ According to this video with internal ootss editor there is a grid still https:/
 Game save is in `C:\Users\user\Saved Games\Order of the Sinking Star\default\Status.sokoban_status`. It's a binary format, it contains all names of currently opened levels, can be used for tracking the items. Example script to read .status tables:
 
 * https://gist.github.com/joric/2d59f6d96ce51207c5b6a272b6eac172
+* Advanced example: https://github.com/xPaw/order-of-the-sinking-cost
 
 Also see [[Save Format]].
 
