@@ -220,6 +220,9 @@ Key | Class   | Name    | Subtitle ID | Comment
 8   | Gemsman | Caver   | gemsman   | Collects and places gems
 9   | Trader  | ?       | trader, trader_clone_1 | Mirror guy, shares 9 shortcut with a clone
 
+All characters with the same ability share the same shortcut.
+When you have levels with multiple sailors, they share the 7 shortcut, despite being different controllable characters
+
 Some levels (e.g. `heroes1_19_jail`) change the character swap order on `C`, Thief is selected second after Wizard, though it would be Warrior on other levels. Probably depends on character's location (`heroes1_19_jail` is the only affected level so far).
 
 ## Prototypes
