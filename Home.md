@@ -219,6 +219,8 @@ Key | Class   | Name    | Subtitle ID | Comment
 7   | Sailor  | Jainaila| sailor, sailor_alt   | Pushes things
 8   | Gemsman | Caver   | gemsman   | Collects and places gems
 9   | Trader  | ?       | trader, trader_clone_1 | Mirror guy, shares 9 shortcut with a clone
+-   | Boat    | ?       | boat | A non-playable character
+-   | Hero    | Sokoban | sokoban | Overworld player, can change suits
 
 All characters with the same ability share the same shortcut.
 When you have levels with multiple sailors, they share the 7 shortcut, despite being different controllable characters.
