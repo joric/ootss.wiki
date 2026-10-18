@@ -142,7 +142,7 @@ On the 1920x1080 overhead screenshot the grid size is precisely 10 pixels with m
 
 Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki/#regions) (raster map traced with `rasterio` and cleaned up with `mapshaper`). Regions appear to be slightly off in the demo, e.g. `heroes2_10` entry point does not belong to any region at all. These are real in-game regions that you can track by observing how region labels appear and disappear as you walk.
 
-Real regions use AABB Markers with `script_name="local_area"`, targeting an `Area_Pin`, see https://github.com/xPaw/order-of-the-sinking-cost/issues/1
+Real regions use Markers with `script_name="local_area"` and AABB boxes attached to them, targeting an `Area_Pin`, see https://github.com/xPaw/order-of-the-sinking-cost/issues/1
 
 ### Grid
 
