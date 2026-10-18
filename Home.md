@@ -70,8 +70,7 @@ Press Escape or click on the image in the marker popup to toggle image gallery (
 
 </details>
 
-I don't know any cheats or console commands to load the levels. The names are just to identify the levels properly.
-The general idea for the map was to use the original naming. Wasn't worth it, names are kind of random and don match the order.
+The names are just to identify the levels properly. The general idea for the map was to use the original naming. Wasn't worth it, names are kind of random and don match the order. Now you can also load a level by its name in ootss-cmd with `switch`, e.g. `switch heroes1_1`.
 
 Launch game, launch [Sysinternals Process Monitor](https://learn.microsoft.com/en-us/sysinternals/downloads/procmon). Add filters `Process Name` - `is` - `sinking_star.exe`, `Operation` - `is` - `CreateFile`, `Path` - `contains` - `levels`. Load the level in the game, you will see all the file names the game reads.
 
