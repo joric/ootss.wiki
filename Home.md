@@ -291,11 +291,6 @@ Sokoban solvers are all about heuristics, fixed rules and meta-moves, it's hard 
 * There's also that [Solvers](https://github.com/joric/sokoban/wiki/Solvers) article in my [Sokoban](https://github.com/joric/sokoban/wiki) wiki.
 * Wikitactics claims to have a solver that solves the release version of the game: https://redd.it/1x66cdd
 
-## Community Maps:
-
-* Progression tracker by xPaw, uses game data for pathfinding: https://github.com/xPaw/order-of-the-sinking-cost
-* Wikitactics, claims to have 679+ solutions: https://sinkingstar.wikitactics.com, reddit: https://redd.it/1x66cdd
-
 ## Shout Outs
 
 * [@PassionSausage](https://www.twitch.tv/passionsausage/) for finding the memory locations for the player's coordinates, and the true center or the map.
