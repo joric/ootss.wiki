@@ -149,6 +149,7 @@ Real regions use Markers with script_name="local_area", targeting an Area_Pin, s
 Added grid and new overworld overlay image in 3840x2160 from the [YouTube trailer](https://youtu.be/4m8R1BjjioU) to the map. Seems kind of aligned to fog of war (especially on the demo overworld map). I couldn't really find a good fit for the grid. Fog of war seems a bit off, and the cell size is weird (my version is 19x13 units), so I am pretty sceptical about this. Many regions on the map simply don't fit this grid. People already tried to align the game map to the grid, the grid size varies but still doesn't fit: https://redd.it/1ualmcn
 
 According to this video with internal ootss editor there is a grid still https://youtu.be/Kl9RqnZXWCI it looks like 19x13 cells.
+It's the very same grid that's used to define camera bounds when you walk between screens.
 
 ### Save Format
 
