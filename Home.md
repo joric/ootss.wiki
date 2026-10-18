@@ -102,7 +102,7 @@ Also see [[Map Capture]].
 
 <details>
 
-<summary>Original plan.json (click to expand)</summary>
+<summary>plan.json example (click to expand)</summary>
 
 <br>
 
