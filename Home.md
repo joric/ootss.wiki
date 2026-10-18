@@ -26,7 +26,7 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 
 * A game injector written in jai, implements debug console and a solution player: https://github.com/qiekn/ootss-cmd
 * Progress tracker, monitors game save, implements pathfinding: https://github.com/xPaw/order-of-the-sinking-cost
-* Wikitactics project, claims to implement an automated solver (closed source): https://sinkingstar.wikitactics.com
+* Wikitactics project https://sinkingstar.wikitactics.com, implements an automated solver: https://redd.it/1x66cdd
 
 ## Solutions
 
