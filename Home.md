@@ -49,10 +49,10 @@ All demo levels (except promesst) have text solutions in RLE format (see [data/s
 
 The best way to play solutions is to use ootss-cmd player:
 
-* Solution pack for ootss-cmd, will be updated: https://gist.github.com/joric/a5b959f69ae790b0fc94cf8b2fba8779
+* Solution json for ootss-cmd, will be updated: https://gist.github.com/joric/a5b959f69ae790b0fc94cf8b2fba8779
 * An issue about adding more solutions to ootss-cmd: https://github.com/qiekn/ootss-cmd/issues/2
 
-Put the solution pack to data folder, enter level, open console (~), type `edit solution`, space to play.
+Put `solutions.json` to data folder, enter level, open console (~), type `edit solution`, space to play.
 
 ## Gallery
 
