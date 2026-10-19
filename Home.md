@@ -99,6 +99,7 @@ A new tool, ootss-cmd supports map capture, that's how the release map was made.
 
 * Scripts: https://github.com/joric/ootss/tree/main/scripts/capture
 * Web: https://joric.github.io/ootss_tileset/
+* Standalone unversal capture script: https://gist.github.com/joric/736ec447f7e7700982ea5953d5f42d76
 
 Also see [[Map Capture]].
 
