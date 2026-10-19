@@ -98,6 +98,7 @@ A new tool, ootss-cmd supports map capture, that's how the release map was made.
 **Upd.** a new way to capture, python bindings to internal screenshot function, kudos to xPaw. Got perfect 64k tilesets this way.
 
 * Scripts: https://github.com/joric/ootss/tree/main/scripts/capture
+* Web: https://joric.github.io/ootss_tileset/
 
 Also see [[Map Capture]].
 
