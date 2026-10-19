@@ -95,7 +95,7 @@ Also see [[Custom Levels]], [[Save Format]], [[Progression Rules]].
 
 A new tool, ootss-cmd supports map capture, that's how the release map was made. See scripts in scripts/capture. Run console command, e.g. `capture start C:\Temp\Capture\plan.json` to save chunks to plan directory. Use `stitch_map.py` to combine tiles into a map (you can also feed it to `vips` for very high-resolution maps). Capture resolution depends on z and crop_world_size (tile size in game units), with z=16 and crop_world_size 4, the output map is about 8192x8192 pixels. You must be in the play mode, (not in the overview mode) to start capture. Zoom 20 is roughly equal to play mode, zoom 32 is local map, zoom 64 is overview. Don't forget to `unfog` before and `fog` after. The overworld size is 190,156 with offset -24,-2.
 
-**Upd.** a new way to capture, python bindings to internal screenshot function, kudos to xPaw. Got 64k tilesets this way.
+**Upd.** a new way to capture, python bindings to internal screenshot function, kudos to xPaw. Got perfect 64k tilesets this way.
 
 * Scripts: https://github.com/joric/ootss/tree/main/scripts/capture
 
