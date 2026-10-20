@@ -26,11 +26,12 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 
 * A game injector written in jai, implements debug console and a solution player: https://github.com/qiekn/ootss-cmd
 * Progress tracker, monitors game save, implements pathfinding: https://github.com/xPaw/order-of-the-sinking-cost
+* Wikitactics project https://sinkingstar.wikitactics.com, implements an automated solver: https://redd.it/1x66cdd
 
 ## Solutions
 
-* Wikitactics project https://sinkingstar.wikitactics.com, implements an automated solver: https://redd.it/1x66cdd
-* Order of the Sinking Star wiki video walkthrough, organized by zone: https://sinkingstarwalkthrough.com/#zones
+* Wikitactics: https://sinkingstar.wikitactics.com
+* Video walkthroughs, organized by zone: https://sinkingstarwalkthrough.com/#zones
 
 Combined together they have both text and video solutions for the vast majority of the world.
 
