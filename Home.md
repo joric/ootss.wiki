@@ -225,7 +225,7 @@ It's always the same keybinds, reserved for the future when characters start to 
 |7   | Sailor  | Jainaila  | sailor, sailor_alt   | Pushes things
 |8   | Gemsman | Caver     | gemsman     | Collects and places gems
 |9   | Trader  | ?         | trader, trader_clone_1 | Mirror guy, shares 9 shortcut with a clone
-|0   | Queen   | Sokoban   | sokoban     | Overworld player, can change suits
+|-   | Queen   | Sokoban   | sokoban     | Overworld player, can change suits
 |-   | Boat    | Borraidus | boat        | A non-playable character
 
 All characters with the same ability share the same shortcut.
