@@ -48,12 +48,11 @@ Put `solutions.json` to data folder, enter level, open console (~), enter `edit`
 
 
 <details>
-<summary>Demo solutions and other solution players (click to expand)</summary>
+<summary>Older (Demo) solutions and other solution players (click to expand)</summary>
 
 All demo levels (except promesst) have text solutions in RLE format (see [data/solutions.txt](https://github.com/joric/ootss/tree/main/data/solutions.txt)). There are a few solution players:
 
 * Puzzlescript OotSS port, that runs level solutions in a browser (allows to play too): https://joric.github.io/ootss/play.html
-
 * AutoHotkey [player.ahk](https://github.com/joric/ootss/blob/main/scripts/player.ahk) (loads from `../data/solutions.txt`). Alt+E to play, Ctrl+E to record, Alt+[] to step, ESC to stop.
 
 AutoHotkey solution player sends keystrokes with 150 ms interval by default, so record carefully, use single keypresses.
