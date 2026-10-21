@@ -38,25 +38,28 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 
 Combined together they have both text and video solutions for the vast majority of the world.
 
-All demo levels (except promesst) have text solutions in RLE format (see [data/solutions.txt](https://github.com/joric/ootss/tree/main/data/solutions.txt)). There are a few solution players:
-
-* AutoHotkey [player.ahk](https://github.com/joric/ootss/blob/main/scripts/player.ahk) (loads from `../data/solutions.txt`). Alt+E to play, Ctrl+E to record, Alt+[] to step, ESC to stop.
-* Puzzlescript OotSS port, that runs level solutions in a browser (allows to play too): https://joric.github.io/ootss/play.html
-* ootss-cmd by @qiekn, https://github.com/qiekn/ootss-cmd - a new one, provides better solution UI, recommended!
-
-<details>
-<summary>AutoHotkey solution player sends keystrokes with 150 ms interval by default, so record carefully, use single keypresses.</summary>
-
-![](https://github.com/user-attachments/assets/1ad3dc71-2b8c-4030-a06e-080765bb2f07)
-
-</details>
-
 The best way to play solutions is to use ootss-cmd player:
 
+* ootss-cmd by @qiekn, https://github.com/qiekn/ootss-cmd - a new one, provides the best UI, recommended!
 * Solution json for ootss-cmd, will be updated: https://gist.github.com/joric/a5b959f69ae790b0fc94cf8b2fba8779
 * An issue about adding more solutions to ootss-cmd: https://github.com/qiekn/ootss-cmd/issues/2
 
-Put `solutions.json` to data folder, enter level, open console (~), type `edit solution`, press space to play. Alternatively, you can just put `do` on a hotkey in `config.rc`, e.g. `map f="do"` then you just press F and it plays automatically.
+Put `solutions.json` to data folder, enter level, open console (~), enter `edit`. Alternatively, you can just put `do` on a hotkey in `config.rc`, e.g. `map f="do"` then you just press F and it plays automatically.
+
+
+<details>
+<summary>Demo solutions and other solution players (click to expand)</summary>
+
+All demo levels (except promesst) have text solutions in RLE format (see [data/solutions.txt](https://github.com/joric/ootss/tree/main/data/solutions.txt)). There are a few solution players:
+
+* Puzzlescript OotSS port, that runs level solutions in a browser (allows to play too): https://joric.github.io/ootss/play.html
+
+* AutoHotkey [player.ahk](https://github.com/joric/ootss/blob/main/scripts/player.ahk) (loads from `../data/solutions.txt`). Alt+E to play, Ctrl+E to record, Alt+[] to step, ESC to stop.
+
+AutoHotkey solution player sends keystrokes with 150 ms interval by default, so record carefully, use single keypresses.
+![](https://github.com/user-attachments/assets/1ad3dc71-2b8c-4030-a06e-080765bb2f07)
+
+</details>
 
 ## Gallery
 
