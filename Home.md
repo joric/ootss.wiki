@@ -34,7 +34,7 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 
 * Wikitactics, featuring a text-based solution player: https://sinkingstar.wikitactics.com
 * Text walkthroughs, organized by zone: https://sinkingstarwalkthrough.com/#zones
-* Video playlist by Mikan Hako https://youtu.be/3ZdBV8QsnIA?list=PLBav8vmlgKYU
+* Video playlist by Mikan Hako: https://youtu.be/3ZdBV8QsnIA?list=PLBav8vmlgKYU
 
 Combined together they have both text and video solutions for the vast majority of the world.
 
