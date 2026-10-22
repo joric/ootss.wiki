@@ -20,6 +20,13 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 
 </details>
 
+## Usage
+
+* Use key shortcuts 1-3 to switch base layers
+* Click chain icon in the popup to copy link to level location, e.g. https://joric.github.io/ootss/#heroes1_1
+* You can upload your game saves to mark solved levels automatically
+* You can search by image by uploading, dropping, or pasting (Ctrl+V) image anywhere on the map.
+
 ## Video
 
 [![](https://i3.ytimg.com/vi/JgYVn0HSFb8/hqdefault.jpg)](https://youtu.be/JgYVn0HSFb8)
