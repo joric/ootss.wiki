@@ -94,6 +94,8 @@ Now you can also load a level by its name in ootss-cmd with `switch`, e.g. `swit
 * New markers by qiekn, 920 markers ripped from overworld.entities, https://github.com/qiekn/ootss-cmd/issues/1
 * My Python script to export markers, based on ootss-cmd: https://github.com/joric/ootss/blob/main/scripts/simp_tool.py
 
+The map now supports importing a save file to mark solved levels automatically.
+
 Also see [[Custom Levels]], [[Save Format]], [[Progression Rules]].
 
 ### Map Capture
