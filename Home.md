@@ -25,7 +25,7 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 * Use key shortcuts 1-3 to switch base layers, use layers menu in the top right to toggle grid/freezers/levels/etc.
 * Click on level name in the popup to copy name, click chain icon to copy link, e.g. https://joric.github.io/ootss/#heroes1_1
 * Use Import Save File to mark solved levels, use Copy Save Path to copy path and paste it to file menu to find your save.
-* You can reverse search level by image by uploading, dropping, or pasting (Ctrl+V) image anywhere on the map.
+* You can use reverse image search level name by uploading, dropping, or pasting (Ctrl+V) screenshot anywhere on the map.
 * Use https://github.com/qiekn/ootss-cmd and [solutions.json](https://github.com/joric/ootss/blob/main/data/solutions.json) to play solutions in the game.
 
 ## Video
