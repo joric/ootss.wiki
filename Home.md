@@ -25,7 +25,7 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 * Use key shortcuts 1-3 to switch base layers
 * Click chain icon in the popup to copy link to level location, e.g. https://joric.github.io/ootss/#heroes1_1
 * You can upload your game saves to mark solved levels automatically from the bottom left menu.
-* Use layers menu in the top right to disable/enable grid/freezers/levels/etc.
+* Use layers menu in the top right to toggle grid/freezers/levels/etc.
 * You can search by image by uploading, dropping, or pasting (Ctrl+V) image anywhere on the map.
 
 ## Video
