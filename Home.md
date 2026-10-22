@@ -27,6 +27,7 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 * You can upload your game saves to mark solved levels automatically from the bottom left menu.
 * Use layers menu in the top right to toggle grid/freezers/levels/etc.
 * You can search by image by uploading, dropping, or pasting (Ctrl+V) image anywhere on the map.
+* Use https://github.com/qiekn/ootss-cmd and [solutions.json](https://github.com/joric/ootss/blob/main/data/solutions.json) to play solutions in the game.
 
 ## Video
 
