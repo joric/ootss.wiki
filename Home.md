@@ -26,7 +26,7 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 * Click on level name in the popup to copy name, click chain icon to copy link, e.g. https://joric.github.io/ootss/#heroes1_1
 * Use Import Save File to mark solved levels, use Copy Save Path to copy path and paste it to file menu to find your save.
 * You can use reverse image search level by uploading, dropping, or pasting (Ctrl+V) screenshot anywhere on the map.
-* Use https://github.com/qiekn/ootss-cmd and [solutions.json](https://github.com/joric/ootss/blob/main/data/solutions.json) to play solutions in the game.
+* Use https://github.com/qiekn/ootss-cmd to play solutions in the game (copy [solutions.json](https://github.com/joric/ootss/blob/main/data/solutions.json) to data, then `~` and `go` in the console).
 
 ## Video
 
