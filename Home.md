@@ -1,7 +1,5 @@
 Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/), [Stalker 2](https://github.com/joric/stalker/wiki/), [Supraworld](https://github.com/joric/supraworld/wiki/), [SupraTools](https://github.com/joric/SupraTools/wiki), [Subnautica](https://github.com/joric/subnautica/wiki/), and [Fallout-London](https://github.com/joric/folon/wiki/) wikis.
 
-**New!** WikiTactics - https://sinkingstar.wikitactics.com - updated their solution player - and it's incredible!
-
 * Web: https://joric.github.io/ootss/
 * Source Code: https://github.com/joric/ootss
 * Puzzlescript Player: https://joric.github.io/ootss/play.html
