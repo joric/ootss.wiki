@@ -30,6 +30,8 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 * You can use reverse image search level by uploading, dropping, or pasting (`Ctrl+V`) screenshot anywhere on the map.
 * Use https://github.com/qiekn/ootss-cmd to play solutions (copy [solutions.json](https://github.com/joric/ootss/blob/main/data/solutions.json) to data, then `~` and `edit` or `go`).
 
+The Wikitactics to ootss-cmd conversion is fugly, so pull requests are welcome.
+
 ## Video
 
 [![](https://i3.ytimg.com/vi/JgYVn0HSFb8/hqdefault.jpg)](https://youtu.be/JgYVn0HSFb8)
