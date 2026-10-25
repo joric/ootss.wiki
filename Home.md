@@ -118,7 +118,7 @@ A new tool, ootss-cmd supports map capture, that's how the release map was made.
 
 * https://joric.github.io/ootss_tileset - web
 * https://github.com/joric/ootss_tileset - repository
-* https://github.com/joric/ootss/blob/main/scripts/map_capture.py capture script with embedded signatures
+* https://github.com/joric/ootss/blob/main/scripts/map_capture.py - universal capture script with embedded signatures
 
 When capturing tall levels, like sky, put the character on the tallest point (like the glass bridge on the Antipode High) and start capture, the camera adjusts automatically.
 
