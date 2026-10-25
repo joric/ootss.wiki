@@ -123,7 +123,7 @@ When capturing tall levels, like sky, put the character on the tallest point (li
 
 The capture script is tested on Oct 17 build, for newer builds try using running with `signatures.json` to match the new locations.
 
-Also see [[Map Capture]].
+Also see [[Map Capture]] for ootss-cmd method (lower quality).
 
 <details>
 
