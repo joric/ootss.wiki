@@ -116,12 +116,11 @@ A new tool, ootss-cmd supports map capture, that's how the release map was made.
 
 **Upd.** a new way to capture, python bindings to internal screenshot function, kudos to xPaw. Got perfect 64k tilesets this way.
 
-* Web: https://joric.github.io/ootss_tileset/
-* Standalone unversal capture script: https://github.com/joric/ootss/blob/main/scripts/map_capture.py
+* Web: https://joric.github.io/ootss_tileset
+* Repository: https://github.com/joric/ootss_tileset
+* https://github.com/joric/ootss/blob/main/scripts/map_capture.py unversal script with embedded signatures
 
 When capturing tall levels, like sky, put the character on the tallest point (like the glass bridge on the Antipode High) and start capture, the camera adjusts automatically.
-
-The capture script is tested on Oct 17 build, for newer builds try using running with `signatures.json` to match the new locations.
 
 Also see [[Map Capture]] for ootss-cmd method (lower quality).
 
