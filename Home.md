@@ -119,6 +119,8 @@ A new tool, ootss-cmd supports map capture, that's how the release map was made.
 * Web: https://joric.github.io/ootss_tileset/
 * Standalone unversal capture script: https://github.com/joric/ootss/blob/main/scripts/map_capture.py
 
+When capturing tall levels, like sky, put the character on the highest point and start capture, the camera adjusts automatically.
+
 Also see [[Map Capture]].
 
 <details>
