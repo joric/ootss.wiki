@@ -23,7 +23,7 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 ## Usage
 
 * Use key shortcuts 1-3 to switch base map layers, use layers menu in the top right to toggle grid/freezers/levels/etc.
-* Click on level name in the popup to copy name, click chain icon to copy link, e.g. https://joric.github.io/ootss/#heroes1_1
+* Click on level name in the popup to copy name, click chain icon to link, e.g. https://joric.github.io/ootss/#heroes1_1
 * Use `Import Save File` to mark solved levels (use `Copy Save Path` to copy path for the file dialog to find your save).
 * You can use reverse image search level by uploading, dropping, or pasting (`Ctrl+V`) screenshot anywhere on the map.
 * Use [ootss-cmd](https://github.com/qiekn/ootss-cmd) to play [WikiTactics](https://sinkingstar.wikitactics.com) solutions - copy [solutions.json](https://github.com/joric/ootss/blob/main/data/solutions.json) to data, then `~` and `edit` or `go` (has issues, see [#12](https://github.com/joric/ootss/issues/12)).
