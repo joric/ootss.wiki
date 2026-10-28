@@ -239,7 +239,7 @@ It's always the same keybinds, reserved for the future when characters start to 
 |:---:|:-------:|:---------:|-------------|-----------
 |1   | Warrior | Valens    | warrior     | Fighter in the Puzzlescript code
 |2   | Thief   | Tif       | thief       | A girl kleptomaniac
-|3   | Wizard  | Isidore   | wizard      | Wiki says Isidore is a male name
+|3   | Wizard  | Isidore   | wizard      | AKA Izzy. Wiki says Isidore is a male name.
 |4   | Cleric  | ?         | priestess   | Subtitle id "priestess", so a girl
 |5   | Bard    | ?         | bard        | Also a girl, why not bardess then
 |6   | Druid   | ?         | druid       | Can turn everything into stone and back
