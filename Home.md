@@ -13,7 +13,6 @@ Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/),
 * 2026-10-28 Added Intro map with Intro levels
 * 2026-10-19 Updated to latest patch (17 Oct 2026), added new 64k maps
 * 2026-10-10 Updated to release version (8 Oct 2026), 920 levels
-* 2026-10-10 Updated to release version (8 Oct 2026), 920 levels
 * 2026-06-22 Updated to Demo Phase 2 (20 Jun 2026), 105 levels
 * 2026-06-20 Initial version, Demo Phase 1 (15 Jun 2026), 75 levels
 
