@@ -55,8 +55,7 @@ The best way to play solutions is to use ootss-cmd player:
 Put `solutions.json` to data folder, enter level, open console (~), enter `edit`. Alternatively, you can just put `do` on a hotkey in `config.rc`, e.g. `map f="do"` then you just press F and it plays automatically. To open a level by name, use `go` command, e.g. `go mirror_non_turner_v3`.
 
 There's a lot of to improve in `solutions.json`, so go for it (I only accept converter changes, not `solutions.json` changes).
-A weird thing, "trader" can be "pusher" (codename "Hero") in those solutions (e.g. `3d_intro_mirrors`), and there's no sailor, so you cant assign "7" to anyone.
-A sailor girl in `lily_falls_intro_v2` is marked as "Guy" in solutions and has pusher id 95420430, same id as guy in `3d_intro_mirrors`, "t" is also literally "Guy" for the girl so it need some investigation to distinguish "pushers" from each other.
+A weird thing, "trader" can be "pusher" (codename "Hero") in those solutions (e.g. `3d_intro_mirrors`), and there's no sailor, so you cant assign "7" to anyone. A sailor girl in `lily_falls_intro_v2` is marked as "Guy" in solutions and has pusher id 95420430, same id as mirror guy in `3d_intro_mirrors`, so it needs some investigations to distinguish "pushers" from each other.
 
 <details>
 <summary>Older (Demo) solutions and other solution players (click to expand)</summary>
