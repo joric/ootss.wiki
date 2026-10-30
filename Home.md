@@ -87,9 +87,9 @@ There's a new level editor and it's amazing. Can run maps in a game, adds stars 
 
 ![editor](https://github.com/user-attachments/assets/3289f2bc-2f16-4795-af8a-aed37781bb44)
 
-Video: https://youtu.be/rsRHpuMO_1I
-
 </details>
+
+Video: https://youtu.be/rsRHpuMO_1I
 
 ## Gallery
 
