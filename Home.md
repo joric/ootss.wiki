@@ -260,14 +260,16 @@ It's always the same keybinds, reserved for the future when characters start to 
 |1   | Warrior | Valens    | warrior     | Fighter in the Puzzlescript code
 |2   | Thief   | Tif       | thief       | A girl kleptomaniac
 |3   | Wizard  | Isidore   | wizard      | AKA Izzy. Wiki says Isidore is a male name.
-|4   | Cleric  | ?         | priestess   | Subtitle id "priestess", so a girl
+|4   | Cleric  | Aiah      | priestess   | Subtitle id "priestess", so a girl
 |5   | Bard    | ?         | bard        | Also a girl, but there's no such word as a bardess
 |6   | Druid   | ?         | druid       | Can turn everything into stone and back
-|7   | Sailor  | Jainaila  | sailor, sailor_alt   | Pushes things
+|7   | Sailor  | Janaila  | sailor, sailor_alt   | Pushes things
 |8   | Gemsman | Caver     | gemsman     | Collects and places gems
 |9   | Trader  | ?         | trader, trader_clone_1 | Mirror guy, shares 9 shortcut with a clone
 |-   | Queen   | Sokoban   | sokoban     | Overworld player, can change suits
 |-   | Boat    | Borraidus | boat        | A non-playable character
+
+* https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1xcr00g/names_of_the_heroes/
 
 All characters with the same ability share the same shortcut.
 When you have levels with multiple sailors, they share the 7 shortcut, despite being different controllable characters.
