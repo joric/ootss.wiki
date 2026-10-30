@@ -82,6 +82,7 @@ There's a new level editor and it's amazing. Can run maps in a game, adds stars 
 * Reddit: https://redd.it/1xh78dt
 * Issue tracker: https://github.com/isuckatooss/sinkingstarwright (it's NOT open-source though)
 * Example maps: https://github.com/joric/ootss/tree/main/scripts/levels
+* Video: https://youtu.be/rsRHpuMO_1I
 
 <details>
 <summary>Editor screenshot (click to expand)</summary>
@@ -91,9 +92,9 @@ There's a new level editor and it's amazing. Can run maps in a game, adds stars 
 
 </details>
 
-Video: https://youtu.be/rsRHpuMO_1I
-
-Paths:
+<details>
+<summary>Editor paths (click to expand)</summary>
+<br>
 
 * `C:\Users\user\AppData\Local\Sinking StarWright` installation folder
 * `C:\Users\user\AppData\Local\com.sinkingstarwright.desktop\EBWebView` Edge Web View app folder
@@ -103,6 +104,7 @@ Paths:
 * `E:\Games\Order of the Sinking Star\data\levels.package` reads/repacks upon compilation
 * `C:\Users\user\AppData\Roaming\com.sinkingstarwright.desktop` saves backups to
 
+</details>
 
 ## Gallery
 
