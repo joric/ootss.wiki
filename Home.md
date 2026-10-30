@@ -9,7 +9,7 @@ Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/),
 * Reddit: https://reddit.com/r/OrderOfTheSinkingStar/comments/1uaotqz/order_of_the_sinking_star_interactive_map_with/
 
 <details>
-<summary>The map was updated to Order of the Sinking Star release build (click to expand)</summary>
+<summary>The map was updated to Order of the Sinking Star release build (click to expand update history)</summary>
 <br>
 
 * 2026-10-28 Added Intro map with Intro entities, 946 levels total
