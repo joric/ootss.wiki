@@ -78,7 +78,7 @@ There's a new level editor and it's amazing. Can run maps in a game, adds stars 
 
 * Web: https://sinkingstarwright.com
 * Reddit: https://redd.it/1xh78dt
-* Issue tracker: https://github.com/isuckatooss/sinkingstarwright (it's NOT open-source though, looks like native C++ app)
+* Issue tracker: https://github.com/isuckatooss/sinkingstarwright (it's NOT open-source though)
 * Example maps: https://github.com/joric/ootss/tree/main/scripts/levels
 
 <details>
@@ -90,6 +90,9 @@ There's a new level editor and it's amazing. Can run maps in a game, adds stars 
 </details>
 
 Video: https://youtu.be/rsRHpuMO_1I
+
+The app installs into `C:\Users\user\AppData\Local\Sinking StarWright` and writes data into `C:\Users\user\AppData\Local\com.sinkingstarwright.desktop`. There is a `C:\Users\user\AppData\Local\com.sinkingstarwright.desktop\EBWebView` folder indicating it's an Edge Web View app. Logs are in `C:\Users\user\AppData\Local\com.sinkingstarwright.desktop\logs`. The app constantly reads `C:\Windows\System32\tasklist.exe`, probably monitors game process to kill and to re-launch. Upon compilation it scans saved games at `C:\Users\user\Saved Games\Order of the Sinking Star`, scans `E:\Games\Order of the Sinking Star\data\levels.package`, saves backups to `C:\Users\user\AppData\Roaming\com.sinkingstarwright.desktop`.
+
 
 ## Gallery
 
