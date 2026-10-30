@@ -91,7 +91,15 @@ There's a new level editor and it's amazing. Can run maps in a game, adds stars 
 
 Video: https://youtu.be/rsRHpuMO_1I
 
-The app installs into `C:\Users\user\AppData\Local\Sinking StarWright` and writes data into `C:\Users\user\AppData\Local\com.sinkingstarwright.desktop`. There is a `C:\Users\user\AppData\Local\com.sinkingstarwright.desktop\EBWebView` folder indicating it's an Edge Web View app. Logs are in `C:\Users\user\AppData\Local\com.sinkingstarwright.desktop\logs`. The app constantly reads `C:\Windows\System32\tasklist.exe`, probably monitors game process to kill and to re-launch. Upon compilation it scans saved games at `C:\Users\user\Saved Games\Order of the Sinking Star`, scans `E:\Games\Order of the Sinking Star\data\levels.package`, saves backups to `C:\Users\user\AppData\Roaming\com.sinkingstarwright.desktop` and repacks `E:\Games\Order of the Sinking Star\data\levels.package`.
+Paths:
+
+* `C:\Users\user\AppData\Local\Sinking StarWright` installation folder
+* `C:\Users\user\AppData\Local\com.sinkingstarwright.desktop` Edge Web View app folder
+* `C:\Users\user\AppData\Local\com.sinkingstarwright.desktop\logs` logs folder
+* `C:\Windows\System32\tasklist.exe` probably monitors game process to kill and to re-launch.
+* `C:\Users\user\Saved Games\Order of the Sinking Star` scans upon compilation
+* `E:\Games\Order of the Sinking Star\data\levels.package` reads/repacks upon compilation
+* `C:\Users\user\AppData\Roaming\com.sinkingstarwright.desktop` saves backups to
 
 
 ## Gallery
