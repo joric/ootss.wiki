@@ -94,7 +94,7 @@ Video: https://youtu.be/rsRHpuMO_1I
 Paths:
 
 * `C:\Users\user\AppData\Local\Sinking StarWright` installation folder
-* `C:\Users\user\AppData\Local\com.sinkingstarwright.desktop` Edge Web View app folder
+* `C:\Users\user\AppData\Local\com.sinkingstarwright.desktop\EBWebView` Edge Web View app folder
 * `C:\Users\user\AppData\Local\com.sinkingstarwright.desktop\logs` logs folder
 * `C:\Windows\System32\tasklist.exe` constantly reads, probably monitors game process to kill/re-launch
 * `C:\Users\user\Saved Games\Order of the Sinking Star` scans upon compilation
