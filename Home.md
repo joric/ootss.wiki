@@ -76,7 +76,7 @@ AutoHotkey solution player sends keystrokes with 150 ms interval by default, so 
 
 There's a new level editor and it's amazing. Can run maps in a game, adds stars to the beginning of the overworld.
 
-* Url: https://sinkingstarwright.com
+* Web: https://sinkingstarwright.com
 * Reddit: https://redd.it/1xh78dt
 * Tracker: https://github.com/isuckatooss/sinkingstarwright
 * Example maps: https://github.com/joric/ootss/tree/main/scripts/levels
