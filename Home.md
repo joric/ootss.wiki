@@ -263,7 +263,7 @@ It's always the same keybinds, reserved for the future when characters start to 
 |4   | Cleric  | Aiah      | priestess   | Subtitle id "priestess", so a girl
 |5   | Bard    | ?         | bard        | Also a girl, but there's no such word as a bardess
 |6   | Druid   | ?         | druid       | Can turn everything into stone and back
-|7   | Sailor  | Janaila  | sailor, sailor_alt   | Pushes things
+|7   | Sailor  | Janaila, Jainalia, Surveyor  | sailor, sailor_alt   | Pushes things
 |8   | Gemsman | Caver     | gemsman     | Collects and places gems
 |9   | Trader  | ?         | trader, trader_clone_1 | Mirror guy, shares 9 shortcut with a clone
 |-   | Queen   | Sokoban   | sokoban     | Overworld player, can change suits
