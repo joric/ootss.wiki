@@ -72,6 +72,25 @@ AutoHotkey solution player sends keystrokes with 150 ms interval by default, so 
 
 </details>
 
+## Level Editor
+
+There's a new level editor and it's amazing. Can run maps in a game, adds stars to the beginning of the overworld.
+
+* Url: https://sinkingstarwright.com
+* Reddit: https://redd.it/1xh78dt
+* Tracker: https://github.com/isuckatooss/sinkingstarwright
+* Example maps: https://github.com/joric/ootss/tree/main/scripts/levels
+
+<details>
+<summary>Editor screenshot (click to expand)</summary>
+<br>
+
+![editor](https://github.com/user-attachments/assets/3289f2bc-2f16-4795-af8a-aed37781bb44)
+
+Video: https://youtu.be/rsRHpuMO_1I
+
+</details>
+
 ## Gallery
 
 Press Escape or click on the image in the marker popup to toggle image gallery (swiper lib). Select map image in the gallery, click on it (or press Enter) and it brings you to location. You can also reverse search image by pasting it with Ctrl+V in the map.
