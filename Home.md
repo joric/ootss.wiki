@@ -81,6 +81,9 @@ There's a new level editor and it's amazing. Can run maps in a game, adds stars 
 * Web: https://sinkingstarwright.com
 * Reddit: https://redd.it/1xh78dt
 * Issue tracker: https://github.com/isuckatooss/sinkingstarwright (it's NOT open-source though)
+
+I managed to convert 4 custom Silverbyte's maps to it, here:
+
 * Example maps: https://github.com/joric/ootss/tree/main/scripts/levels
 * Video: https://youtu.be/rsRHpuMO_1I
 
