@@ -205,6 +205,8 @@ Real areas are a bunch of axis-aligned 3D boxes (Markers with script_name local_
 
 Region labels are not averaged markers or area pins, they are special markers referenced by Area_Pin map_label_marker_id and have their own placement.
 
+Many levels don't get into hit-test for areas, e.g. there's no "Heroes and Stones" area (only West and East ones), so no localized names for those.
+
 ### Grid
 
 Added grid and new overworld overlay image in 3840x2160 from the [YouTube trailer](https://youtu.be/4m8R1BjjioU) to the map. Seems kind of aligned to fog of war (especially on the demo overworld map). I couldn't really find a good fit for the grid. Fog of war seems a bit off, and the cell size is weird (my version is 19x13 units), so I am pretty sceptical about this. Many regions on the map simply don't fit this grid. People already tried to align the game map to the grid, the grid size varies but still doesn't fit: https://redd.it/1ualmcn
