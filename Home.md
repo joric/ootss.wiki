@@ -53,10 +53,6 @@ Put `solutions.json` to data folder, enter level, open console (~), enter `edit`
 There's a lot of to improve in `solutions.json`, so go for it (I only accept converter changes, not `solutions.json` changes).
 A weird thing, both "trader" and "sailor" can be "pusher" in those solutions (e.g. `3d_intro_mirrors`), and there's no sailor, so you cant assign "7" to anyone. A sailor girl in `lily_falls_intro_v2` is marked as "Guy" in solutions and has pusher id 95420430, same id as mirror guy in `3d_intro_mirrors`, so it needs some work to tell "pushers" from each other.
 
-Featured project:
-
-* Progress tracker, monitors game save, implements pathfinding: https://github.com/xPaw/order-of-the-sinking-cost
-
 <details>
 <summary>Older (Demo) solutions and other solution players (click to expand)</summary>
 
