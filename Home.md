@@ -151,7 +151,7 @@ A new way to capture, python bindings to internal screenshot function, kudos to 
 
 When capturing tall levels, like sky, put the character on the tallest point (like the glass bridge on the Antipode High) and start capture, the camera adjusts automatically.
 
-I haven't captured quick travel maps yet (they don't have camera manager), but you can use that experimental script:
+To capture minimaps use that experimental script (Oct. 17 update only):
 
 * https://gist.github.com/joric/29330440150152538177d61c96a5b86e (see script source for exact location options)
 
