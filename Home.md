@@ -153,9 +153,9 @@ When capturing tall levels, like sky, put the character on the tallest point (li
 
 I haven't captured quick travel maps yet (they don't have camera manager), but you can use that experimental script:
 
-* https://gist.github.com/joric/29330440150152538177d61c96a5b86e
+* https://gist.github.com/joric/29330440150152538177d61c96a5b86e (use `--corner 34.5 139.5 --size 50 36` to capture fast travel)
 
-Layers info (fast travel uses teleport markers, I capture bitmaps in fast-travel mode as `--corner 34.5 139.5 --size 50 36`):
+Layers info (got with `--info`, looks like fast-travel bounds don't seem to match the main camera, use options above):
 
 Name                     | width | height | corner x | corner y | height range | 
 -------------------------|------:|-------:|---------:|---------:|:------------:|
