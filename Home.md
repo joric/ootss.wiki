@@ -162,7 +162,7 @@ Name                     | width | height | corner x | corner y | height range |
 sky                      |  160  |  156   |  -24     |     -2   |   10 .. 75   |
 overworld                |  160  |  156   |  -24     |     -2   |   -4 .. 10   |
 underworld               |  160  |  156   |  -24     |     -2   |   -57 .. -4  |
-sky fast-travel          |  59   |   34   |  -18     |     -11  |     105      |
+sky fast-travel          |  59   |   34   |  -18     |     -11  |     100..110 |
 overworld fast-travel    |  59   |   34   |  -18     |     -11  |     89       |
 underworld fast-travel   |  59   |   34   |  -18     |     -11  |     78       |
 
