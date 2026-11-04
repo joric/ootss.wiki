@@ -157,14 +157,14 @@ To capture minimaps use that experimental script (Oct. 17 update only):
 
 Layers info (got with `--info`, fast-travel map bounds don't match the main camera, use script options above):
 
-Name                     | width | height | corner x | corner y | height range | 
--------------------------|------:|-------:|---------:|---------:|:------------:|
-overworld                |  160  |  156   |  -24     |     -2   |   -4 .. 10   |
-overworld_high           |  160  |  156   |  -24     |     -2   |   10 .. 75   |
-overworld_low            |  160  |  156   |  -24     |     -2   |   -57 .. -4  |
-minimap                  |  59   |   34   |  -18     |     -11  |     89       |
-minimap_high             |  59   |   34   |  -18     |     -11  |     100..110 |
-minimap_low              |  59   |   34   |  -18     |     -11  |     78       |
+Name                     | size      | corner    | height range
+-------------------------|-----------|-----------|-------------
+overworld                |  160, 156 |  -24, -2  |   -4, 10   
+overworld_high           |  160, 156 |  -24, -2  |   10, 75   
+overworld_low            |  160, 156 |  -24, -2  |   -57, -4 
+minimap                  |  59, 34   |  -18, -11 |   89, 89     
+minimap_high             |  59, 34   |  -18, -11 |   100, 110
+minimap_low              |  59, 34   |  -18, -11 |   78, 78
 
 You can use marker entities to map the fast travel locations (target_id is the target marker).
 
