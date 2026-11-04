@@ -158,7 +158,7 @@ To capture minimaps use that experimental script (Oct. 17 update only):
 Layers info (got with `--info`, fast-travel map bounds don't match the main camera, use script options above):
 
 Name                     | size      | corner    | height range (approx.)
--------------------------|-----------|-----------|-------------
+-------------------------|:---------:|:---------:|:---------------------:
 overworld                |  160, 156 |  -24, -2  |   -4, 10   
 overworld_high           |  160, 156 |  -24, -2  |   10, 75   
 overworld_low            |  160, 156 |  -24, -2  |   -57, -4 
