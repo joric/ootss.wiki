@@ -151,7 +151,7 @@ A new way to capture, python bindings to internal screenshot function, kudos to 
 
 When capturing tall levels, like sky, put the character on the tallest point (like the glass bridge on the Antipode High) and start capture, the camera adjusts automatically.
 
-To capture minimaps use that experimental script (Oct. 17 update only):
+To capture minimaps use that experimental script (Oct. 17 update only), use overworld entities for teleports:
 
 * https://gist.github.com/joric/29330440150152538177d61c96a5b86e (see script source for exact location options)
 
@@ -165,8 +165,6 @@ overworld_low            |  160, 156 |  -24, -2  |   -57, -4
 minimap                  |  59, 34   |  -18, -11 |   89, 89     
 minimap_high             |  59, 34   |  -18, -11 |   100, 110
 minimap_low              |  59, 34   |  -18, -11 |   78, 78
-
-You can use marker entities to map the fast travel locations (target_id is the target marker).
 
 <details>
 
