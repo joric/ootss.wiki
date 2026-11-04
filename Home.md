@@ -166,6 +166,8 @@ sky fast-travel          |  59   |   34   |  -18     |     -11  |     105      |
 overworld fast-travel    |  59   |   34   |  -18     |     -11  |     89       |
 underworld fast-travel   |  59   |   34   |  -18     |     -11  |     78       |
 
+You can use marker entities to map the fast travel locations (target_id is the target marker).
+
 <details>
 
 <summary>Old method, ootss-cmd capture (click to expand)</summary>
