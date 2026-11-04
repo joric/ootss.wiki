@@ -155,7 +155,7 @@ I haven't captured quick travel maps yet (they don't have camera manager), but y
 
 * https://gist.github.com/joric/29330440150152538177d61c96a5b86e
 
-Map layers (marker volumes, fast travel layers have teleport markers, capture in fast-travel mode):
+Map layers (fast travel layers have teleport markers, capture bitmaps in fast-travel mode as `--corner 34.5 139.5 --size 50 36`):
 
 Name                     | width | height | corner x | corner y | height range | 
 -------------------------|------:|-------:|---------:|---------:|:------------:|
@@ -165,8 +165,6 @@ underworld               |  160  |  156   |  -24     |     -2   |   -57 .. -4  |
 sky fast-travel          |  59   |   34   |  -18     |     -11  |     105      |
 overworld fast-travel    |  59   |   34   |  -18     |     -11  |     89       |
 underworld fast-travel   |  59   |   34   |  -18     |     -11  |     78       |
-
-It looks like fast travel scale doesn't match global camera manager, this works `--corner 34.5 139.5 --size 50 36`.
 
 <details>
 
