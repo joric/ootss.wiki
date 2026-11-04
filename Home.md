@@ -113,6 +113,13 @@ Press Escape or click on the image in the marker popup to toggle image gallery (
 
 The names are just to identify the levels properly. The general idea for the map was to use the original naming.
 
+Now you can also load a level by its name in ootss-cmd with `switch`, e.g. `switch heroes1_1`. It also shows level name in a built-in OSD. You can quickly peek up level name with `show level` command and use `show position` command to get coordinates.
+
+* New markers by qiekn, 920 markers ripped from overworld.entities, https://github.com/qiekn/ootss-cmd/issues/1
+* My Python script to export markers, based on ootss-cmd: https://github.com/joric/ootss/blob/main/scripts/simp_tool.py
+
+The map now supports importing a save file to mark solved levels automatically.
+
 <details>
 <summary>I used my own numbering back then and it was way off, so I thought I'd rather use map names from the game engine.</summary>
 
@@ -133,12 +140,6 @@ The release version doesn't read from `levels` anymore but you can filter on `.h
 
 </details>
 
-Now you can also load a level by its name in ootss-cmd with `switch`, e.g. `switch heroes1_1`. It also shows level name in a built-in OSD. You can quickly peek up level name with `show level` command and use `show position` command to get coordinates.
-
-* New markers by qiekn, 920 markers ripped from overworld.entities, https://github.com/qiekn/ootss-cmd/issues/1
-* My Python script to export markers, based on ootss-cmd: https://github.com/joric/ootss/blob/main/scripts/simp_tool.py
-
-The map now supports importing a save file to mark solved levels automatically.
 
 Also see [[Custom Levels]], [[Save Format]], [[Progression Rules]].
 
