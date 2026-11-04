@@ -157,6 +157,18 @@ I haven't captured quick travel maps yet (they don't have camera manager), but y
 
 Also see [[Map Capture]] for ootss-cmd method (lower quality).
 
+Map layers (marker volumes, fast travel layers have teleport markers, when capturing, use `--corner 34.5 139.5 --size 50 36`):
+
+Name                     | width | height | corner x | corner y | height range | 
+-------------------------|------:|-------:|---------:|---------:|:------------:|
+sky                      |  160  |  156   |  -24     |     -2   |   10 .. 75   |
+overworld                |  160  |  156   |  -24     |     -2   |   -4 .. 10   |
+underworld               |  160  |  156   |  -24     |     -2   |   -57 .. -4  |
+sky fast-travel          |  59   |   34   |  -18     |     -11  |     105      |
+overworld fast-travel    |  59   |   34   |  -18     |     -11  |     89       |
+underworld fast-travel   |  59   |   34   |  -18     |     -11  |     78       |
+
+
 <details>
 
 <summary>Old method, ootss-cmd capture (click to expand)</summary>
