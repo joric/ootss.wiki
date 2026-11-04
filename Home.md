@@ -166,7 +166,7 @@ sky fast-travel          |  59   |   34   |  -18     |     -11  |     105      |
 overworld fast-travel    |  59   |   34   |  -18     |     -11  |     89       |
 underworld fast-travel   |  59   |   34   |  -18     |     -11  |     78       |
 
-It looks like fast travel scale doesn't match camera manager, this works `--corner 34.5 139.5 --size 50 36`.
+It looks like fast travel scale doesn't match global camera manager, this works `--corner 34.5 139.5 --size 50 36`.
 
 <details>
 
