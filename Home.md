@@ -155,7 +155,7 @@ I haven't captured quick travel maps yet (they don't have camera manager), but y
 
 * https://gist.github.com/joric/29330440150152538177d61c96a5b86e
 
-Map layers (fast travel uses teleport markers, I capture bitmaps in fast-travel mode as `--corner 34.5 139.5 --size 50 36`):
+Layers info (fast travel uses teleport markers, I capture bitmaps in fast-travel mode as `--corner 34.5 139.5 --size 50 36`):
 
 Name                     | width | height | corner x | corner y | height range | 
 -------------------------|------:|-------:|---------:|---------:|:------------:|
