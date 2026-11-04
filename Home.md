@@ -155,7 +155,7 @@ I haven't captured quick travel maps yet (they don't have camera manager), but y
 
 * https://gist.github.com/joric/29330440150152538177d61c96a5b86e (see script source for exact location options)
 
-Layers info (got with `--info`, fast-travel map bounds don't seem to match the main camera, use options above):
+Layers info (got with `--info`, fast-travel map bounds don't match the main camera, use script options above):
 
 Name                     | width | height | corner x | corner y | height range | 
 -------------------------|------:|-------:|---------:|---------:|:------------:|
