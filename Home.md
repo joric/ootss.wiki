@@ -167,6 +167,7 @@ overworld_low            |  160, 156 |  -24, -2  |   -57, -4
 minimap                  |  59, 34   |  -18, -11 |   89, 89     
 minimap_high             |  59, 34   |  -18, -11 |   100, 110
 minimap_low              |  59, 34   |  -18, -11 |   78, 78
+skipping_stones          |  126, 101 |  -25, -17 |   0, 0
 
 <details>
 
