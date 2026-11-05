@@ -7,7 +7,6 @@ Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/),
 * Puzzlescript Player: https://joric.github.io/ootss/play.html
 * PuzzleScript Source: https://github.com/joric/ootss/blob/main/scripts/ootss.pz
 * Reddit: https://reddit.com/r/OrderOfTheSinkingStar/comments/1uaotqz/order_of_the_sinking_star_interactive_map_with/
-* Related project: https://github.com/xPaw/order-of-the-sinking-cost (imports save, implements pathfinding)
 
 <details>
 <summary>The map was updated to Order of the Sinking Star release build (click to expand update history)</summary>
@@ -40,6 +39,7 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 * Wikitactics, featuring a text-based solution player: https://sinkingstar.wikitactics.com
 * Text walkthroughs, organized by zone: https://sinkingstarwalkthrough.com/#zones
 * Video playlist by Mikan Hako: https://youtu.be/3ZdBV8QsnIA?list=PLBav8vmlgKYU
+* Progress tracker: https://sinkingstar.xpaw.me (imports save, implements pathfinding)
 
 Combined together they have both text and video solutions for the vast majority of the world.
 
