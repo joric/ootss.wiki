@@ -157,7 +157,7 @@ To capture minimaps use that experimental script (Oct. 17 update only), use over
 
 * https://gist.github.com/joric/29330440150152538177d61c96a5b86e (see script source for exact location options)
 
-Layers info (got with `--info`, height range is approximante, minimaps use the main camera, use the script above):
+Layers info (got with `--info`, height range is approximate, minimaps use the main camera, use the script above):
 
 Name                     | size      | corner    | height range
 -------------------------|:---------:|:---------:|:------------:
