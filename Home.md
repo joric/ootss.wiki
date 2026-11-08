@@ -36,8 +36,8 @@ Track game updates here: https://steamdb.info/app/499170/patchnotes/
 
 ## Solutions
 
-* Wikitactics, featuring a text-based solution player: https://sinkingstar.wikitactics.com
 * Progress tracker (imports save, implements pathfinding): https://sinkingstar.xpaw.me
+* Wikitactics, featuring a text-based solution player: https://sinkingstar.wikitactics.com
 * Text walkthroughs, organized by zone: https://sinkingstarwalkthrough.com/#zones
 * Video playlist by Mikan Hako: https://youtu.be/3ZdBV8QsnIA?list=PLBav8vmlgKYU
 
