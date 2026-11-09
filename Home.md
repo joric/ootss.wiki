@@ -47,7 +47,8 @@ The best way to play solutions is to use ootss-cmd player:
 
 * ootss-cmd by @qiekn, https://github.com/qiekn/ootss-cmd - provides the best UI, recommended!
 * An issue about adding more solutions to ootss-cmd: https://github.com/qiekn/ootss-cmd/issues/2
-* Solution json for ootss-cmd: https://github.com/joric/ootss/blob/main/data/solutions.json
+* Autoconverted solution json: https://github.com/joric/ootss/blob/main/data/solutions.json
+* Solution json from ootss-cmd: https://github.com/qiekn/ootss-cmd/blob/main/data/solutions.json
 
 Put `solutions.json` to data folder, enter level, open console (~), enter `edit`. Alternatively, you can just put `do` on a hotkey in `config.rc`, e.g. `map f="do"` then you just press F and it plays automatically. To open a level by name, use `go` command, e.g. `go mirror_non_turner_v3`.
 
