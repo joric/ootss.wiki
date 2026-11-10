@@ -219,7 +219,7 @@ Used the same tech as in [Subnautica 2](https://github.com/joric/subnautica/wiki
 
 Real areas are a bunch of axis-aligned 3D boxes (Markers with script_name local_area targeting an Area_Pin), see https://github.com/xPaw/order-of-the-sinking-cost/issues/1
 
-Region labels are not averaged markers or area pins, they are special markers referenced by Area_Pin map_label_marker_id and have their own placement.
+Region labels are (mostly) not averaged markers or area pins, they are special markers referenced by Area_Pin map_label_marker_id and have their own placement. Some areas ("Goblin Turning", "Strength") don't have label markers for some reason.
 
 Many levels don't get into hit-test for areas, e.g. there's no "Heroes and Stones" area, only West and East ones, so no localized names for those (they are assigned to internal level groups that don't have a string table entry).
 
