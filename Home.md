@@ -299,7 +299,8 @@ It's always the same keybinds, reserved for the future when characters start to 
 |7   | Sailor  | Janaila, Surveyor  | sailor, sailor_alt   | Pushes things
 |8   | Gemsman | Caver     | gemsman     | Collects and places gems
 |9   | Trader  | ?         | trader, trader_clone_1 | Mirror guy, shares 9 shortcut with a clone
-|-   | Queen   | Sokoban   | sokoban     | Overworld player, can change suits
+|-   | Queen   | ?         | queen       | Overworld player, can change suits
+|-   | Sokoban | Sokoban   | sokoban     | Dude who left recordings on the map, always talks to "Mr. Quigley"
 |-   | Boat    | Borraidus | boat        | A non-playable character
 
 * https://www.reddit.com/r/OrderOfTheSinkingStar/comments/1xcr00g/names_of_the_heroes/
