@@ -4,8 +4,7 @@ Welcome to the ootss wiki! Also see [Maps](https://github.com/joric/maps/wiki/),
 
 * Web: https://joric.github.io/ootss/
 * Source Code: https://github.com/joric/ootss
-* Puzzlescript Player: https://joric.github.io/ootss/play.html
-* PuzzleScript Source: https://github.com/joric/ootss/blob/main/scripts/ootss.pz
+* Puzzlescript Demo Player: https://joric.github.io/ootss/play.html
 * Reddit: https://reddit.com/r/OrderOfTheSinkingStar/comments/1uaotqz/order_of_the_sinking_star_interactive_map_with/
 
 <details>
