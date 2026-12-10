@@ -249,7 +249,8 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 * Video: https://youtu.be/vToP0PL222o
 * Destination: https://joric.github.io/ootss/#115601710
 
-![](https://github.com/user-attachments/assets/658bbe23-bbb7-4e61-bb35-74c51a0cdb6e)
+![](https://github.com/user-attachments/assets/94c79203-25f9-404b-a488-b8783f7851b2)
+
 
 <details>
 <summary>Shortly after start, in the introductory world there's a plaque with number 069,104. Looks like location on the map.</summary>
