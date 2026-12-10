@@ -244,7 +244,7 @@ Also see [[Save Format]].
 
 The 069,104 plaque implies that you are the 069,105th person to enter (it's an old Zork-related joke, see [#1](https://github.com/joric/ootss/issues/1)). 
 
-**New!** Thorin ([discord](https://discord.com/channels/1445454668170924072/1569509842769420318/1569639801458794568)) says that the [walkable water cell](https://youtu.be/vToP0PL222o) can be found if you "go 69 tiles right and 104 down from crossroads you end up on the invisible path". I couldn't really proof that. Crossroads cell is 80 69 and the cell where you normally step on water is 157 121 so the math doesn't really check out (?)
+**New!** Thorin ([discord](https://discord.com/channels/1445454668170924072/1569509842769420318/1569639801458794568)) says that the [walkable water cell](https://youtu.be/vToP0PL222o) can be found if you "go 69 tiles right and 104 down from crossroads you end up on the invisible path". I couldn't really proof that. Crossroads cell is 80,69 and the cell where you normally step on water is 157,121 so the math doesn't really check out (?)
 
 
 <details>
