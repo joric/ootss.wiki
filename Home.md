@@ -246,6 +246,10 @@ The 069,104 plaque implies that you are the 069,105th person to enter (it's an o
 
 **New!** Thorin ([discord](https://discord.com/channels/1445454668170924072/1569509842769420318/1569639801458794568)) says that the [walkable water cell](https://youtu.be/vToP0PL222o) can be found if you "go 69 tiles right and 104 down from crossroads you end up on the invisible path". I couldn't really proof that. Crossroads cell is 80,69 and the cell where you normally step on water is 157,121 so the math doesn't really check out (?) If you consider wrapping, the world size is 160,156. We actually get exact vertical match (69 - 104 = -35 => mod 156 = 121) and semi-correct horizontal (80 + 69 = 149 => x = 149), off by 8 cells (149,121).
 
+![](https://github.com/user-attachments/assets/658bbe23-bbb7-4e61-bb35-74c51a0cdb6e)
+
+Video: https://youtu.be/vToP0PL222o
+
 <details>
 <summary>Shortly after start, in the introductory world there's a plaque with number 069,104. Looks like location on the map.</summary>
 
