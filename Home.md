@@ -238,6 +238,7 @@ Game save is in `C:\Users\user\Saved Games\Order of the Sinking Star\default\Sta
 
 Also see [[Save Format]].
 
+The interactive map supports importing the save file to mark visited levels automatically (bottom left corner, Import Save File).
 
 ## Secrets
 
