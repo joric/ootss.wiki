@@ -245,7 +245,7 @@ The interactive map supports importing the save file to mark visited levels auto
 
 The 069,104 plaque implies that you are the 069,105th person to enter (it's an old Zork-related joke, see [#1](https://github.com/joric/ootss/issues/1)). 
 
-**New!** Thorin ([discord](https://discord.com/channels/1445454668170924072/1569509842769420318/1569639801458794568)) says that the [walkable water cell](https://youtu.be/vToP0PL222o) can be found if you "go 69 tiles right and 104 down from crossroads you end up on the invisible path". Crossroads cell is 80,69 and the cell where you normally step on water is 157,121. If wrap by world size (160, 156) we actually get exact vertical match (69 - 104 = -35 => mod 156 = 121) and semi-correct horizontal (80 + 69 = 149 => x = 149), off by 8 cells (149,121).
+**New!** Thorin ([discord](https://discord.com/channels/1445454668170924072/1569509842769420318/1569639801458794568)) says that the [walkable water cell](https://youtu.be/vToP0PL222o) can be found if you "go 69 tiles right and 104 down from crossroads you end up on the invisible path". Crossroads cell is 80,69 and the cell where you normally step on water is 157,121. If wrap by world size (160, 156) we actually get exact vertical match (69 - 104 = -35 => mod 156 = 121) and semi-correct horizontal (80 + 69 = 149 => x = 149), off by 8 cells (149,121). According to devs it's pure coincidence.
 
 * Video: https://youtu.be/vToP0PL222o
 * Destination: https://joric.github.io/ootss/#115601710
